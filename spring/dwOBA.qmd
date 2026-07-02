@@ -1,0 +1,154 @@
+---
+title: "Delta wOBA"
+format: html
+---
+
+```{r}
+#| message: false
+library(tidyverse)
+
+pitches <- read_csv("data/clean/pitches.csv") %>% 
+  mutate(across(where(is.character), as.factor))
+
+results_log <- read_csv("data/clean/results_log.csv") %>% 
+  mutate(across(where(is.character), as.factor))
+
+pitches_log <- read_csv("data/clean/pitches_log.csv") %>% 
+  mutate(across(where(is.character), as.factor))
+```
+
+
+```{r}
+through_count <- function(data, given_count) {
+
+data %>% 
+  left_join(pitches %>% group_by(pa_ID) %>% summarise(through = given_count %in% count) %>% 
+              select(pa_ID, through), by = join_by(pa_ID)) %>%
+  group_by(through) %>% 
+  summarise(PA = n(),
+            AB = sum(ATBAT),
+            BBE = sum(BATTEDBALL),
+            AVG = sum(HIT) / AB,
+            OBP = sum(ONBASE) / PA,
+            SLG = sum(TOTALBASES) / AB,
+            OPS = OBP + SLG,
+            sd(OPS),
+            wOBA = mean(wOBA),
+            `BB%` = 100 * (sum(BB) / PA),
+            `K%` = 100 * (sum(K) / PA),
+            `LD%` = 100 * sum(LINEDRIVE) / BBE,
+            `GB%` = 100 * sum(GROUNDBALL) / BBE,
+            `FB%` = 100 * sum(FLYBALL) / BBE,
+            `HH%` = 100 * sum(HARDHIT) / BBE
+            ) %>% 
+  mutate(across(where(is.numeric), ~round(.x, 3))) %>% 
+  mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA), ~round(.x, 1))) %>% 
+  mutate(count = given_count) %>% 
+  filter(through == TRUE) %>%
+  select(-through) %>% 
+  relocate(count)
+}
+
+```
+
+
+```{r}
+through_counts <- list_rbind(map(levels(pitches$count), through_count, data = results_log)) %>% 
+  select(count, wOBA)
+
+getwOBA <- function(given_count) {
+  through_counts %>% 
+    filter(count == given_count) %>% 
+    pull(wOBA)
+}
+```
+
+```{r}
+wOBA_changes <- data.frame(count = levels(pitches$count), "B" = c(NA), "CSW" = c(NA), "F" = c(NA), 
+                          "HBP" = c(NA), "1B" = c(NA), "2B" = c(NA), "3B" = c(NA), "HR" = c(NA), 
+                          "OUT" = c(NA)) 
+colnames(wOBA_changes) <- c("count", "B", "CSW", "F", "HBP", "1B", "2B", "3B", "HR", "OUT")
+
+wBB <- 0.835
+wHBP <- 0.859
+w1B <- 0.993
+w2B <- 1.316
+w3B <- 1.575
+wHR <- 1.751
+
+wOBA_changes <- wOBA_changes %>% 
+  pivot_longer(cols = c(-count), names_to = "pitch_result", values_to = "post_wOBA") %>% 
+  mutate(post_wOBA = case_when(
+    pitch_result == "HBP" ~ wHBP,
+    pitch_result == "1B" ~ w1B,
+    pitch_result == "2B" ~ w2B,
+    pitch_result == "3B" ~ w3B,
+    pitch_result == "HR" ~ wHR,
+    pitch_result == "OUT" ~ 0,
+    
+    count == "0-0" & pitch_result == "B" ~ getwOBA("1-0"),
+    count == "0-0" & pitch_result == "CSW" ~ getwOBA("0-1"),
+    count == "0-0" & pitch_result == "F" ~ getwOBA("0-1"),
+   
+    
+    count == "0-1" & pitch_result == "B" ~ getwOBA("1-1"),
+    count == "0-1" & pitch_result == "CSW" ~ getwOBA("0-2"),
+    count == "0-1" & pitch_result == "F" ~ getwOBA("0-2"),
+   
+    count == "0-2" & pitch_result == "B" ~ getwOBA("1-2"),
+    count == "0-2" & pitch_result == "CSW" ~ 0,
+    count == "0-2" & pitch_result == "F" ~ getwOBA("0-2"),
+    
+    count == "1-2" & pitch_result == "B" ~ getwOBA("2-2"),
+    count == "1-2" & pitch_result == "CSW" ~ 0,
+    count == "1-2" & pitch_result == "F" ~ getwOBA("1-2"),
+   
+    
+    count == "2-2" & pitch_result == "B" ~ getwOBA("3-2"),
+    count == "2-2" & pitch_result == "CSW" ~ 0,
+    count == "2-2" & pitch_result == "F" ~ getwOBA("2-2"),
+    
+    count == "3-2" & pitch_result == "B" ~ wBB,
+    count == "3-2" & pitch_result == "CSW" ~ 0,
+    count == "3-2" & pitch_result == "F" ~ getwOBA("3-2"),
+    
+    count == "1-1" & pitch_result == "B" ~ getwOBA("2-1"),
+    count == "1-1" & pitch_result == "CSW" ~ getwOBA("1-2"),
+    count == "1-1" & pitch_result == "F" ~ getwOBA("1-2"),
+    
+    count == "2-1" & pitch_result == "B" ~ getwOBA("3-1"),
+    count == "2-1" & pitch_result == "CSW" ~ getwOBA("2-2"),
+    count == "2-1" & pitch_result == "F" ~ getwOBA("2-2"),
+
+    count == "3-1" & pitch_result == "B" ~ wBB,
+    count == "3-1" & pitch_result == "CSW" ~ getwOBA("3-2"),
+    count == "3-1" & pitch_result == "F" ~ getwOBA("3-2"),
+
+    count == "1-0" & pitch_result == "B" ~ getwOBA("2-0"),
+    count == "1-0" & pitch_result == "CSW" ~ getwOBA("1-1"),
+    count == "1-0" & pitch_result == "F" ~ getwOBA("1-1"),
+    
+    count == "2-0" & pitch_result == "B" ~ getwOBA("3-0"),
+    count == "2-0" & pitch_result == "CSW" ~ getwOBA("2-1"),
+    count == "2-0" & pitch_result == "F" ~ getwOBA("2-1"),
+    
+    count == "3-0" & pitch_result == "B" ~ wBB,
+    count == "3-0" & pitch_result == "CSW" ~ getwOBA("3-1"),
+    count == "3-0" & pitch_result == "F" ~ getwOBA("3-1")
+  )) %>% 
+  mutate(pre_wOBA = as.numeric(map(count, getwOBA)),
+         d_wOBA = post_wOBA - pre_wOBA) %>% 
+  select(count, pitch_result, d_wOBA)
+
+```
+
+```{r}
+
+pitches_wOBA <- pitches %>% 
+  mutate(pitch_result = if_else(pitch_result == "IN PLAY", pa_result, pitch_result),
+         pitch_result = if_else(pitch_result %in% c("CS", "SS"), "CSW", pitch_result),
+         pitch_result = if_else(pitch_result == "E", "OUT", pitch_result)) %>% 
+  left_join(wOBA_changes, by = join_by(count, pitch_result))
+
+```
+

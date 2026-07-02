@@ -1,0 +1,154 @@
+---
+title: "Charting Cleaning"
+format: html
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r, message=FALSE}
+
+read_charts <- function(opp) {
+  df <- read_csv(str_c("data/raw/", opp, ".csv"))
+  return(df)
+}
+chart_names <- c("lives-10-1", "csp-scrimmage")
+
+charts <- list_rbind(map(chart_names, read_charts))
+
+fall <- charts %>% 
+  rename_with(.fn = str_to_lower) %>% 
+  rename("handedness" = "batter l/r") %>% 
+  mutate(`hard contact` = as.logical(case_when(
+    `hard contact` == "Y" ~ TRUE,
+    `hard contact` == "N" ~ FALSE,
+    .default = NA
+  )))
+
+colnames(fall) <- map(colnames(fall), str_replace, " ", "_")
+
+fall <- fall %>% 
+  mutate(pa_result_simple = case_when(
+    is.na(pa_result) ~ NA,
+    str_detect(pa_result, "1B") ~ "1B",
+    str_detect(pa_result, "2B") ~ "2B",
+    str_detect(pa_result, "3B") ~ "3B",
+    str_detect(pa_result, "HR") ~ "HR",
+    str_detect(pa_result, "K") ~ "K",
+    str_detect(pa_result, "KL") ~ "K",
+    str_detect(pa_result, "BB") ~ "BB",
+    str_detect(pa_result, "HBP") ~ "HBP",
+    .default = "OUT"
+  ))
+```
+
+
+```{r}
+  
+ball <- vector("integer", length(fall$pitch_result))
+ball[1] <- 0
+for (i in 2 : length(fall$pitch_result)) {
+
+  if (!is.na(fall$pa_result_simple[i-1])) {
+    ball[i] <- 0
+  } else if (fall$pitch_result[i-1] == "B") {
+    ball[i] <- ball[i-1] + 1
+  } else {
+    ball[i] <- ball[i-1]
+  }
+  if (ball[i] > 3) {
+    ball[i] <- 0
+  }
+}
+
+
+strike <- vector("integer", length(fall$pitch_result))
+strike[1] <- 0
+
+for (i in 2 : length(fall$pitch_result)) {
+
+  if (!is.na(fall$pa_result_simple[i-1])) {
+    strike[i] <- 0
+  } else if (fall$pitch_result[i-1] %in% c("CS", "SS")) {
+    strike[i] <- strike[i-1] + 1
+  } else if (strike[i-1] < 2 & fall$pitch_result[i-1] == "F") {
+    strike[i] <- strike[i-1] + 1
+  } else {
+    strike[i] <- strike[i-1]
+  }
+  if (strike[i] > 2) {
+    strike[i] <- 0
+  }
+}
+```
+
+```{r}
+fall <- fall %>% 
+  mutate(count = as.factor(str_c(ball, strike, sep = "-"))) %>% 
+  mutate(count_cat = as.factor(case_when(
+    count %in% c("0-0", "1-1", "3-2") ~ "even",
+    count %in% c("0-1", "0-2", "1-2", "2-2") ~ "ahead",
+    count %in% c("1-0", "2-0", "3-0", "2-1", "3-1") ~ "behind"
+  ))) %>% 
+  mutate(count_cat = fct_relevel(count_cat, c("ahead", "even", "behind"))) %>% 
+  mutate(type_cat = as.factor(case_when(
+    pitch_type %in% c("FB", "SI", "CT") ~ "fast",
+    pitch_type %in% c("CH", "SP") ~ "off",
+    pitch_type %in% c("SL", "CB") ~ "break"
+  ))) %>% 
+  mutate(pitch_type_cat = fct_relevel(type_cat, c("fast", "off", "break"))) %>% 
+  select(-type_cat)
+
+```
+
+```{r}
+results_log <- fall %>% 
+  filter(!is.na(pa_result_simple)) %>% 
+  mutate(BATTEDBALL = !is.na(contact_type),
+         LINEDRIVE = contact_type == "LINE" & !is.na(contact_type),
+         GROUNDBALL = contact_type == "GROUND" & !is.na(contact_type),
+         FLYBALL = contact_type == "FLY" & !is.na(contact_type),
+         HARDHIT = hard_contact & !is.na(contact_type),
+         HARDAIR = hard_contact & contact_type != "GROUND" & !is.na(contact_type),
+         PULLED = contact_direction == "P" & !is.na(contact_type),
+         HIT = pa_result_simple %in% c("1B", "2B", "3B", "HR"),
+         DOUBLE = pa_result_simple == "2B",
+         TRIPLE = pa_result_simple == "3B",
+         HOMERUN = pa_result_simple == "HR", 
+         BB = pa_result_simple == "BB",
+         HBP = pa_result_simple == "HBP",
+         ONBASE = HIT | BB | HBP,
+         ATBAT = !BB & !HBP,
+         TOTALBASES = case_when(
+           pa_result_simple == "1B" ~ 1,
+           pa_result_simple == "2B" ~ 2,
+           pa_result_simple == "3B" ~ 3,
+           pa_result_simple == "HR" ~ 4,
+           .default = 0),
+         K = pa_result_simple == "K") %>%
+  select(number, pitcher, opponent, handedness, pitch_type, pitch_type_cat, count, count_cat, pa_result, pa_result_simple, contact_type, velo, where(is.logical), TOTALBASES) 
+
+fall_log <- fall %>% 
+  mutate(CALLEDSTRIKE = pitch_result == "CS",
+         WHIFF = pitch_result == "SS",
+         BALL = pitch_result == "B",
+         FOUL = pitch_result == "F") %>% 
+  select(number, pitcher, opponent, handedness, pitch_type, pitch_type_cat, count, count_cat, velo,
+         CALLEDSTRIKE, WHIFF, BALL, FOUL)
+```
+
+
+```{r}
+write_csv(fall, "data/clean/fall.csv")
+write_csv(results_log, "data/clean/results_log.csv")
+write_csv(fall_log, "data/clean/fall_log.csv")
+
+write_csv(fall, "charting-26/fall.csv")
+write_csv(results_log, "charting-26/results_log.csv")
+write_csv(fall_log, "charting-26/fall_log.csv")
+
+```
+
+
+

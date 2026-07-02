@@ -1,0 +1,12 @@
+name: charting_25
+title: charting_25
+username: jnussbau
+account: jnussbau
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14689869
+bundleId: 10410396
+url: https://jnussbau.shinyapps.io/charting_25/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

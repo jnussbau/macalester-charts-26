@@ -1,0 +1,289 @@
+number,pitcher,opponent,handedness,pitch_type,velo,pitch_result,pa_result,contact_type,hard_contact,contact_direction,pa_result_simple,count,count_cat,pitch_type_cat
+1,Addison,Macalester,L,FB,78.3,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Addison,Macalester,L,SI,76,SS,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Addison,Macalester,L,CH,67.1,B,NA,NA,NA,NA,NA,1-1,even,off
+4,Addison,Macalester,L,FB,77.9,F,NA,NA,NA,NA,NA,2-1,behind,fast
+5,Addison,Macalester,L,CH,67.1,B,NA,NA,NA,NA,NA,2-2,ahead,off
+6,Addison,Macalester,L,FB,78.8,F,NA,NA,NA,NA,NA,3-2,even,fast
+7,Addison,Macalester,L,SI,76.9,F,NA,NA,NA,NA,NA,3-2,even,fast
+8,Addison,Macalester,L,CB,67.7,IN PLAY,3U,GROUND,FALSE,P,OUT,3-2,even,break
+9,Addison,Macalester,L,FB,78.8,IN PLAY,2B,LINE,TRUE,O,2B,0-0,even,fast
+10,Addison,Macalester,R,CB,68.8,CS,NA,NA,NA,NA,NA,0-0,even,break
+11,Addison,Macalester,R,CB,66.2,B,NA,NA,NA,NA,NA,0-1,ahead,break
+12,Addison,Macalester,R,FB,78.3,CS,NA,NA,NA,NA,NA,1-1,even,fast
+13,Addison,Macalester,R,FB,77.9,F,NA,NA,NA,NA,NA,1-2,ahead,fast
+14,Addison,Macalester,R,CB,67.4,B,NA,NA,NA,NA,NA,1-2,ahead,break
+15,Addison,Macalester,R,FB,78.6,B,NA,NA,NA,NA,NA,2-2,ahead,fast
+16,Addison,Macalester,R,FB,77.8,IN PLAY,3-May,GROUND,FALSE,P,OUT,3-2,even,fast
+17,Addison,Macalester,R,FB,79.1,F,NA,NA,NA,NA,NA,0-0,even,fast
+18,Addison,Macalester,R,CB,67.9,B,NA,NA,NA,NA,NA,0-1,ahead,break
+19,Addison,Macalester,R,FB,77.8,IN PLAY,6/4/2003,GROUND,FALSE,P,OUT,1-1,even,fast
+20,Addison,Macalester,R,SI,79,CS,NA,NA,NA,NA,NA,0-0,even,fast
+21,Addison,Macalester,R,CB,67.9,B,NA,NA,NA,NA,NA,0-1,ahead,break
+22,Addison,Macalester,R,FB,77.7,F,NA,NA,NA,NA,NA,1-1,even,fast
+23,Addison,Macalester,R,FB,78.2,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+24,Addison,Macalester,R,SI,76.7,B,NA,NA,NA,NA,NA,2-2,ahead,fast
+25,Addison,Macalester,R,FB,77.1,SS,K,NA,NA,NA,K,3-2,even,fast
+1,Takata,Macalester,L,FB,74.4,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Takata,Macalester,L,SL,66.1,B,NA,NA,NA,NA,NA,1-0,behind,break
+3,Takata,Macalester,L,FB,73.4,B,NA,NA,NA,NA,NA,2-0,behind,fast
+4,Takata,Macalester,L,SI,74.1,IN PLAY,3-Jun,GROUND,FALSE,P,OUT,3-0,behind,fast
+5,Takata,Macalester,R,SL,67.8,B,NA,NA,NA,NA,NA,0-0,even,break
+6,Takata,Macalester,R,CH,71.7,F,NA,NA,NA,NA,NA,1-0,behind,off
+7,Takata,Macalester,R,CH,73.2,F,NA,NA,NA,NA,NA,1-1,even,off
+8,Takata,Macalester,R,FB,74.7,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+9,Takata,Macalester,R,CH,72.9,CS,KL,NA,NA,NA,K,2-2,ahead,off
+10,Takata,Macalester,R,CH,70.6,SS,NA,NA,NA,NA,NA,0-0,even,off
+11,Takata,Macalester,R,CB,63.4,B,NA,NA,NA,NA,NA,0-1,ahead,break
+12,Takata,Macalester,R,CB,63.6,CS,NA,NA,NA,NA,NA,1-1,even,break
+13,Takata,Macalester,R,FB,76.9,IN PLAY,F9,POP,FALSE,O,OUT,1-2,ahead,fast
+14,Takata,Macalester,R,CB,60.6,CS,NA,NA,NA,NA,NA,0-0,even,break
+15,Takata,Macalester,R,CH,73.6,SS,NA,NA,NA,NA,NA,0-1,ahead,off
+16,Takata,Macalester,R,FB,74.6,CS,KL,NA,NA,NA,K,0-2,ahead,fast
+17,Takata,Macalester,R,CB,65.3,B,NA,NA,NA,NA,NA,0-0,even,break
+18,Takata,Macalester,R,SI,75.3,B,NA,NA,NA,NA,NA,1-0,behind,fast
+19,Takata,Macalester,R,CH,74,SS,NA,NA,NA,NA,NA,2-0,behind,off
+20,Takata,Macalester,R,CH,72.6,IN PLAY,3-Jun,GROUND,TRUE,P,OUT,2-1,behind,off
+1,Troya,Macalester,R,SL,70.1,CS,NA,NA,NA,NA,NA,0-0,even,break
+2,Troya,Macalester,R,CB,66.6,B,NA,NA,NA,NA,NA,0-1,ahead,break
+3,Troya,Macalester,R,FB,77,B,NA,NA,NA,NA,NA,1-1,even,fast
+4,Troya,Macalester,R,FB,77.4,CS,NA,NA,NA,NA,NA,2-1,behind,fast
+5,Troya,Macalester,R,CB,69.9,F,NA,NA,NA,NA,NA,2-2,ahead,break
+6,Troya,Macalester,R,FB,77.9,B,NA,NA,NA,NA,NA,2-2,ahead,fast
+7,Troya,Macalester,R,FB,78.9,F,NA,NA,NA,NA,NA,3-2,even,fast
+8,Troya,Macalester,R,SL,70.8,SS,K,NA,NA,NA,K,3-2,even,break
+9,Troya,Macalester,R,SL,70.5,CS,NA,NA,NA,NA,NA,0-0,even,break
+10,Troya,Macalester,R,FB,77.9,F,NA,NA,NA,NA,NA,0-1,ahead,fast
+11,Troya,Macalester,R,SL,68.1,B,NA,NA,NA,NA,NA,0-2,ahead,break
+12,Troya,Macalester,R,FB,78.8,F,NA,NA,NA,NA,NA,1-2,ahead,fast
+13,Troya,Macalester,R,SL,69.8,SS,K,NA,NA,NA,K,1-2,ahead,break
+14,Troya,Macalester,R,SL,68.2,B,NA,NA,NA,NA,NA,0-0,even,break
+15,Troya,Macalester,R,FB,75.8,B,NA,NA,NA,NA,NA,1-0,behind,fast
+16,Troya,Macalester,R,SL,69.1,B,NA,NA,NA,NA,NA,2-0,behind,break
+17,Troya,Macalester,R,FB,78.1,SS,NA,NA,NA,NA,NA,3-0,behind,fast
+18,Troya,Macalester,R,SL,69.8,CS,NA,NA,NA,NA,NA,3-1,behind,break
+19,Troya,Macalester,R,FB,77,B,BB,NA,NA,NA,BB,3-2,even,fast
+20,Troya,Macalester,R,FB,79.3,CS,NA,NA,NA,NA,NA,0-0,even,fast
+21,Troya,Macalester,R,CB,67.9,IN PLAY,3-Jun,LINE,TRUE,M,OUT,0-1,ahead,break
+1,Mizuno,Macalester,L,CT,71.9,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Mizuno,Macalester,L,CT,72.3,B,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Mizuno,Macalester,L,FB,76.7,B,NA,NA,NA,NA,NA,2-0,behind,fast
+4,Mizuno,Macalester,L,FB,76.4,CS,NA,NA,NA,NA,NA,3-0,behind,fast
+5,Mizuno,Macalester,L,CT,69.6,CS,NA,NA,NA,NA,NA,3-1,behind,fast
+6,Mizuno,Macalester,L,CT,73.4,B,BB,NA,NA,NA,BB,3-2,even,fast
+7,Mizuno,Macalester,L,FB,78.9,B,NA,NA,NA,NA,NA,0-0,even,fast
+8,Mizuno,Macalester,L,CT,73.4,CS,NA,NA,NA,NA,NA,1-0,behind,fast
+9,Mizuno,Macalester,L,SL,68.8,CS,NA,NA,NA,NA,NA,1-1,even,break
+10,Mizuno,Macalester,L,CT,72.1,F,NA,NA,NA,NA,NA,1-2,ahead,fast
+11,Mizuno,Macalester,L,FB,79.6,F,NA,NA,NA,NA,NA,1-2,ahead,fast
+12,Mizuno,Macalester,L,CB,68,F,NA,NA,NA,NA,NA,1-2,ahead,break
+13,Mizuno,Macalester,L,CT,71.4,IN PLAY,2B,LINE,TRUE,P,2B,1-2,ahead,fast
+14,Mizuno,Macalester,R,FB,79.5,F,NA,NA,NA,NA,NA,0-0,even,fast
+15,Mizuno,Macalester,R,CB,67.1,F,NA,NA,NA,NA,NA,0-1,ahead,break
+16,Mizuno,Macalester,R,FB,77.8,IN PLAY,1B,LINE,FALSE,M,1B,0-2,ahead,fast
+17,Mizuno,Macalester,R,FB,79.3,IN PLAY,1B,LINE,TRUE,M,1B,0-0,even,fast
+18,Mizuno,Macalester,R,SL,65.5,CS,NA,NA,NA,NA,NA,0-0,even,break
+19,Mizuno,Macalester,R,SL,67.1,CS,NA,NA,NA,NA,NA,0-1,ahead,break
+20,Mizuno,Macalester,R,CB,67.1,SS,K,NA,NA,NA,K,0-2,ahead,break
+1,Loizeaux,Macalester,R,SL,68.2,CS,NA,NA,NA,NA,NA,0-0,even,break
+2,Loizeaux,Macalester,R,SL,67.9,B,NA,NA,NA,NA,NA,0-1,ahead,break
+3,Loizeaux,Macalester,R,CH,64.3,CS,NA,NA,NA,NA,NA,1-1,even,off
+4,Loizeaux,Macalester,R,SL,67.2,F,NA,NA,NA,NA,NA,1-2,ahead,break
+5,Loizeaux,Macalester,R,SI,75.1,SS,K,NA,NA,NA,K,1-2,ahead,fast
+6,Loizeaux,Macalester,L,CH,63.5,B,NA,NA,NA,NA,NA,0-0,even,off
+7,Loizeaux,Macalester,L,CH,63.2,F,NA,NA,NA,NA,NA,1-0,behind,off
+8,Loizeaux,Macalester,L,FB,74.4,B,NA,NA,NA,NA,NA,1-1,even,fast
+9,Loizeaux,Macalester,L,FB,74.9,CS,NA,NA,NA,NA,NA,2-1,behind,fast
+10,Loizeaux,Macalester,L,CH,64.4,B,NA,NA,NA,NA,NA,2-2,ahead,off
+11,Loizeaux,Macalester,L,CH,65.6,IN PLAY,2B,LINE,TRUE,P,2B,3-2,even,off
+12,Loizeaux,Macalester,L,CH,64.3,IN PLAY,F8,FLY,FALSE,M,OUT,0-0,even,off
+13,Loizeaux,Macalester,R,SL,66.3,CS,NA,NA,NA,NA,NA,0-0,even,break
+14,Loizeaux,Macalester,R,SI,74.9,IN PLAY,2-Jan,GROUND,FALSE,M,OUT,0-1,ahead,fast
+15,Loizeaux,Macalester,R,SI,72.7,B,NA,NA,NA,NA,NA,0-0,even,fast
+16,Loizeaux,Macalester,R,SL,64.3,CS,NA,NA,NA,NA,NA,1-0,behind,break
+17,Loizeaux,Macalester,R,CH,65.1,B,NA,NA,NA,NA,NA,1-1,even,off
+18,Loizeaux,Macalester,R,SI,74.4,CS,NA,NA,NA,NA,NA,2-1,behind,fast
+19,Loizeaux,Macalester,R,SI,75.8,B,HBP,NA,NA,NA,HBP,2-2,ahead,fast
+20,Loizeaux,Macalester,R,SL,66.1,F,NA,NA,NA,NA,NA,0-0,even,break
+21,Loizeaux,Macalester,R,SI,73.3,F,NA,NA,NA,NA,NA,0-1,ahead,fast
+22,Loizeaux,Macalester,R,CH,64.3,SS,NA,NA,NA,NA,NA,0-2,ahead,off
+1,King,CSP,R,CT,82,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,King,CSP,R,CT,83,IN PLAY,HR,FLY,TRUE,P,HR,1-0,behind,fast
+3,King,CSP,L,FB,83,B,NA,NA,NA,NA,NA,0-0,even,fast
+4,King,CSP,L,CT,82,CS,NA,NA,NA,NA,NA,1-0,behind,fast
+5,King,CSP,L,FB,85,CS,NA,NA,NA,NA,NA,1-1,even,fast
+6,King,CSP,L,CB,72,B,HBP,NA,NA,NA,HBP,1-2,ahead,break
+7,King,CSP,R,ST,73,CS,NA,NA,NA,NA,NA,0-0,even,NA
+8,King,CSP,R,CT,79,IN PLAY,F8,POP,FALSE,M,OUT,0-1,ahead,fast
+9,King,CSP,L,CH,75,IN PLAY,4-6-3.,GROUND,FALSE,O,OUT,0-0,even,off
+1,Kang,CSP,L,SL,76,B,NA,NA,NA,NA,NA,0-0,even,break
+2,Kang,CSP,L,FB,84,B,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Kang,CSP,L,FB,84,CS,NA,NA,NA,NA,NA,2-0,behind,fast
+4,Kang,CSP,L,SL,75,B,NA,NA,NA,NA,NA,2-1,behind,break
+5,Kang,CSP,L,FB,84,B,BB,NA,NA,NA,BB,3-1,behind,fast
+6,Kang,CSP,R,FB,83,F,NA,NA,NA,NA,NA,0-0,even,fast
+7,Kang,CSP,R,SL,75,CS,NA,NA,NA,NA,NA,0-1,ahead,break
+8,Kang,CSP,R,FB,84,IN PLAY,F8,FLY,FALSE,O,OUT,0-2,ahead,fast
+9,Kang,CSP,L,FB,84,CS,NA,NA,NA,NA,NA,0-0,even,fast
+10,Kang,CSP,L,FB,84,IN PLAY,HR,FLY,TRUE,P,HR,0-1,ahead,fast
+11,Kang,CSP,R,SL,73,CS,NA,NA,NA,NA,NA,0-0,even,break
+12,Kang,CSP,R,SL,76,CS,NA,NA,NA,NA,NA,0-1,ahead,break
+13,Kang,CSP,R,SL,73,CS,KL,NA,NA,NA,K,0-2,ahead,break
+14,Kang,CSP,L,SL,76,SS,NA,NA,NA,NA,NA,0-0,even,break
+15,Kang,CSP,L,CH,82,B,NA,NA,NA,NA,NA,0-1,ahead,off
+16,Kang,CSP,L,FB,85,IN PLAY,3-Apr,GROUND,FALSE,P,OUT,1-1,even,fast
+1,Wisely,CSP,R,FB,80,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Wisely,CSP,R,FB,82,B,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Wisely,CSP,R,FB,82,IN PLAY,E7,LINE,FALSE,M,OUT,2-0,behind,fast
+4,Wisely,CSP,R,FB,83,B,NA,NA,NA,NA,NA,0-0,even,fast
+5,Wisely,CSP,R,CT,74,F,NA,NA,NA,NA,NA,1-0,behind,fast
+6,Wisely,CSP,R,CH,66,B,NA,NA,NA,NA,NA,1-1,even,off
+7,Wisely,CSP,R,FB,83,B,NA,NA,NA,NA,NA,2-1,behind,fast
+8,Wisely,CSP,R,FB,82,B,BB,NA,NA,NA,BB,3-1,behind,fast
+9,Wisely,CSP,L,CB,61,B,NA,NA,NA,NA,NA,0-0,even,break
+10,Wisely,CSP,L,CT,75,B,NA,NA,NA,NA,NA,1-0,behind,fast
+11,Wisely,CSP,L,FB,82,CS,NA,NA,NA,NA,NA,2-0,behind,fast
+12,Wisely,CSP,L,FB,79,CS,NA,NA,NA,NA,NA,2-1,behind,fast
+13,Wisely,CSP,L,CB,65,B,NA,NA,NA,NA,NA,2-2,ahead,break
+14,Wisely,CSP,L,FB,82,B,BB,NA,NA,NA,BB,3-2,even,fast
+15,Wisely,CSP,R,FB,84,F,NA,NA,NA,NA,NA,0-0,even,fast
+16,Wisely,CSP,R,CB,66,B,NA,NA,NA,NA,NA,0-1,ahead,break
+17,Wisely,CSP,R,CH,67,SS,NA,NA,NA,NA,NA,1-1,even,off
+18,Wisely,CSP,R,CT,76,CS,KL,NA,NA,NA,K,1-2,ahead,fast
+19,Wisely,CSP,L,CB,65,CS,NA,NA,NA,NA,NA,0-0,even,break
+20,Wisely,CSP,L,CB,64,B,NA,NA,NA,NA,NA,0-1,ahead,break
+21,Wisely,CSP,L,FB,83,IN PLAY,1B,GROUND,FALSE,P,1B,1-1,even,fast
+22,Wisely,CSP,L,CB,64,CS,NA,NA,NA,NA,NA,0-0,even,break
+23,Wisely,CSP,L,FB,82,IN PLAY,1B,POP,FALSE,M,1B,0-1,ahead,fast
+24,Wisely,CSP,R,CT,78,B,NA,NA,NA,NA,NA,0-0,even,fast
+25,Wisely,CSP,R,FB,83,B,NA,NA,NA,NA,NA,1-0,behind,fast
+26,Wisely,CSP,R,CT,76,CS,NA,NA,NA,NA,NA,2-0,behind,fast
+27,Wisely,CSP,R,CH,67,B,HBP,NA,NA,NA,HBP,2-1,behind,off
+28,Wisely,CSP,L,FB,81,IN PLAY,1B,LINE,TRUE,O,1B,0-0,even,fast
+1,Chou-Green,CSP,R,SL,74,B,NA,NA,NA,NA,NA,0-0,even,break
+2,Chou-Green,CSP,R,SI,82,IN PLAY,F9,FLY,FALSE,O,OUT,1-0,behind,fast
+3,Chou-Green,CSP,L,CT,79,IN PLAY,3-Apr,GROUND,FALSE,P,OUT,0-0,even,fast
+4,Chou-Green,CSP,R,SI,76,CS,NA,NA,NA,NA,NA,0-0,even,fast
+5,Chou-Green,CSP,R,SL,72,B,NA,NA,NA,NA,NA,0-1,ahead,break
+6,Chou-Green,CSP,R,SL,72,CS,NA,NA,NA,NA,NA,1-1,even,break
+7,Chou-Green,CSP,R,SI,78,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+8,Chou-Green,CSP,R,SI,78,IN PLAY,L8,LINE,TRUE,M,OUT,2-2,ahead,fast
+9,Chou-Green,CSP,R,SL,68,CS,NA,NA,NA,NA,NA,0-0,even,break
+10,Chou-Green,CSP,R,SL,66,CS,NA,NA,NA,NA,NA,0-1,ahead,break
+11,Chou-Green,CSP,R,SI,76,B,NA,NA,NA,NA,NA,0-2,ahead,fast
+12,Chou-Green,CSP,R,SL,67,F,NA,NA,NA,NA,NA,1-2,ahead,break
+13,Chou-Green,CSP,R,SI,81,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+14,Chou-Green,CSP,R,SL,66,B,NA,NA,NA,NA,NA,2-2,ahead,break
+15,Chou-Green,CSP,R,SI,83,F,NA,NA,NA,NA,NA,3-2,even,fast
+16,Chou-Green,CSP,R,CT,78,F,NA,NA,NA,NA,NA,3-2,even,fast
+17,Chou-Green,CSP,R,SI,84,CS,KL,NA,NA,NA,K,3-2,even,fast
+18,Chou-Green,CSP,L,CT,80,SS,NA,NA,NA,NA,NA,0-0,even,fast
+19,Chou-Green,CSP,L,CH,72,SS,NA,NA,NA,NA,NA,0-1,ahead,off
+20,Chou-Green,CSP,L,CH,73,B,NA,NA,NA,NA,NA,0-2,ahead,off
+21,Chou-Green,CSP,L,CT,82,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+22,Chou-Green,CSP,L,CT,79,IN PLAY,1B,GROUND,TRUE,P,1B,2-2,ahead,fast
+23,Chou-Green,CSP,R,SL,72,B,NA,NA,NA,NA,NA,0-0,even,break
+24,Chou-Green,CSP,R,SI,82,IN PLAY,L9,LINE,TRUE,O,OUT,1-0,behind,fast
+1,Rowley,CSP,L,SL,64,B,NA,NA,NA,NA,NA,0-0,even,break
+2,Rowley,CSP,L,FB,74,CS,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Rowley,CSP,L,SL,66,B,NA,NA,NA,NA,NA,1-1,even,break
+4,Rowley,CSP,L,FB,76,F,NA,NA,NA,NA,NA,2-1,behind,fast
+5,Rowley,CSP,L,SL,66,B,NA,NA,NA,NA,NA,2-2,ahead,break
+6,Rowley,CSP,L,FB,75,IN PLAY,3-Apr,GROUND,FALSE,P,OUT,3-2,even,fast
+7,Rowley,CSP,L,SL,66,CS,NA,NA,NA,NA,NA,0-0,even,break
+8,Rowley,CSP,L,SL,69,IN PLAY,3U,GROUND,FALSE,P,OUT,0-1,ahead,break
+9,Rowley,CSP,R,CH,70,CS,NA,NA,NA,NA,NA,0-0,even,off
+10,Rowley,CSP,R,FB,80,B,NA,NA,NA,NA,NA,0-1,ahead,fast
+11,Rowley,CSP,R,CH,71,IN PLAY,P5,POP,FALSE,P,OUT,1-1,even,off
+1,Strezo,CSP,R,FB,79,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Strezo,CSP,R,CB,67,CS,NA,NA,NA,NA,NA,1-0,behind,break
+3,Strezo,CSP,R,CB,66,CS,NA,NA,NA,NA,NA,1-1,even,break
+4,Strezo,CSP,R,FB,79,F,NA,NA,NA,NA,NA,1-2,ahead,fast
+5,Strezo,CSP,R,CB,66,B,NA,NA,NA,NA,NA,1-2,ahead,break
+6,Strezo,CSP,R,CB,69,IN PLAY,3-Jun,GROUND,TRUE,P,OUT,2-2,ahead,break
+7,Strezo,CSP,R,FB,79,B,NA,NA,NA,NA,NA,0-0,even,fast
+8,Strezo,CSP,R,CB,67,CS,NA,NA,NA,NA,NA,1-0,behind,break
+9,Strezo,CSP,R,CH,71,CS,NA,NA,NA,NA,NA,1-1,even,off
+10,Strezo,CSP,R,FB,81,IN PLAY,P6,POP,FALSE,M,OUT,1-2,ahead,fast
+11,Strezo,CSP,L,CH,66,B,NA,NA,NA,NA,NA,0-0,even,off
+12,Strezo,CSP,L,CB,68,B,NA,NA,NA,NA,NA,1-0,behind,break
+13,Strezo,CSP,L,FB,78,IN PLAY,3-Apr,GROUND,FALSE,P,OUT,2-0,behind,fast
+1,Takata,CSP,R,FB,74,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Takata,CSP,R,FB,73,IN PLAY,F8,FLY,FALSE,M,OUT,1-0,behind,fast
+3,Takata,CSP,R,CH,70,B,NA,NA,NA,NA,NA,0-0,even,off
+4,Takata,CSP,R,FB,74,IN PLAY,F7,FLY,FALSE,P,OUT,1-0,behind,fast
+5,Takata,CSP,R,CH,71,B,NA,NA,NA,NA,NA,0-0,even,off
+6,Takata,CSP,R,SL,68,B,NA,NA,NA,NA,NA,1-0,behind,break
+7,Takata,CSP,R,SL,68,B,NA,NA,NA,NA,NA,2-0,behind,break
+8,Takata,CSP,R,CH,72,F,NA,NA,NA,NA,NA,3-0,behind,off
+9,Takata,CSP,R,SL,66,B,BB,NA,NA,NA,BB,3-1,behind,break
+10,Takata,CSP,R,FB,74,B,NA,NA,NA,NA,NA,0-0,even,fast
+11,Takata,CSP,R,SL,70,CS,NA,NA,NA,NA,NA,1-0,behind,break
+12,Takata,CSP,R,FB,74,B,NA,NA,NA,NA,NA,1-1,even,fast
+13,Takata,CSP,R,CH,68,IN PLAY,HR,FLY,TRUE,P,HR,2-1,behind,off
+14,Takata,CSP,R,SL,62,B,NA,NA,NA,NA,NA,0-0,even,break
+15,Takata,CSP,R,FB,75,B,NA,NA,NA,NA,NA,1-0,behind,fast
+16,Takata,CSP,R,FB,73,B,NA,NA,NA,NA,NA,2-0,behind,fast
+17,Takata,CSP,R,FB,74,B,BB,NA,NA,NA,BB,3-0,behind,fast
+18,Takata,CSP,R,FB,74,B,NA,NA,NA,NA,NA,0-0,even,fast
+19,Takata,CSP,R,FB,73,IN PLAY,1B,LINE,TRUE,P,1B,1-0,behind,fast
+20,Takata,CSP,R,CH,71,B,NA,NA,NA,NA,NA,0-0,even,off
+21,Takata,CSP,R,FB,74,B,NA,NA,NA,NA,NA,1-0,behind,fast
+22,Takata,CSP,R,SL,64,B,NA,NA,NA,NA,NA,2-0,behind,break
+23,Takata,CSP,R,SL,65,CS,NA,NA,NA,NA,NA,3-0,behind,break
+24,Takata,CSP,R,SL,66,IN PLAY,F8,FLY,TRUE,M,OUT,3-1,behind,break
+1,Ball,CSP,R,FB,84,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Ball,CSP,R,FB,85,SS,NA,NA,NA,NA,NA,1-0,behind,fast
+3,Ball,CSP,R,CB,69,B,NA,NA,NA,NA,NA,1-1,even,break
+4,Ball,CSP,R,FB,85,SS,NA,NA,NA,NA,NA,2-1,behind,fast
+5,Ball,CSP,R,FB,85,B,NA,NA,NA,NA,NA,2-2,ahead,fast
+6,Ball,CSP,R,FB,87,SS,K,NA,NA,NA,K,3-2,even,fast
+7,Ball,CSP,L,FB,86,CS,NA,NA,NA,NA,NA,0-0,even,fast
+8,Ball,CSP,L,CH,80,B,NA,NA,NA,NA,NA,0-1,ahead,off
+9,Ball,CSP,L,FB,85,F,NA,NA,NA,NA,NA,1-1,even,fast
+10,Ball,CSP,L,CB,71,B,NA,NA,NA,NA,NA,1-2,ahead,break
+11,Ball,CSP,L,CH,77,CS,KL,NA,NA,NA,K,2-2,ahead,off
+12,Ball,CSP,R,FB,84,CS,NA,NA,NA,NA,NA,0-0,even,fast
+13,Ball,CSP,R,FB,86,B,NA,NA,NA,NA,NA,0-1,ahead,fast
+14,Ball,CSP,R,CB,70,CS,NA,NA,NA,NA,NA,1-1,even,break
+15,Ball,CSP,R,FB,85,B,NA,NA,NA,NA,NA,1-2,ahead,fast
+16,Ball,CSP,R,CB,71,IN PLAY,1B,LINE,TRUE,P,1B,2-2,ahead,break
+17,Ball,CSP,R,FB,84,B,NA,NA,NA,NA,NA,0-0,even,fast
+18,Ball,CSP,R,FB,85,F,NA,NA,NA,NA,NA,1-0,behind,fast
+19,Ball,CSP,R,CB,74,B,NA,NA,NA,NA,NA,1-1,even,break
+20,Ball,CSP,R,FB,85,IN PLAY,1B,GROUND,FALSE,P,1B,2-1,behind,fast
+21,Ball,CSP,R,FB,85,B,NA,NA,NA,NA,NA,0-0,even,fast
+22,Ball,CSP,R,FB,84,B,NA,NA,NA,NA,NA,1-0,behind,fast
+23,Ball,CSP,R,FB,85,CS,NA,NA,NA,NA,NA,2-0,behind,fast
+24,Ball,CSP,R,CB,72,B,NA,NA,NA,NA,NA,2-1,behind,break
+25,Ball,CSP,R,FB,83,B,BB,NA,NA,NA,BB,3-1,behind,fast
+26,Ball,CSP,R,FB,79,B,NA,NA,NA,NA,NA,0-0,even,fast
+27,Ball,CSP,R,FB,81,B,NA,NA,NA,NA,NA,1-0,behind,fast
+28,Ball,CSP,R,FB,82,B,NA,NA,NA,NA,NA,2-0,behind,fast
+29,Ball,CSP,R,FB,83,B,BB,NA,NA,NA,BB,3-0,behind,fast
+30,Ball,CSP,R,CB,69,IN PLAY,HR,FLY,TRUE,P,HR,0-0,even,break
+1,Loizeaux,CSP,R,SI,73,B,NA,NA,NA,NA,NA,0-0,even,fast
+2,Loizeaux,CSP,R,SI,73,IN PLAY,1B,GROUND,FALSE,P,1B,1-0,behind,fast
+3,Loizeaux,CSP,R,SL,65,CS,NA,NA,NA,NA,NA,0-0,even,break
+4,Loizeaux,CSP,R,SI,74,B,NA,NA,NA,NA,NA,0-1,ahead,fast
+5,Loizeaux,CSP,R,SL,69,IN PLAY,F9,FLY,FALSE,O,OUT,1-1,even,break
+6,Loizeaux,CSP,R,SL,NA,CS,NA,NA,NA,NA,NA,0-0,even,break
+7,Loizeaux,CSP,R,SI,NA,B,NA,NA,NA,NA,NA,0-1,ahead,fast
+8,Loizeaux,CSP,R,SL,NA,B,NA,NA,NA,NA,NA,1-1,even,break
+9,Loizeaux,CSP,R,SI,NA,F,NA,NA,NA,NA,NA,2-1,behind,fast
+10,Loizeaux,CSP,R,FB,NA,F,NA,NA,NA,NA,NA,2-2,ahead,fast
+11,Loizeaux,CSP,R,SL,NA,SS,K,NA,NA,NA,K,2-2,ahead,break
+12,Loizeaux,CSP,R,SI,NA,B,NA,NA,NA,NA,NA,0-0,even,fast
+13,Loizeaux,CSP,R,SI,NA,CS,NA,NA,NA,NA,NA,1-0,behind,fast
+14,Loizeaux,CSP,R,SL,NA,B,NA,NA,NA,NA,NA,1-1,even,break
+15,Loizeaux,CSP,R,SL,NA,B,NA,NA,NA,NA,NA,2-1,behind,break
+16,Loizeaux,CSP,R,SI,NA,F,NA,NA,NA,NA,NA,3-1,behind,fast
+17,Loizeaux,CSP,R,CH,NA,IN PLAY,HR,FLY,TRUE,O,HR,3-2,even,off
+18,Loizeaux,CSP,R,SL,NA,B,NA,NA,NA,NA,NA,0-0,even,break
+19,Loizeaux,CSP,R,SI,NA,F,NA,NA,NA,NA,NA,1-0,behind,fast
+20,Loizeaux,CSP,R,SL,NA,B,NA,NA,NA,NA,NA,1-1,even,break
+21,Loizeaux,CSP,R,SL,NA,SS,NA,NA,NA,NA,NA,2-1,behind,break
+22,Loizeaux,CSP,R,FB,NA,CS,KL,NA,NA,NA,K,2-2,ahead,fast
+23,Loizeaux,CSP,L,CH,NA,F,NA,NA,NA,NA,NA,0-0,even,off
+24,Loizeaux,CSP,L,CH,NA,SS,NA,NA,NA,NA,NA,0-1,ahead,off
+25,Loizeaux,CSP,L,FB,NA,CS,KL,NA,NA,NA,K,0-2,ahead,fast

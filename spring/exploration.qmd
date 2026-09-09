@@ -7,55 +7,145 @@ format: html
 #| message: false
 library(tidyverse)
 
-
-opponents_chron <- c("Loras", "Mary-Hardin-Baylor", "Morris", "Dominican", "Ripon", "Vassar", "River-Falls",
-                     "Stout", "Knox", "Amherst", "Elmhurst", "Bates", "Northwestern", "Olaf", "Scholastica", 
-                     "Gustavus", "Bethel", "Concordia", "Northwestern-2", "Marys", "Carleton", "Johns",
-                     "Morris-2", "Morris-Jv", "Bethany-Lutheran", "Augsburg", "Hamline", "Johns-2", "Marys-2",
-                     "Johns-3", "Whitewater", "Luther", "Whitewater-2")
-
-charts <- read_csv("data/clean/charts.csv") %>% 
-  mutate(across(where(is.character), as.factor)) %>% 
+charts <- read_csv("data/clean/pitching/charts.csv") |> 
   mutate(time_through = as.factor(time_through),
          count_cat = fct_relevel(count_cat, c("ahead", "even", "behind")),
          pitch_type_cat = fct_relevel(pitch_type_cat, c("fast", "break", "off")),
          pitch_type = fct_relevel(pitch_type, c("FF", "SI", "FC", "SL", "CB", "CH", "SP")),
-         opponent = fct_relevel(opponent, opponents_chron))
+         opponent = fct_relevel(opponent, unique(opponent))) |> 
+  mutate(across(where(is.character), as.factor))
 
-results <- read_csv("data/clean/results.csv") %>% 
-  mutate(across(where(is.character), as.factor)) %>% 
+results <- read_csv("data/clean/pitching/results.csv") |> 
   mutate(time_through = as.factor(time_through),
          count_cat = fct_relevel(count_cat, c("ahead", "even", "behind")),
          pitch_type_cat = fct_relevel(pitch_type_cat, c("fast", "break", "off")),
          pitch_type = fct_relevel(pitch_type, c("FF", "SI", "FC", "SL", "CB", "CH", "SP")),
-         opponent = fct_relevel(opponent, opponents_chron))
+         opponent = fct_relevel(opponent, unique(opponent))) |> 
+  mutate(across(where(is.character), as.factor))
 
-pitches <- read_csv("data/clean/pitches.csv") %>% 
-  mutate(across(where(is.character), as.factor)) %>% 
+pitches <- read_csv("data/clean/pitching/pitches.csv") |>
   mutate(time_through = as.factor(time_through),
          count_cat = fct_relevel(count_cat, c("ahead", "even", "behind")),
          pitch_type_cat = fct_relevel(pitch_type_cat, c("fast", "break", "off")),
          pitch_type = fct_relevel(pitch_type, c("FF", "SI", "FC", "SL", "CB", "CH", "SP")),
-         opponent = fct_relevel(opponent, opponents_chron))
+         opponent = fct_relevel(opponent, unique(opponent))) |> 
+  mutate(across(where(is.character), as.factor))
 
-stats <- read_csv("data/clean/stats.csv")
+stats <- read_csv("data/clean/stats.csv") |> 
+  mutate(year = 2026) |> 
+  rbind(read_csv("data/clean/stats25.csv") |> mutate(year = 2025))
 
-results %>% 
-  arrange(desc(RE24))
+w2B <- 1.316
+w3B <- 1.575
+wHR <- 1.751
+w1B <- 0.993
+wHBP <- 0.859
+wBB <- 0.835
+wOBAs <- data.frame(pa_result = levels(charts$pa_result),
+                    post_wOBA = c(w1B, w2B, w3B, wBB, 0, wHBP, wHR, 0, 0, NA))
+
+through_count <- function(given_count) {
+
+results |> 
+  left_join(pitches |> 
+              group_by(pa_ID) |> 
+              summarise(through = given_count %in% count) |> 
+              select(pa_ID, through),
+            by = join_by(pa_ID)) |>
+  group_by(through) |> 
+  summarise(PA = n(),
+            AB = sum(ATBAT),
+            BBE = sum(BATTEDBALL),
+            wOBA = mean(wOBA),
+            AVG = sum(HIT) / AB,
+            OBP = sum(ONBASE) / PA,
+            SLG = sum(TOTALBASES) / AB,
+            OPS = OBP + SLG,
+            `BB%` = 100 * (sum(BB) / PA),
+            `K%` = 100 * (sum(K) / PA),
+            `LD%` = 100 * sum(LINEDRIVE) / BBE,
+            `GB%` = 100 * sum(GROUNDBALL) / BBE,
+            `FB%` = 100 * sum(FLYBALL) / BBE,
+            `HH%` = 100 * sum(hard_hit, na.rm = T) / BBE
+            ) |> 
+  mutate(across(where(is.numeric), ~round(.x, 3))) |> 
+  mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA), ~round(.x, 1))) |> 
+  mutate(count = given_count) |> 
+  filter(through == TRUE) |>
+  select(-through) |> 
+  relocate(count)
+}
+
+count_wOBAs <- list_rbind(map(levels(charts$count), through_count)) |> select(count, wOBA)
+
+dwobas <- charts |> 
+  left_join(wOBAs, by = join_by(pa_result)) |> 
+  mutate(next_count = lead(count)) |> 
+  left_join(count_wOBAs |> rename(post_wOBA2 = wOBA), by = join_by(next_count == count)) |> 
+  left_join(count_wOBAs |> rename(pre_wOBA = wOBA), by = join_by(count)) |> 
+  mutate(post_wOBA = if_else(is.na(post_wOBA), post_wOBA2, post_wOBA)) |> 
+  mutate(dwOBA = post_wOBA - pre_wOBA) |> 
+  select(pitch_ID, dwOBA)
+
+pitches <- left_join(pitches, dwobas, by = join_by(pitch_ID))
+
+results_summary <- function(df) {
+  df |> 
+    summarise(PA = n(),
+            AB = sum(ATBAT),
+            BBE = sum(BATTEDBALL),
+            wOBA = mean(wOBA),
+            xwOBA = mean(xwOBA),
+            xwOBACON = mean(xwOBACON, na.rm = T),
+            AVG = sum(HIT) / AB,
+            OBP = mean(ONBASE),
+            SLG = sum(TOTALBASES) / AB,
+            OPS = OBP + SLG,
+            `K%` = 100 * mean(K),
+            `BB%` = 100 * mean(BB),
+            `LD%` = 100 * sum(LINEDRIVE) / BBE,
+            `GB%` = 100 * sum(GROUNDBALL) / BBE,
+            `FB%` = 100 * sum(FLYBALL) / BBE,
+            `HH%` = 100 * sum(hard_hit, na.rm = T) / BBE
+            ) |> 
+    mutate(across(where(is.numeric), round, digits = 3)) |> 
+    mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA, -xwOBA, -xwOBACON), ~round(.x, 1)))
+}
+
+pitch_summary <- function(df) {
+  df |> 
+    summarise(
+    p = n(),
+    dwOBA = round(mean(dwOBA), 3),
+    swstr = sum(WHIFF, na.rm = T) / p,
+    whiff = mean(WHIFF, na.rm = T),
+    strike = 1 - mean(BALL),
+    csw = sum(CALLEDSTRIKE | WHIFF, na.rm = T) / p,
+    swing = mean(SWING),
+    waste = mean(WASTE)
+  ) |> 
+    mutate(across(c(where(is.double), -dwOBA), ~round(100 * .x, 1)))
+}
+
+# combined_pitches <- pitches |>
+#   select(intersect(colnames(pitches), colnames(pitches25))) |>
+#   mutate(year = 2026) |> 
+#   rbind(pitches25 |> select(intersect(colnames(pitches), colnames(pitches25))) |> mutate(year = 2025))
+# 
+# combined_results <- results |>
+#   select(intersect(colnames(results), colnames(results25))) |>
+#   mutate(year = 2026) |> 
+#   rbind(results25 |> select(intersect(colnames(results), colnames(results25))) |> mutate(year = 2025)) 
+
+pitches |> 
+  left_join(charts |> select(pitch_ID, pitch_result, pa_result), by = join_by(pitch_ID)) |> 
+  #filter(pa_ID == sample(1:max(pa_ID), 1)) |> 
+  group_by(pitcher) |> 
+  select(pitch_ID, pitcher, count, pitch_result, pa_result, dwOBA)  |> 
+  summarise(sum(dwOBA))
+
 ```
 
-
-```{r}
-results %>% 
-  group_by(pitcher, `2/3`) %>% 
-  summarise(wOBA = round(mean(wOBA), 3)) %>% 
-  filter(!is.na(`2/3`)) %>% 
-  pivot_wider(names_from = `2/3`, values_from = wOBA) %>% 
-  mutate(diff = `TRUE` - `FALSE`) %>% 
-  arrange(diff)
-
-
-```
 
 ```{r}
 
@@ -73,63 +163,40 @@ for (i in 2:rows){
   }
 }
 
-results %>% 
-  mutate(inning_id = inning_id) %>% 
-  group_by(inning_id) %>% 
-  summarise(runs = sum(runs)) %>% 
-  left_join(results %>% 
-              mutate(inning_id = inning_id) %>% 
-              group_by(inning_id) %>% 
-              filter(row_number() == 1) %>% 
+results |>
+  mutate(inning_id = inning_id) |>
+  group_by(inning_id) |> 
+  summarise(runs = sum(runs)) |> 
+  left_join(results |>
+              mutate(inning_id = inning_id) |>
+              group_by(inning_id) |>
+              filter(row_number() == 1) |>
               select(inning_id, first_result = pa_result),
-            by = join_by(inning_id)) %>% 
-  group_by(first_result) %>% 
+            by = join_by(inning_id)) |>
+  group_by(first_result) |>
   summarise(n = n(), runs = mean(runs))
-  
-```
 
-```{r}
-
-summary_stats <- function(df) {
-  df %>% 
-    summarise(PA = n(),
-            AB = sum(ATBAT),
-            BBE = sum(BATTEDBALL),
-            wOBA = mean(wOBA),
-            xwOBA = mean(xwOBA),
-            xwOBACON = mean(xwOBACON, na.rm = T),
-            AVG = sum(HIT) / AB,
-            OBP = mean(ONBASE),
-            SLG = sum(TOTALBASES) / AB,
-            OPS = OBP + SLG,
-            `K%` = 100 * mean(K),
-            `BB%` = 100 * mean(BB),
-            `LD%` = 100 * sum(LINEDRIVE) / BBE,
-            `GB%` = 100 * sum(GROUNDBALL) / BBE,
-            `FB%` = 100 * sum(FLYBALL) / BBE,
-            `HH%` = 100 * sum(hard_hit, na.rm = T) / BBE
-            ) %>% 
-    mutate(across(where(is.numeric), round, digits = 3)) %>% 
-    mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA, -xwOBA, -xwOBACON), ~round(.x, 1)))
-}
-
+results |>
+  mutate(inning_id = inning_id) |> 
+  filter(inning_id == 394) |> 
+  select(pa_ID, pitcher, opponent, pa_result, outs, runners, RE24, runs)
 ```
 
 
 ```{r}
 
-k_rates <- results %>% 
-  group_by(pitcher) %>% 
+k_rates <- results |> 
+  group_by(pitcher) |> 
   summarise(k_rate = mean(K))
 
-swstr_whiff <- pitches %>%
-  group_by(pitcher) %>% 
+swstr_whiff <- pitches |>
+  group_by(pitcher) |> 
   summarise(pitches = n(), swstr = sum(WHIFF, na.rm = T) / n(), whiff = mean(WHIFF, na.rm = T))
 
 swstr_corr <- left_join(k_rates, swstr_whiff, by = join_by(pitcher))
 
-swstr_corr %>% 
-  filter(pitches > 200) %>% 
+swstr_corr |> 
+  filter(pitches > 200) |> 
   ggplot(aes(x = swstr, y = k_rate)) +
   geom_text(aes(label = pitcher), vjust = 1, hjust = 1, size = 3) +
   geom_abline(slope = 2) +
@@ -140,65 +207,24 @@ swstr_corr %>%
 ```
 
 
-```{r}
-summary(lm(wOBA ~ hard_hit * contact_direction * contact_type, data = results))$r.squared
-
-results %>% 
-  group_by(pitcher) %>% 
-  summarise(PA = n(), wOBA = round(mean(wOBA), 3), xwOBA = round(mean(xwOBA), 3),
-            diff = xwOBA - wOBA) %>% 
-  arrange(xwOBA)
-```
 
 
 ```{r, through count}
-through_count <- function(given_count) {
-
-results %>% 
-  left_join(pitches %>% 
-              group_by(pa_ID) %>% 
-              summarise(through = given_count %in% count) %>% 
-              select(pa_ID, through),
-            by = join_by(pa_ID)) %>%
-  group_by(through) %>% 
-  summarise(PA = n(),
-            AB = sum(ATBAT),
-            BBE = sum(BATTEDBALL),
-            wOBA = mean(wOBA),
-            AVG = sum(HIT) / AB,
-            OBP = sum(ONBASE) / PA,
-            SLG = sum(TOTALBASES) / AB,
-            OPS = OBP + SLG,
-            `BB%` = 100 * (sum(BB) / PA),
-            `K%` = 100 * (sum(K) / PA),
-            `LD%` = 100 * sum(LINEDRIVE) / BBE,
-            `GB%` = 100 * sum(GROUNDBALL) / BBE,
-            `FB%` = 100 * sum(FLYBALL) / BBE,
-            `HH%` = 100 * sum(hard_hit, na.rm = T) / BBE
-            ) %>% 
-  mutate(across(where(is.numeric), ~round(.x, 3))) %>% 
-  mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA), ~round(.x, 1))) %>% 
-  mutate(count = given_count) %>% 
-  filter(through == TRUE) %>%
-  select(-through) %>% 
-  relocate(count)
-}
-
 list_rbind(map(levels(pitches$count), through_count))
 ```
 
 
 
 ```{r}
-pa_app <- results %>% 
-  group_by(pitcher, opponent) %>% 
-  mutate(min_ID = min(pa_ID), pa_app = pa_ID - min_ID + 1) %>% 
-  group_by(opponent) %>% 
+pa_app <- results |> 
+  group_by(pitcher, opponent) |> 
+  mutate(min_ID = min(pa_ID), pa_app = pa_ID - min_ID + 1) |> 
+  group_by(opponent) |> 
   mutate(min_ID = min(pa_ID), hitter_num = ((pa_ID - min_ID + 1) %% 9),
          hitter_num = if_else(hitter_num == 0, 9, hitter_num))
 
-pa_app %>% 
-  group_by(hitter_num) %>% 
+pa_app |> 
+  group_by(hitter_num) |> 
   summarise(PA = n(),
             AB = sum(ATBAT),
             BBE = sum(BATTEDBALL),
@@ -213,103 +239,124 @@ pa_app %>%
             `GB%` = 100 * sum(GROUNDBALL) / BBE,
             `FB%` = 100 * sum(FLYBALL) / BBE,
             `HH%` = 100 * sum(hard_hit, na.rm = T) / BBE
-            ) %>% 
-  mutate(across(where(is.numeric), round, digits = 3)) %>% 
+            ) |> 
+  mutate(across(where(is.numeric), round, digits = 3)) |> 
   mutate(across(c(where(is.numeric), -AVG, -OBP, -SLG, -OPS, -wOBA), ~round(.x, 1)))
 
 ```
 
 ```{r}
-w2B <- 1.316
-w3B <- 1.575
-wHR <- 1.751
-w1B <- 0.993
-wHBP <- 0.859
-wBB <- 0.835
-wOBAs <- data.frame(pa_result = levels(charts$pa_result),
-                    post_wOBA = c(w1B, w2B, w3B, wBB, 0, wHBP, wHR, 0, 0, NA))
+results |> 
+  group_by(pitcher, opponent) |>
+  left_join(pitches |> 
+              filter(pitch_num == 1) |> 
+              group_by(pitcher, opponent) |> 
+              summarise(fps = !BALL)) |> 
+  group_by(fps) |> 
+  results_summary()
+```
 
-count_wOBAs <- list_rbind(map(levels(charts$count), through_count)) %>% select(count, wOBA)
+```{r}
+results |> 
+  left_join(
+    charts |> 
+        mutate(repeat_type = lag(pitch_type) == pitch_type) |> 
+        filter(count != "0-0") |> 
+        select(pitch_ID, repeat_type),
+  by = join_by(pitch_ID)) |> 
+  filter(!is.na(repeat_type), str_detect(count, "-2") , count_cat == "ahead") |> 
+  group_by(repeat_type, pitch_type_cat) |> 
+  results_summary()
 
-dwOBAs <- charts %>% 
-  left_join(wOBAs, by = join_by(pa_result)) %>% 
-  mutate(next_count = lead(count)) %>% 
-  left_join(count_wOBAs %>% rename(post_wOBA2 = wOBA), by = join_by(next_count == count)) %>% 
-  left_join(count_wOBAs %>% rename(pre_wOBA = wOBA), by = join_by(count)) %>% 
-  mutate(post_wOBA = if_else(is.na(post_wOBA), post_wOBA2, post_wOBA)) %>% 
-  mutate(dwOBA = post_wOBA - pre_wOBA)
+pitches |> 
+  left_join(
+    charts |> 
+        mutate(repeat_type = lag(pitch_type) == pitch_type) |> 
+        filter(count != "0-0") |> 
+        select(pitch_ID, repeat_type),
+  by = join_by(pitch_ID)) |> 
+  filter(!is.na(repeat_type), str_detect(count, "-2") , count_cat == "ahead") |> 
+  group_by(repeat_type, pitch_type_cat) |> 
+  pitch_summary()
 
-dwOBAs %>% 
-  group_by(pitch_type_cat, count_cat) %>% 
-  summarise(n = n(), dwOBA = round(mean(dwOBA), 3)) %>% 
-  arrange(dwOBA)
+
+pitches |> 
+  left_join(
+    charts |> 
+      mutate(prev_pitch = lag(pitch_type_cat)) |> 
+      select(pitch_ID, prev_pitch),
+    by = join_by(pitch_ID)
+  ) |> 
+  filter(count != "0-0", !is.na(pitch_type_cat)) |> 
+  group_by(prev_pitch, pitch_type_cat) |> 
+  pitch_summary()
 
 ```
 
 ```{r}
-appearances <- pitches %>% 
-  filter(pitch_num == 1) %>% 
-  mutate(first_pitch_ID = pitch_ID, clean_inning = runners == 0) %>% 
-  mutate(app_ID = 1:205, last_pitch_ID = lead(first_pitch_ID) - 1) %>% 
-  mutate(last_pitch_ID = if_else(app_ID == 205, max(pitches$pitch_ID), last_pitch_ID)) %>% 
+appearances <- pitches |> 
+  filter(pitch_num == 1) |> 
+  mutate(first_pitch_ID = pitch_ID, clean_inning = runners == 0) |> 
+  mutate(app_ID = 1:205, last_pitch_ID = lead(first_pitch_ID) - 1) |> 
+  mutate(last_pitch_ID = if_else(app_ID == 205, max(pitches$pitch_ID), last_pitch_ID)) |> 
   select(app_ID, first_pitch_ID, last_pitch_ID, clean_inning)
 
-results %>% 
-  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) %>%
-  group_by(clean_inning) %>% 
-  summary_stats()
+results |> 
+  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) |>
+  group_by(clean_inning) |> 
+  results_summary()
 
-results %>% 
-  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) %>%
-  group_by(clean_inning, pitcher) %>% 
-  summarise(xwOBA = round(mean(xwOBA), 3)) %>% 
-  pivot_wider(names_from = clean_inning, values_from = xwOBA) %>% 
-  mutate(diff = `TRUE` - `FALSE`) %>% 
+results  |>  
+  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) |>
+  group_by(clean_inning, pitcher) |> 
+  summarise(xwOBA = round(mean(xwOBA), 3)) |> 
+  pivot_wider(names_from = clean_inning, values_from = xwOBA) |> 
+  mutate(diff = `TRUE` - `FALSE`) |> 
   arrange(diff)
 
-results %>% 
-  filter(opponent != "Vassar", opponent != "Morris-Jv", lead(outs) == 0, lead(runners) == 0, !HOMERUN) %>% 
-  mutate(runners = if_else(runners == 0, 0, str_length(runners))) %>% 
-  group_by(pitcher) %>% 
-  summarise(innings = n(), lob = sum(runners)) %>%
-  left_join(stats %>% select(pitcher, r), by = join_by(pitcher)) %>% 
-  mutate(strand_rate = round(100 * lob / (lob + r), 1)) %>% 
-  left_join(results %>% 
-              filter(!is.na(contact_type)) %>% 
-              group_by(pitcher) %>% 
+results |> 
+  filter(opponent != "Vassar", opponent != "Morris-Jv", lead(outs) == 0, lead(runners) == 0, !HOMERUN) |> 
+  mutate(runners = if_else(runners == 0, 0, str_length(runners))) |> 
+  group_by(pitcher) |> 
+  summarise(innings = n(), lob = sum(runners)) |>
+  left_join(stats |> select(pitcher, r), by = join_by(pitcher)) |> 
+  mutate(strand_rate = round(100 * lob / (lob + r), 1)) |> 
+  left_join(results |> 
+              filter(!is.na(contact_type)) |> 
+              group_by(pitcher) |> 
               summarise(gb_rate = round(100 * mean(GROUNDBALL), 1)), 
-            by = join_by(pitcher)) %>% 
+            by = join_by(pitcher)) |> 
   ggplot(aes(x = gb_rate, y = strand_rate, label = pitcher)) +
   geom_point() +
   geom_text()
 
-pitches %>% 
-  filter(pitch_num == 1) %>% 
-  mutate(runners = if_else(runners == 0, 0, str_length(runners))) %>% 
-  group_by(pitcher) %>% 
-  summarise(app = n(), inherited = sum(runners)) %>% 
-  mutate(inherit_app = round(inherited / app, 2)) %>% 
+pitches |> 
+  filter(pitch_num == 1) |> 
+  mutate(runners = if_else(runners == 0, 0, str_length(runners))) |> 
+  group_by(pitcher) |> 
+  summarise(app = n(), inherited = sum(runners)) |> 
+  mutate(inherit_app = round(inherited / app, 2)) |> 
   arrange(inherit_app)
 
-results %>% 
-  filter(opponent != "Vassar", opponent != "Morris-Jv", lead(outs) == 0, lead(runners) == 0, !HOMERUN) %>% 
-  mutate(runners = if_else(runners == 0, 0, str_length(runners))) %>% 
-  group_by(pitcher) %>% 
-  summarise(innings = n(), lob = sum(runners)) %>%
-  left_join(stats %>% 
-              mutate(lob_rate = 100*(h+bb+hbp-r) / (h+bb+hbp-1.4*hr)) %>% 
+results |> 
+  filter(opponent != "Vassar", opponent != "Morris-Jv", lead(outs) == 0, lead(runners) == 0, !HOMERUN) |> 
+  mutate(runners = if_else(runners == 0, 0, str_length(runners))) |> 
+  group_by(pitcher) |> 
+  summarise(innings = n(), lob = sum(runners)) |>
+  left_join(stats |> 
+              mutate(lob_rate = 100*(h+bb+hbp-r) / (h+bb+hbp-1.4*hr)) |> 
               select(pitcher, r, lob_rate), 
-            by = join_by(pitcher)) %>% 
-  mutate(strand_rate = round(100 * lob / (lob + r), 1)) %>% 
+            by = join_by(pitcher)) |> 
+  mutate(strand_rate = round(100 * lob / (lob + r), 1)) |> 
   ggplot(aes(x = lob_rate, y = strand_rate, label = pitcher)) +
   geom_point() +
   geom_text()
 ```
 
 ```{r starters}
-starters <- results %>% 
-  #filter(opponent %in% c("Johns-2", "Marys-2", "Johns-3", "Whitewater", "Luther", "Whitewater-2")) %>% 
-  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) %>%
+starters <- results |> 
+  #filter(opponent %in% c("Johns-2", "Marys-2", "Johns-3", "Whitewater", "Luther", "Whitewater-2")) |> 
+  left_join(appearances, by = join_by(pitch_ID >= first_pitch_ID, pitch_ID <= last_pitch_ID)) |>
   mutate(start = 
     pitcher == "King"|
     pitcher == "Nussbaum" & opponent %in% c("Bethel", "Concordia", "Carleton", "Hamline", "Whitewater")|
@@ -325,14 +372,14 @@ starters <- results %>%
     pitcher == "Chou-Green" & opponent %in% c("Mary-Hardin-Baylor", "Ripon", "Elmhurst", "Morris", "Olaf", "Bethel", "Marys")|
     pitcher == "Troya" & opponent == "Morris-Jv"
   ) 
-starters %>% 
-  group_by(start, clean_inning) %>% 
-  summary_stats()
+starters |> 
+  group_by(start, clean_inning) |> 
+  results_summary()
 
 ```
 
 ```{r leverage}
-charts %>% 
+charts |> 
   mutate(run_exp = case_when(
     base_out == "0-0" ~ 0.893,
     base_out == "1-0" ~ 0.454,
@@ -365,80 +412,80 @@ charts %>%
     base_out == "0-123" ~ 3.104,
     base_out == "1-123" ~ 2.107,
     base_out == "2-123" ~ 1.076
-  )) %>%
-  filter(pitch_num == 1) %>% 
-  group_by(pitcher) %>% 
-  summarise(LI = mean(run_exp)) %>% 
+  )) |>
+  filter(pitch_num == 1) |> 
+  group_by(pitcher) |> 
+  summarise(LI = mean(run_exp)) |> 
   arrange(desc(LI))
 ```
 
 
 
 ```{r multiple fastballs in 1 PA}
-results %>% 
+results |> 
   left_join(
-    pitches %>% 
-      group_by(pa_ID) %>% 
+    pitches |> 
+      group_by(pa_ID) |> 
       summarise(ff = "FF" %in% pitch_type,
             si = "SI" %in% pitch_type,
-            fc = "FC" %in% pitch_type) %>% 
-      mutate(fb_count = ff + si + fc) %>% 
+            fc = "FC" %in% pitch_type) |> 
+      mutate(fb_count = ff + si + fc) |> 
       select(pa_ID, fb_count),
     by = join_by(pa_ID)
-  ) %>% 
-  filter(fb_count > 1) %>% 
-  group_by(pitch_type) %>% 
-  summary_stats()
+  ) |> 
+  filter(fb_count > 1) |> 
+  group_by(pitch_type) |> 
+  results_summary()
 
 velo_swing_corr <- function(pitch_type1) {
-  data1 <- pitches %>% 
-    filter(!is.na(velo), pitch_type == pitch_type1) %>% 
-               group_by(velo = round(velo)) %>% 
+  data1 <- pitches |> 
+    filter(!is.na(velo), pitch_type == pitch_type1) |> 
+               group_by(velo = round(velo)) |> 
                summarise(SWING = mean(SWING))
   data.frame(pitch_type = pitch_type1,
              cor = cor(data1$velo, data1$SWING)
                )
 }
-pitches  %>% 
-  filter(pitch_type_cat == "fast") %>% 
-  group_by(time_through, pitch_type) %>% 
+pitches  |> 
+  filter(pitch_type_cat == "fast") |> 
+  group_by(time_through, pitch_type) |> 
   summarise(Swstr = sum(WHIFF, na.rm = T) / n(),
             CSW = sum(WHIFF|CALLEDSTRIKE, na.rm = T) / n() )
 list_rbind(map(levels(pitches$pitch_type), velo_swing_corr))
 ```
 ```{r}
-results %>% 
-  group_by(home = opponent %in% c("Olaf", "Scholastica", "Bethel", "Northwestern-2", "Marys", "Johns")) %>% 
-  summary_stats()
+results |> 
+  group_by(home = opponent %in% c("Olaf", "Scholastica", "Bethel", "Northwestern-2", "Marys", "Johns")) |> 
+  results_summary()
 ```
 
 ```{r}
 summary(lm(wOBA ~ PULLED + (LINEDRIVE | FLYBALL), data = results))
 summary(lm(wOBA ~ hard_hit + (LINEDRIVE | FLYBALL), data = results))
 
-results %>% 
-  filter(!is.na(contact_type)) %>% 
-  group_by(PULLED & (LINEDRIVE|FLYBALL)) %>% 
+results |> 
+  filter(!is.na(contact_type)) |> 
+  group_by(PULLED & (LINEDRIVE|FLYBALL)) |> 
   summarise(n(), mean(wOBA))
 ```
 
 ```{r}
-predict_era <- read_csv("stats.csv") %>% 
+predict_era <- read_csv("stats.csv") |> 
   select("name" = `last_name, first_name`, year, "IP" = p_formatted_ip,
          "ER" = p_earned_run, "R" = p_run,
-         "K%" = k_percent, "BB%" = bb_percent, xwoba) %>%
+         "K%" = k_percent, "BB%" = bb_percent, xwoba) |>
   mutate(ra9 = R / IP * 9,
          era = ER / IP * 9,
          "K-BB%" = `K%` - `BB%`,
          "K/BB" = `K%` / `BB%`)
 
-year_over_year <- predict_era %>% 
-  mutate(prev_year = year - 1) %>% 
-  select(name, year, era, prev_year) %>% 
-  left_join(predict_era %>% 
-              rename_with(~str_c("prev_", .x)) %>% 
+year_over_year <- predict_era |> 
+  mutate(prev_year = year - 1) |> 
+  select(name, year, era, prev_year) |> 
+  left_join(predict_era |> 
+              rename_with(~str_c("prev_", .x)) |> 
               rename("name" = prev_name), 
-            by = join_by(prev_year, name)) %>% 
+            by = join_by(prev_year, name)) |> 
   filter(!is.na(prev_IP))
 
 future_era_correlation <- function(var) {
@@ -446,57 +493,272 @@ future_era_correlation <- function(var) {
   as.data.frame(rsq)
 }
 
-list_rbind(map(year_over_year, future_era_correlation)) %>% 
-  mutate(var = colnames(year_over_year)) %>%
-  relocate(var) %>% 
+list_rbind(map(year_over_year, future_era_correlation)) |> 
+  mutate(var = colnames(year_over_year)) |>
+  relocate(var) |> 
   arrange(desc(rsq))
 ```
 
 ```{r}
-results %>% 
-  left_join(results %>% 
-              filter(!is.na(contact_type)) %>% 
-              group_by(hard_hit, contact_type) %>% 
+results |> 
+  left_join(results |> 
+              filter(!is.na(contact_type)) |> 
+              group_by(hard_hit, contact_type) |> 
               summarise(xwOBA_no_dir = mean(wOBA)),
-            by = join_by(hard_hit, contact_type)) %>%
-  mutate(xwOBA_no_dir = if_else(is.na(xwOBA_no_dir), wOBA, xwOBA_no_dir)) %>% 
-  group_by(pitcher) %>% 
+            by = join_by(hard_hit, contact_type)) |>
+  mutate(xwOBA_no_dir = if_else(is.na(xwOBA_no_dir), wOBA, xwOBA_no_dir)) |> 
+  group_by(pitcher) |> 
   summarise(wOBA = round(mean(wOBA), 3), 
             xwOBA = round(mean(xwOBA), 3), 
-            xwOBA2 = round(mean(xwOBA_no_dir), 3)) %>% 
-  mutate(diff = xwOBA - xwOBA2) %>% 
+            xwOBA2 = round(mean(xwOBA_no_dir), 3)) |> 
+  mutate(diff = xwOBA - xwOBA2) |> 
   arrange(diff)
 ```
 
 ```{r}
-projecting_xwOBA <- results %>% 
-  filter(!is.na(contact_type)) %>% 
-  count(pitcher, contact_type, hard_hit, contact_direction) %>% 
-  left_join(results %>% 
-              count(contact_type, contact_direction, hard_hit) %>% 
-              group_by(contact_type, hard_hit) %>% 
-              mutate(exp_prop = n / sum(n)) %>% 
+projecting_xwOBA <- results |> 
+  filter(!is.na(contact_type)) |> 
+  count(pitcher, contact_type, hard_hit, contact_direction) |> 
+  left_join(results |> 
+              count(contact_type, contact_direction, hard_hit) |> 
+              group_by(contact_type, hard_hit) |> 
+              mutate(exp_prop = n / sum(n)) |> 
               select(-n), 
-            by = join_by(contact_type, contact_direction, hard_hit)) %>% 
-  group_by(pitcher, contact_type, hard_hit) %>% 
-  mutate(total_cat = sum(n)) %>% 
-  mutate(n_exp = total_cat * exp_prop) %>% 
-  left_join(xwOBAs %>% select(-sample), by = join_by(contact_type, hard_hit, contact_direction)) %>%
-  group_by(pitcher) %>% 
-  summarise(proj_xwOBACON = round(weighted.mean(xwOBA, n_exp), 3)) %>% 
+            by = join_by(contact_type, contact_direction, hard_hit)) |> 
+  group_by(pitcher, contact_type, hard_hit) |> 
+  mutate(total_cat = sum(n)) |> 
+  mutate(n_exp = total_cat * exp_prop) |> 
+  left_join(xwOBAs |> select(-sample), by = join_by(contact_type, hard_hit, contact_direction)) |>
+  group_by(pitcher) |> 
+  summarise(proj_xwOBACON = round(weighted.mean(xwOBA, n_exp), 3)) |> 
   arrange(proj_xwOBACON)
 
-results %>% 
-  filter(!is.na(contact_type)) %>% 
-  left_join(results %>% 
-              group_by(contact_type, hard_hit) %>% 
+results |> 
+  filter(!is.na(contact_type)) |> 
+  left_join(results |> 
+              group_by(contact_type, hard_hit) |> 
               summarise(xwOBA_no_dir = mean(wOBA)),
-            by = join_by(contact_type, hard_hit)) %>% 
-  group_by(pitcher) %>% 
-  summarise(xwOBA_no_dir = round(mean(xwOBA_no_dir), 3)) %>% 
-  arrange(xwOBA_no_dir) %>% 
+            by = join_by(contact_type, hard_hit)) |> 
+  group_by(pitcher) |> 
+  summarise(xwOBA_no_dir = round(mean(xwOBA_no_dir), 3)) |> 
+  arrange(xwOBA_no_dir) |> 
   left_join(projecting_xwOBA, by = join_by(pitcher))
 
 
+```
+
+```{r}
+results |> 
+  mutate(DP = (outs == 0 & lead(outs) == 2) | (outs == 1 & lead(outs) == 0)) |> 
+  filter(contact_type == "GROUND") |>
+  group_by(handedness, contact_direction, hard_hit) |> 
+  summarise(n = n(),
+            AVG = round(mean(HIT), 3),
+            wOBA = round(mean(wOBA), 3),
+            RE24 = mean(RE24)) |> 
+  ggplot(aes(x = hard_hit, fill = contact_direction, y = AVG)) +
+  geom_col(position = "dodge")
+```
+
+
+```{r}
+#| message: FALSE
+lives <- rbind(
+#   read_csv("data/raw/lives/2-15-1.csv"),
+#   read_csv("data/raw/lives/2-15-2.csv"),
+  read_csv("data/raw/lives/2-21.csv"),
+  read_csv("data/raw/lives/2-28.csv"),
+  read_csv("data/raw/lives/3-7.csv"),
+  read_csv("data/raw/lives/4-1.csv"),
+  read_csv("data/raw/lives/4-4.csv")
+) |> 
+  rename("pitcher" = Pitcher,
+         "pitch_type" = `Pitch Type`,
+         "pitch_result" = `Pitch Result`) |> 
+  group_by(pitcher, pitch_type) |> 
+  summarise(total = n(),
+            cs = sum(pitch_result == "CS"),
+            whiff = sum(pitch_result == "SS"),
+            hh = sum(`Hard Contact` == "Y", na.rm = T),
+            waste = sum(Waste == "Y", na.rm = T))
+  left_join(pitches |> group_by(pitcher, pitch_type) |> 
+              summarise(
+                game_swings = sum(SWING), 
+                game_whiff = mean(WHIFF, na.rm = T), 
+                game_swstr = sum(WHIFF, na.rm = T) / n(),
+                game_CSW = sum(CALLEDSTRIKE | WHIFF, na.rm = T) / n(),
+                game_strike = 1 - mean(BALL))) |> 
+  filter(lives_swings > 5, game_swings > 10)
+
+ggplot(lives, aes(x = lives_strike, game_strike)) +
+  geom_point()
+```
+
+```{r}
+xera <- combined_results |> 
+  mutate(year = if_else(str_detect(pitcher, " "), 2025, 2026),
+         pitcher = str_replace(pitcher, ".* ", "")) |>
+  group_by(pitcher, year) |> 
+  summarise(wOBA = mean(wOBA)) |> 
+  left_join(stats, by = join_by(pitcher, year)) |> 
+  filter(ip > 5)
+ggplot(xera, aes(x = wOBA, y = era)) +
+  geom_point() +
+  geom_smooth(method = "lm", se = F) +
+  theme_classic()
+
+summary(lm(era ~ wOBA, xera))
+
+
+results |> 
+  mutate(xwoba_no_dir = if_else(is.na(xwOBACON_no_dir), wOBA, xwOBACON_no_dir)) |> 
+  group_by(pitcher) |> 
+  summarise(bf = n(), xwOBA_no_dir = round(mean(xwoba_no_dir), 3), xwOBA = round(mean(xwOBA), 3)) |> 
+  mutate(diff = xwOBA_no_dir - xwOBA) |> 
+  arrange(abs(diff))
+  
+results |> 
+  filter(FLYBALL) |> 
+  group_by(contact_direction, hard_contact) |> 
+  summarise(n = n(), wOBA = mean(wOBA)) |> 
+  group_by(contact_direction) |> 
+  mutate(prop = n / sum(n))
+```
+
+```{r, SIERA}
+results |> 
+  group_by(pitcher) |> 
+  summarise(k_rate = mean(K),
+            bb_rate = mean(BB),
+            good_rate = (sum(GROUNDBALL) - sum(FLYBALL) - sum(contact_type == "POP", na.rm = T)) / n()) |> 
+  mutate(SIERA = 6.145 - 16.986 * k_rate + 11.434 * bb_rate - 1.858 * good_rate + 7.653 * k_rate^2 +
+            10.130 * k_rate * good_rate - 5.195 * bb_rate * good_rate) |> 
+  mutate(SIERA = if_else(good_rate > 0, SIERA - 6.664 * good_rate^2, SIERA + 6.664 * good_rate^2)) |> 
+  mutate(across(where(is.numeric), ~round(.x, 2))) |> 
+  left_join(stats |> filter(year == 2026) |> select(pitcher, era, ip), by = join_by(pitcher)) |> 
+  filter(ip > 10) |> 
+  arrange(SIERA) |> 
+  ggplot(aes(x = k_rate - bb_rate, y = SIERA)) +
+  geom_point()
+```
+
+6.145 - 16.986(SO/PA) + 11.434(BB/PA) - 1.858((GB-FB-PU)/PA) + 7.653((SO/PA)^2) +/- 6.664(((GB-FB-PU)/PA)^2) + 10.130(SO/PA)((GB-FB-PU)/PA) - 5.195(BB/PA)*((GB-FB-PU)/PA)
+
+
+```{r}
+inning_id <- vector("integer", nrow(results))
+inning_id[1] <- 1
+
+for (i in 2:nrow(results)) {
+  if (results$outs[i] == 0 & results$runners[i] == 0 & !results$HOMERUN[i-1]) {
+  inning_id[i] <- inning_id[i-1] + 1
+} else(
+  inning_id[i] <- inning_id[i-1]
+)
+}
+
+run_exp_df <- results |> 
+  mutate(inning_id = inning_id) |> 
+  group_by(inning_id) |> 
+  mutate(runs = cumsum(runs)) |> 
+  mutate(runs_rem = max(runs) - runs) |> 
+  group_by(outs, runners) |> 
+  summarise(run_exp = round(mean(runs_rem), 2)) |> 
+  arrange(outs, runners)
+
+results |> 
+  left_join(run_exp_df, by = join_by(outs, runners)) |> 
+  mutate(next_outs = if_else(!is.na(lead(outs)), lead(outs), 0),
+         next_runners = if_else(!is.na(lead(runners)), lead(runners), 0)) |> 
+  left_join(run_exp_df |> rename(next_run_exp = run_exp), by = join_by(next_outs == outs, next_runners == runners)) |> 
+  mutate(re24 = if_else(next_outs != 0 | next_runners != 0, next_run_exp - run_exp + runs, runs - run_exp)) |>
+  group_by(pa_result) |> 
+  summarise(n = n(), re24 = mean(re24), RE24 = mean(RE24))
+
+```
+
+```{r holding runners}
+results |> 
+  filter(pitcher %in% c("Schmidt", "Nussbaum", "Man", "Rowley", "Wisely", "Strezo", "Chou-Green",
+                        "Addison", "Mizuno", "Ramirez"),
+         runners %in% c(1, 2, 12, 13)) |> 
+  count(pitcher) |> 
+  left_join(data.frame(pitcher = c("Schmidt", "Nussbaum", "Man", "Rowley", "Wisely", "Strezo", "Chou-Green",
+                        "Addison", "Mizuno", "Ramirez"),
+                  steals = c(9, 8, 5, 5, 5, 3, 2, 4, 2, 2),
+                  att = c(10, 8, 6, 6, 6, 6, 5, 4, 2, 2)), 
+            by = join_by(pitcher)) |> 
+  mutate(sb_rate = steals / n, att_rate = att / n) |> 
+  mutate(across(c(sb_rate, att_rate), ~ 100 * round(.x, 3))) |> 
+  arrange(desc(att_rate))
+```
+
+```{r getting ahead in the count}
+results |> 
+  mutate(FPSTRIKE = pa_ID %in% 
+           (pitches |> filter(count == "0-0" & !BALL) |> pull(pa_ID))) |> 
+  group_by(FPSTRIKE) |> 
+  results_summary()
+
+results |> 
+  group_by(`2/3`) |> 
+  results_summary()
+
+results |> 
+  left_join(pitches |> count(pa_ID), by = join_by(pa_ID)) |> 
+  group_by(n) |> 
+  results_summary() |> 
+  ggplot(aes(x = n, y = xwOBACON)) +
+  geom_col()
+```
+
+```{r}
+stats |> 
+  filter(year == 2026, ip > 5) |> 
+  select(pitcher, era) |> 
+  left_join(results |> group_by(pitcher) |> results_summary(), by = join_by(pitcher)) |> 
+ggplot(aes(x = wOBA, y = era)) +
+  geom_point() +
+  geom_text(aes(label = pitcher)) +
+  geom_abline(slope = 41.8, intercept = -10.1)
+# - 11.9 + (47.8 * xwOBA)
+```
+
+```{r}
+results |> 
+  left_join(charts |> 
+  mutate(t25bb = 
+           (str_detect(opponent, "Johns") & hitter %in% c(2, 24)) |
+           (opponent == "Concordia" & hitter == 12) |
+           (opponent == "Bethel" & hitter %in% c(1, 4, 9, 12, 13, 22, 23)) |
+           (opponent == "Ausgburg" & hitter %in% c(6, 8, 12)) |
+           (opponent == "Scholastica" & hitter %in% c(1, 29, 32)) |
+           (opponent == "Olaf" & hitter == 17) |
+           (opponent == "Carleton" & hitter == 13) |
+           (opponent == "Gustavus" & hitter %in% c(9, 13)) |
+           (str_detect(opponent, "Marys") & hitter %in% c(1, 7, 11)) |
+           (opponent == "Hamline" & hitter == 6)
+         ) |>
+  select(pitch_ID, t25bb), by = join_by(pitch_ID)) |> 
+  group_by(t25bb) |> 
+  results_summary()
+  
+```
+
+```{r}
+charts |> 
+  group_by(pa_ID) |> 
+  mutate(balls = if_else(!is.na(pa_result), 0, cumsum(pitch_result == "B")),
+         strikes = if_else(!is.na(pa_result), 0, cumsum(pitch_result != "B"))) |> 
+  mutate(strikes = if_else(strikes > 2, 2, strikes)) |> 
+  ungroup() |> 
+  mutate(count2 = if_else(pitch_ID == 1, "0-0", str_c(lag(balls), lag(strikes), sep = "-"))) |> 
+  select(pitch_ID, pitch_result, count, count2, balls, strikes) |> 
+  filter(count != count2)
+
+charts |> 
+  mutate(pa_ID2 = cumsum(!is.na(lag(pa_result))) + 1) |> 
+  filter(pa_ID != pa_ID2)
+  elect(pa_ID, pa_ID2)
 ```
 

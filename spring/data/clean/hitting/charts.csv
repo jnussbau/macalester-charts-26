@@ -1,0 +1,1075 @@
+pitch_ID,pitch_num,pitcher,handedness,hitter,base_out,pitch_type,velo,pitch_result,waste,pa_result,contact_type,hard_contact,contact_direction,notes,opponent,chase,outs,runners,runners_on,pa_ID,count,count_cat,pitch_type_cat,pa_app,time_through
+1,1,Edwards,R,Peacock,0-0,SL,77.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,1,0-0,even,break,1,1
+2,2,Edwards,R,Peacock,0-0,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,1,1-0,behind,fast,1,1
+3,3,Edwards,R,Peacock,0-0,FF,82.2,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,1,2-0,behind,fast,1,1
+4,4,Edwards,R,Peacock,0-0,FF,82.3,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,1,3-0,behind,fast,1,1
+5,5,Edwards,R,Peacock,0-0,SL,NA,B,FALSE,BB,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,1,3-1,behind,break,1,1
+6,6,Edwards,R,McCaskey,0-1,FF,81.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,2,0-0,even,fast,2,1
+7,7,Edwards,R,McCaskey,0-1,SL,77.1,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,2,0-1,ahead,break,2,1
+8,8,Edwards,R,McCaskey,0-1,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,2,0-2,ahead,fast,2,1
+9,9,Edwards,R,McCaskey,0-2,SL,76.9,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,2,1-2,ahead,break,2,1
+10,10,Edwards,R,McCaskey,0-2,SL,77.3,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,2,2-2,ahead,break,2,1
+11,11,Edwards,R,McMurray,1-2,SL,76.3,IN PLAY,FALSE,OUT,FLY,FALSE,PULLED,NA,Johns,NA,1,2,Runner(s) On,3,0-0,even,break,3,1
+12,12,Edwards,R,Lander,2-2,FF,82.6,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,4,0-0,even,fast,4,1
+13,13,Edwards,R,Lander,2-2,SL,79.3,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,4,0-1,ahead,break,4,1
+14,14,Edwards,R,Lander,2-2,SL,78,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,4,1-1,even,break,4,1
+15,15,Edwards,R,Lander,2-2,FF,84.4,IN PLAY,FALSE,1B,GROUND,FALSE,OPPOSITE,NA,Johns,NA,2,2,Runner(s) On,4,2-1,behind,fast,4,1
+16,16,Edwards,R,"Alexander, N",2-2,FF,84.8,IN PLAY,FALSE,OUT,GROUND,TRUE,PULLED,NA,Johns,NA,2,2,Runner(s) On,5,0-0,even,fast,5,1
+17,17,Edwards,R,Munoz,0-0,SL,78.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,6,0-0,even,break,6,1
+18,18,Edwards,R,Munoz,0-0,FF,84.1,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Johns,NA,0,0,Nobody On,6,0-1,ahead,fast,6,1
+19,19,Edwards,R,Planko,0-1,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,7,0-0,even,fast,7,1
+20,20,Edwards,R,Planko,0-1,SL,76.8,IN PLAY,FALSE,OUT,LINE,FALSE,MIDDLE,NA,Johns,NA,0,1,Runner(s) On,7,1-0,behind,break,7,1
+21,21,Edwards,R,Jones,1-1,FF,83.3,IN PLAY,FALSE,2B,FLY,TRUE,OPPOSITE,NA,Johns,NA,1,1,Runner(s) On,8,0-0,even,fast,8,1
+22,22,Edwards,R,Gumagay,1-23,SL,78.8,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,23,Runner(s) On,9,0-0,even,break,9,1
+23,23,Edwards,R,Gumagay,1-23,SL,77.8,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,23,Runner(s) On,9,1-0,behind,break,9,1
+24,24,Edwards,R,Gumagay,1-23,FF,85.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,23,Runner(s) On,9,1-1,even,fast,9,1
+25,25,Edwards,R,Gumagay,1-23,SL,79.6,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns,NA,1,23,Runner(s) On,9,2-1,behind,break,9,1
+26,26,Edwards,R,Peacock,2-23,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,23,Runner(s) On,10,0-0,even,break,10,2
+27,27,Edwards,R,Peacock,2-23,FF,82.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,23,Runner(s) On,10,1-0,behind,fast,10,2
+28,28,Edwards,R,Peacock,2-23,SL,78.6,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,23,Runner(s) On,10,1-1,even,break,10,2
+29,29,Edwards,R,Peacock,2-23,CH,79.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,23,Runner(s) On,10,1-2,ahead,off,10,2
+30,30,Edwards,R,Peacock,2-23,SL,79.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,23,Runner(s) On,10,1-2,ahead,break,10,2
+31,31,Edwards,R,Peacock,2-23,SL,80.4,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,maybe CH? not a good look,Johns,NA,2,23,Runner(s) On,10,2-2,ahead,break,10,2
+32,32,Edwards,R,McCaskey,0-0,FF,83.1,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,11,0-0,even,fast,11,2
+33,33,Edwards,R,McCaskey,0-0,SL,78.9,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,11,0-1,ahead,break,11,2
+34,34,Edwards,R,McCaskey,0-0,SL,79.4,B,FALSE,NA,NA,NA,NA,will yank FC/SL with 2 strikes,Johns,NA,0,0,Nobody On,11,0-2,ahead,break,11,2
+35,35,Edwards,R,McCaskey,0-0,SL,79.7,IN PLAY,FALSE,OUT,POP,FALSE,OPPOSITE,NA,Johns,NA,0,0,Nobody On,11,1-2,ahead,break,11,2
+36,36,Edwards,R,McMurray,1-0,SL,78.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,12,0-0,even,break,12,2
+37,37,Edwards,R,McMurray,1-0,FF,84.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,12,1-0,behind,fast,12,2
+38,38,Edwards,R,McMurray,1-0,SL,78.7,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,12,1-1,even,break,12,2
+39,39,Edwards,R,McMurray,1-0,CH,79.9,B,FALSE,NA,NA,NA,NA,leaving CH arm,Johns,NA,1,0,Nobody On,12,1-2,ahead,off,12,2
+40,40,Edwards,R,McMurray,1-0,SL,78.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,12,2-2,ahead,break,12,2
+41,41,Edwards,R,McMurray,1-0,FF,85.9,IN PLAY,FALSE,OUT,POP,FALSE,MIDDLE,NA,Johns,NA,1,0,Nobody On,12,3-2,even,fast,12,2
+42,42,Edwards,R,Lander,2-0,FF,84.2,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,13,0-0,even,fast,13,2
+43,43,Edwards,R,Lander,2-0,SL,80.4,IN PLAY,FALSE,E,GROUND,FALSE,PULLED,NA,Johns,NA,2,0,Nobody On,13,0-1,ahead,break,13,2
+44,44,Edwards,R,"Alexander, N",2-1,SL,77.1,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,14,0-0,even,break,14,2
+45,45,Edwards,R,"Alexander, N",2-1,SL,77.5,IN PLAY,FALSE,OUT,FLY,FALSE,PULLED,NA,Johns,NA,2,1,Runner(s) On,14,0-1,ahead,break,14,2
+46,46,Edwards,R,Munoz,0-0,FF,84.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,15,0-0,even,fast,15,2
+47,47,Edwards,R,Munoz,0-0,SL,79.8,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,15,0-1,ahead,break,15,2
+48,48,Edwards,R,Munoz,0-0,SL,80.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,15,0-2,ahead,break,15,2
+49,49,Edwards,R,Munoz,0-0,FF,86.4,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,15,1-2,ahead,fast,15,2
+50,50,Edwards,R,Munoz,0-0,SL,80.2,CS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,15,2-2,ahead,break,15,2
+51,51,Edwards,R,Planko,1-0,SL,79.3,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,16,0-0,even,break,16,2
+52,52,Edwards,R,Planko,1-0,SL,80.4,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,16,0-1,ahead,break,16,2
+53,53,Edwards,R,Planko,1-0,SL,80.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,16,0-2,ahead,break,16,2
+54,54,Edwards,R,Planko,1-0,SL,80.7,IN PLAY,FALSE,OUT,LINE,TRUE,OPPOSITE,NA,Johns,NA,1,0,Nobody On,16,1-2,ahead,break,16,2
+55,55,Edwards,R,Jones,2-0,FF,84.3,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,0-0,even,fast,17,2
+56,56,Edwards,R,Jones,2-0,SL,78.7,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,1-0,behind,break,17,2
+57,57,Edwards,R,Jones,2-0,SL,77.9,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,1-1,even,break,17,2
+58,58,Edwards,R,Jones,2-0,FF,84.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,2-1,behind,fast,17,2
+59,59,Edwards,R,Jones,2-0,SL,78.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,3-1,behind,break,17,2
+60,60,Edwards,R,Jones,2-0,SL,79.3,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,2,0,Nobody On,17,3-2,even,break,17,2
+61,61,Edwards,R,Gumagay,0-0,SL,77.7,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,18,0-0,even,break,18,2
+62,62,Edwards,R,Gumagay,0-0,FF,82.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,18,1-0,behind,fast,18,2
+63,63,Edwards,R,Gumagay,0-0,SL,77.8,IN PLAY,FALSE,HR,FLY,TRUE,PULLED,NA,Johns,NA,0,0,Nobody On,18,2-0,behind,break,18,2
+64,64,Edwards,R,Peacock,0-0,CH,NA,IN PLAY,FALSE,E,FLY,FALSE,OPPOSITE,nice catch bozo,Johns,NA,0,0,Nobody On,19,0-0,even,off,19,3+
+65,65,Edwards,R,McCaskey,0-2,SL,76.3,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,20,0-0,even,break,20,3+
+66,66,Edwards,R,McCaskey,0-2,SL,77.4,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,20,0-1,ahead,break,20,3+
+67,67,Edwards,R,McCaskey,0-2,SL,78.4,IN PLAY,FALSE,OUT,LINE,FALSE,MIDDLE,NA,Johns,NA,0,2,Runner(s) On,20,0-2,ahead,break,20,3+
+68,68,Edwards,R,McMurray,1-2,SL,78.8,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,2,Runner(s) On,21,0-0,even,break,21,3+
+69,69,Edwards,R,McMurray,1-2,SL,NA,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns,NA,1,2,Runner(s) On,21,0-1,ahead,break,21,3+
+70,70,Edwards,R,Lander,2-3,SL,79.1,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,0-0,even,break,22,3+
+71,71,Edwards,R,Lander,2-3,FF,85.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,0-1,ahead,fast,22,3+
+72,72,Edwards,R,Lander,2-3,SL,79.1,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,1-1,even,break,22,3+
+73,73,Edwards,R,Lander,2-3,SL,79,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,1-2,ahead,break,22,3+
+74,74,Edwards,R,Lander,2-3,FF,83.8,B,TRUE,NA,NA,NA,NA,will overthrow 4 with 2S,Johns,NA,2,3,Runner(s) On,22,1-2,ahead,fast,22,3+
+75,75,Edwards,R,Lander,2-3,SL,78.6,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,2-2,ahead,break,22,3+
+76,76,Edwards,R,Lander,2-3,SL,80.4,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,2-2,ahead,break,22,3+
+77,77,Edwards,R,Lander,2-3,SL,NA,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,2-2,ahead,break,22,3+
+78,78,Edwards,R,Lander,2-3,SL,80,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,22,3-2,even,break,22,3+
+79,79,Edwards,R,Lander,2-3,FF,84.8,B,FALSE,BB,NA,NA,NA,"long PA, lots of FC/SL",Johns,NA,2,3,Runner(s) On,22,3-2,even,fast,22,3+
+80,80,Edwards,R,"Alexander, N",2-13,SL,78.8,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,23,0-0,even,break,23,3+
+81,81,Edwards,R,"Alexander, N",2-13,SL,77.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,23,1-0,behind,break,23,3+
+82,82,Edwards,R,"Alexander, N",2-13,SL,76.9,F,TRUE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,23,1-1,even,break,23,3+
+83,83,Edwards,R,"Alexander, N",2-13,SL,78.6,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,23,1-2,ahead,break,23,3+
+84,84,Edwards,R,Munoz,0-0,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,24,0-0,even,fast,24,3+
+85,85,Edwards,R,Munoz,0-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,24,1-0,behind,fast,24,3+
+86,86,Edwards,R,Munoz,0-0,SL,77.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,24,2-0,behind,break,24,3+
+87,87,Edwards,R,Munoz,0-0,FF,82.5,B,TRUE,BB,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,24,3-0,behind,fast,24,3+
+88,88,Edwards,R,Planko,0-1,FF,82.8,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,25,0-0,even,fast,25,3+
+89,89,Edwards,R,Planko,0-1,SL,77.8,B,FALSE,NA,NA,NA,NA,wp,Johns,NA,0,1,Runner(s) On,25,0-1,ahead,break,25,3+
+90,90,Edwards,R,Planko,0-2,SL,77.6,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,25,1-1,even,break,25,3+
+91,91,Edwards,R,Planko,0-2,SL,78.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,25,1-2,ahead,break,25,3+
+92,92,Edwards,R,Planko,0-2,SL,77.1,IN PLAY,FALSE,1B,LINE,TRUE,PULLED,NA,Johns,NA,0,2,Runner(s) On,25,2-2,ahead,break,25,3+
+93,93,Edwards,R,Jones,0-13,SL,75.4,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,13,Runner(s) On,26,0-0,even,break,26,3+
+94,94,Edwards,R,Jones,0-13,SL,77,B,FALSE,NA,NA,NA,NA,sb,Johns,NA,0,13,Runner(s) On,26,0-1,ahead,break,26,3+
+95,95,Edwards,R,Jones,0-23,FF,83.3,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,23,Runner(s) On,26,1-1,even,fast,26,3+
+96,96,Edwards,R,Jones,0-23,SL,77.4,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,23,Runner(s) On,26,1-2,ahead,break,26,3+
+97,97,Edwards,R,Gumagay,1-23,FF,83.6,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,23,Runner(s) On,27,0-0,even,fast,27,3+
+98,98,Edwards,R,Gumagay,1-23,SL,77.6,IN PLAY,FALSE,OUT,BUNT,FALSE,MIDDLE,NA,Johns,NA,1,23,Runner(s) On,27,0-1,ahead,break,27,3+
+99,99,Edwards,R,Peacock,2-13,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,28,0-0,even,off,28,3+
+100,100,Edwards,R,Peacock,2-13,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,28,1-0,behind,break,28,3+
+101,101,Edwards,R,Peacock,2-13,SL,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,28,1-1,even,break,28,3+
+102,102,Edwards,R,Peacock,2-13,SL,75.2,CS,FALSE,K,NA,NA,NA,NA,Johns,NA,2,13,Runner(s) On,28,1-2,ahead,break,28,3+
+103,103,Edwards,R,McCaskey,0-0,SL,75.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,29,0-0,even,break,29,3+
+104,104,Edwards,R,McCaskey,0-0,CH,77.4,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,29,0-1,ahead,off,29,3+
+105,105,Edwards,R,McCaskey,0-0,SL,77.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,29,0-2,ahead,break,29,3+
+106,106,Edwards,R,McCaskey,0-0,FF,83.2,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,29,1-2,ahead,fast,29,3+
+107,107,Edwards,R,McCaskey,0-0,SL,76,IN PLAY,FALSE,OUT,POP,FALSE,PULLED,NA,Johns,NA,0,0,Nobody On,29,2-2,ahead,break,29,3+
+108,108,Edwards,R,McMurray,1-0,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,30,0-0,even,break,30,3+
+109,109,Edwards,R,McMurray,1-0,SL,77.1,IN PLAY,FALSE,1B,GROUND,TRUE,PULLED,NA,Johns,NA,1,0,Nobody On,30,1-0,behind,break,30,3+
+110,110,Edwards,R,Davison,1-1,CH,75.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,31,0-0,even,off,31,3+
+111,111,Edwards,R,Davison,1-1,SL,75.3,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,31,1-0,behind,break,31,3+
+112,112,Edwards,R,Davison,1-1,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,31,2-0,behind,fast,31,3+
+113,113,Edwards,R,Davison,1-1,FF,82.2,B,FALSE,BB,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,31,3-0,behind,fast,31,3+
+114,114,Edwards,R,"Alexander, N",1-12,SL,76.7,IN PLAY,FALSE,1B,LINE,TRUE,PULLED,NA,Johns,NA,1,12,Runner(s) On,32,0-0,even,break,32,3+
+115,1,Hoen,R,Peacock,0-0,CH,80.8,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,33,0-0,even,off,1,1
+116,2,Hoen,R,Peacock,0-0,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,33,0-1,ahead,off,1,1
+117,3,Hoen,R,Peacock,0-0,CH,NA,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,NA,Johns,NA,0,0,Nobody On,33,1-1,even,off,1,1
+118,4,Hoen,R,McCaskey,0-1,FF,84.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,34,0-0,even,fast,2,1
+119,5,Hoen,R,McCaskey,0-1,SL,76.4,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,34,1-0,behind,break,2,1
+120,6,Hoen,R,McCaskey,0-1,CH,77.6,B,FALSE,NA,NA,NA,NA,PO after 2 pitches -> SB,Johns,NA,0,1,Runner(s) On,34,1-1,even,off,2,1
+121,7,Hoen,R,McCaskey,0-2,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,34,2-1,behind,fast,2,1
+122,8,Hoen,R,McCaskey,0-2,FF,84.4,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,34,3-1,behind,fast,2,1
+123,9,Hoen,R,McCaskey,0-2,SL,77.7,B,FALSE,BB,NA,NA,NA,NA,Johns,NA,0,2,Runner(s) On,34,3-2,even,break,2,1
+124,10,Hoen,R,McMurray,0-12,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,12,Runner(s) On,35,0-0,even,off,3,1
+125,11,Hoen,R,McMurray,0-12,FF,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,12,Runner(s) On,35,1-0,behind,fast,3,1
+126,12,Hoen,R,McMurray,0-12,CH,NA,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,12,Runner(s) On,35,1-1,even,off,3,1
+127,13,Hoen,R,McMurray,0-12,CH,NA,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,12,Runner(s) On,35,1-2,ahead,off,3,1
+128,14,Hoen,R,"Alexander, N",1-12,FF,83.4,F,FALSE,NA,NA,NA,NA,runny??,Johns,NA,1,12,Runner(s) On,36,0-0,even,fast,4,1
+129,15,Hoen,R,"Alexander, N",1-12,SL,78.9,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,dp,Johns,NA,1,12,Runner(s) On,36,0-1,ahead,break,4,1
+130,16,Hoen,R,Munoz,0-0,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,37,0-0,even,fast,5,1
+131,17,Hoen,R,Munoz,0-0,SL,76.4,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,37,1-0,behind,break,5,1
+132,18,Hoen,R,Munoz,0-0,SL,77.1,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,37,1-1,even,break,5,1
+133,19,Hoen,R,Munoz,0-0,SL,75.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,37,1-2,ahead,break,5,1
+134,20,Hoen,R,Munoz,0-0,FF,84.4,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Johns,NA,0,0,Nobody On,37,1-2,ahead,fast,5,1
+135,21,Hoen,R,Planko,0-1,SL,75.9,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,38,0-0,even,break,6,1
+136,22,Hoen,R,Planko,0-1,SL,75.6,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,38,0-1,ahead,break,6,1
+137,23,Hoen,R,Planko,0-1,SL,77.3,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,38,0-2,ahead,break,6,1
+138,24,Hoen,R,Planko,0-1,SL,75.1,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,38,0-2,ahead,break,6,1
+139,25,Hoen,R,Planko,0-1,FF,83.8,CS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,38,0-2,ahead,fast,6,1
+140,26,Hoen,R,Jones,1-1,SL,75.9,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,1,1,Runner(s) On,39,0-0,even,break,7,1
+141,27,Hoen,R,Gumagay,2-2,FF,84.7,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,40,0-0,even,fast,8,1
+142,28,Hoen,R,Gumagay,2-2,SL,76.8,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,40,1-0,behind,break,8,1
+143,29,Hoen,R,Gumagay,2-2,FF,84.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,40,1-1,even,fast,8,1
+144,30,Hoen,R,Gumagay,2-2,SL,76,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,40,2-1,behind,break,8,1
+145,31,Hoen,R,Gumagay,2-2,SL,79.8,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,2,2,Runner(s) On,40,2-2,ahead,break,8,1
+146,32,Hoen,R,Paulsen,0-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,41,0-0,even,fast,9,1
+147,33,Hoen,R,Paulsen,0-0,FF,83.3,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,41,1-0,behind,fast,9,1
+148,34,Hoen,R,Paulsen,0-0,SL,76.3,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,0,0,Nobody On,41,1-1,even,break,9,1
+149,35,Hoen,R,Peacock,1-0,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,42,0-0,even,fast,10,2
+150,36,Hoen,R,Peacock,1-0,CH,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,42,1-0,behind,off,10,2
+151,37,Hoen,R,Peacock,1-0,CH,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,42,1-1,even,off,10,2
+152,38,Hoen,R,Peacock,1-0,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,42,1-2,ahead,fast,10,2
+153,39,Hoen,R,Peacock,1-0,CH,NA,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,42,2-2,ahead,off,10,2
+154,40,Hoen,R,McCaskey,2-0,SL,77.6,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,2,0,Nobody On,43,0-0,even,break,11,2
+155,41,Hoen,R,McMurray,0-0,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,44,0-0,even,fast,12,2
+156,42,Hoen,R,McMurray,0-0,CH,NA,IN PLAY,FALSE,1B,LINE,FALSE,PULLED,NA,Johns,NA,0,0,Nobody On,44,1-0,behind,off,12,2
+157,43,Hoen,R,"Alexander, N",0-1,SL,77,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,45,0-0,even,break,13,2
+158,44,Hoen,R,"Alexander, N",0-1,FF,81.3,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,45,1-0,behind,fast,13,2
+159,45,Hoen,R,"Alexander, N",0-1,FF,NA,B,FALSE,NA,NA,NA,NA,runny again,Johns,NA,0,1,Runner(s) On,45,2-0,behind,fast,13,2
+160,46,Hoen,R,"Alexander, N",0-1,FF,80.6,B,TRUE,BB,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,45,3-0,behind,fast,13,2
+161,47,Hoen,R,Munoz,0-12,SL,75.4,CS,FALSE,NA,NA,NA,NA,possible CH,Johns,NA,0,12,Runner(s) On,46,0-0,even,break,14,2
+162,48,Hoen,R,Munoz,0-12,SL,75.9,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,0,12,Runner(s) On,46,0-1,ahead,break,14,2
+163,49,Hoen,R,Planko,2-2,FF,83.1,IN PLAY,FALSE,1B,FLY,TRUE,OPPOSITE,NA,Johns,NA,2,2,Runner(s) On,47,0-0,even,fast,15,2
+164,50,Hoen,R,Jones,2-1,SL,75.4,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,48,0-0,even,break,16,2
+165,51,Hoen,R,Jones,2-1,SL,75.6,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,48,0-1,ahead,break,16,2
+166,52,Hoen,R,Jones,2-1,SL,75.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,48,0-2,ahead,break,16,2
+167,53,Hoen,R,Jones,2-1,FF,85.2,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns,NA,2,1,Runner(s) On,48,1-2,ahead,fast,16,2
+168,54,Hoen,R,Gumagay,0-0,SL,74.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,49,0-0,even,break,17,2
+169,55,Hoen,R,Gumagay,0-0,SL,75.9,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,49,0-1,ahead,break,17,2
+170,56,Hoen,R,Gumagay,0-0,FF,85,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,49,0-2,ahead,fast,17,2
+171,57,Hoen,R,Gumagay,0-0,SL,76.9,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,49,1-2,ahead,break,17,2
+172,58,Hoen,R,Gumagay,0-0,SL,77.3,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns,NA,0,0,Nobody On,49,2-2,ahead,break,17,2
+173,59,Hoen,R,Paulsen,1-0,FF,84.4,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,50,0-0,even,fast,18,2
+174,60,Hoen,R,Paulsen,1-0,SL,77.3,IN PLAY,FALSE,2B,FLY,TRUE,MIDDLE,NA,Johns,NA,1,0,Nobody On,50,0-1,ahead,break,18,2
+175,61,Hoen,R,Peacock,1-2,CH,73.5,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,2,Runner(s) On,51,0-0,even,off,19,3+
+176,62,Hoen,R,Peacock,1-2,CH,NA,B,FALSE,NA,NA,NA,NA,"ASK, CH or SL",Johns,NA,1,2,Runner(s) On,51,0-1,ahead,off,19,3+
+177,63,Hoen,R,Peacock,1-2,SL,NA,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,1,2,Runner(s) On,51,1-1,even,break,19,3+
+178,64,Hoen,R,McCaskey,2-3,FF,83.9,B,FALSE,NA,NA,NA,NA,is he throwing CH to RHH,Johns,NA,2,3,Runner(s) On,52,0-0,even,fast,20,3+
+179,65,Hoen,R,McCaskey,2-3,SL,75.6,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,52,1-0,behind,break,20,3+
+180,66,Hoen,R,McCaskey,2-3,SL,76.8,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,52,1-1,even,break,20,3+
+181,67,Hoen,R,McCaskey,2-3,FF,82.8,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,52,2-1,behind,fast,20,3+
+182,68,Hoen,R,McCaskey,2-3,FF,83.6,B,FALSE,BB,NA,NA,NA,NA,Johns,NA,2,3,Runner(s) On,52,3-1,behind,fast,20,3+
+183,69,Hoen,R,McMurray,2-13,SL,NA,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Johns,NA,2,13,Runner(s) On,53,0-0,even,break,21,3+
+184,70,Hoen,R,"Alexander, N",0-0,SL,74.9,IN PLAY,FALSE,E,GROUND,TRUE,PULLED,NA,Johns,NA,0,0,Nobody On,54,0-0,even,break,22,3+
+185,71,Hoen,R,Munoz,1-0,FF,84.4,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,55,0-0,even,fast,23,3+
+186,72,Hoen,R,Munoz,1-0,SL,76.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,55,0-1,ahead,break,23,3+
+187,73,Hoen,R,Munoz,1-0,SL,76.6,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,55,1-1,even,break,23,3+
+188,74,Hoen,R,Munoz,1-0,FF,83.5,IN PLAY,FALSE,OUT,POP,FALSE,OPPOSITE,NA,Johns,NA,1,0,Nobody On,55,2-1,behind,fast,23,3+
+189,75,Hoen,R,Planko,2-0,SL,76.4,IN PLAY,FALSE,1B,LINE,TRUE,PULLED,NA,Johns,NA,2,0,Nobody On,56,0-0,even,break,24,3+
+190,76,Hoen,R,Jones,2-1,SL,76.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,57,0-0,even,break,25,3+
+191,77,Hoen,R,Jones,2-1,FF,84,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,57,1-0,behind,fast,25,3+
+192,78,Hoen,R,Jones,2-1,FF,83.1,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,57,2-0,behind,fast,25,3+
+193,79,Hoen,R,Jones,2-1,SL,75.6,IN PLAY,FALSE,OUT,GROUND,TRUE,MIDDLE,NA,Johns,NA,2,1,Runner(s) On,57,2-1,behind,break,25,3+
+194,80,Hoen,R,Gumagay,0-0,FF,81.9,IN PLAY,FALSE,1B,LINE,TRUE,PULLED,NA,Johns,NA,0,0,Nobody On,58,0-0,even,fast,26,3+
+195,81,Hoen,R,Paulsen,0-1,FF,81.3,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,59,0-0,even,fast,27,3+
+196,82,Hoen,R,Paulsen,0-1,SL,73.7,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,59,1-0,behind,break,27,3+
+197,83,Hoen,R,Paulsen,0-1,SL,74.5,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,59,1-1,even,break,27,3+
+198,84,Hoen,R,Paulsen,0-1,FF,84.1,CS,FALSE,K,NA,NA,NA,NA,Johns,NA,0,1,Runner(s) On,59,1-2,ahead,fast,27,3+
+199,85,Hoen,R,Peacock,1-1,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,60,0-0,even,off,28,3+
+200,86,Hoen,R,Peacock,1-1,CH,NA,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns,NA,1,1,Runner(s) On,60,1-0,behind,off,28,3+
+201,87,Hoen,R,McCaskey,2-2,SL,76,IN PLAY,FALSE,1B,GROUND,FALSE,PULLED,NA,Johns,NA,2,2,Runner(s) On,61,0-0,even,break,29,3+
+202,88,Hoen,R,McMurray,2-1,CH,72.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,62,0-0,even,off,30,3+
+203,89,Hoen,R,McMurray,2-1,SL,73.4,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,62,1-0,behind,break,30,3+
+204,90,Hoen,R,McMurray,2-1,CH,NA,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,62,1-1,even,off,30,3+
+205,91,Hoen,R,McMurray,2-1,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,62,1-2,ahead,break,30,3+
+206,92,Hoen,R,McMurray,2-1,CH,NA,IN PLAY,FALSE,1B,POP,FALSE,OPPOSITE,NA,Johns,NA,2,1,Runner(s) On,62,1-2,ahead,off,30,3+
+207,93,Hoen,R,Davison,2-12,CH,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,12,Runner(s) On,63,0-0,even,off,31,3+
+208,94,Hoen,R,Davison,2-12,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,12,Runner(s) On,63,0-1,ahead,off,31,3+
+209,95,Hoen,R,Davison,2-12,SL,73.7,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,12,Runner(s) On,63,1-1,even,break,31,3+
+210,96,Hoen,R,Davison,2-12,CH,NA,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,2,12,Runner(s) On,63,1-2,ahead,off,31,3+
+211,1,Drkula,R,Oberdorfer,0-0,SL,74.4,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,64,0-0,even,break,1,1
+212,2,Drkula,R,Oberdorfer,0-0,FF,83.3,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,64,1-0,behind,fast,1,1
+213,3,Drkula,R,Oberdorfer,0-0,SL,76.2,B,FALSE,NA,NA,NA,NA,"""thats a nice pitch"" -bk",Johns,NA,0,0,Nobody On,64,1-1,even,break,1,1
+214,4,Drkula,R,Oberdorfer,0-0,SL,75.8,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,0,0,Nobody On,64,2-1,behind,break,1,1
+215,5,Drkula,R,Oberdorfer,0-0,FF,82.4,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns,NA,0,0,Nobody On,64,2-2,ahead,fast,1,1
+216,6,Drkula,R,Planko,1-0,FF,84.5,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,65,0-0,even,fast,2,1
+217,7,Drkula,R,Planko,1-0,SL,76.8,F,FALSE,NA,NA,NA,NA,sweepy slider,Johns,NA,1,0,Nobody On,65,0-1,ahead,break,2,1
+218,8,Drkula,R,Planko,1-0,SL,78.3,B,FALSE,NA,NA,NA,NA,diff breaking ball for sure,Johns,NA,1,0,Nobody On,65,0-2,ahead,break,2,1
+219,9,Drkula,R,Planko,1-0,CB,72.1,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,65,1-2,ahead,break,2,1
+220,10,Drkula,R,Planko,1-0,FF,84.3,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,65,2-2,ahead,fast,2,1
+221,11,Drkula,R,Planko,1-0,SL,75.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,65,2-2,ahead,break,2,1
+222,12,Drkula,R,Planko,1-0,FF,84.2,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,0,Nobody On,65,3-2,even,fast,2,1
+223,13,Drkula,R,Planko,1-0,SL,76.7,IN PLAY,FALSE,E,GROUND,FALSE,PULLED,NA,Johns,NA,1,0,Nobody On,65,3-2,even,break,2,1
+224,14,Drkula,R,Jones,1-1,FF,82.4,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,66,0-0,even,fast,3,1
+225,15,Drkula,R,Jones,1-1,CB,72.6,SS,FALSE,NA,NA,NA,NA,slurv-ey,Johns,NA,1,1,Runner(s) On,66,1-0,behind,break,3,1
+226,16,Drkula,R,Jones,1-1,CB,73.8,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,66,1-1,even,break,3,1
+227,17,Drkula,R,Jones,1-1,CB,72.8,SS,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,66,2-1,behind,break,3,1
+228,18,Drkula,R,Jones,1-1,SL,75.1,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,66,2-2,ahead,break,3,1
+229,19,Drkula,R,Jones,1-1,CB,73.5,SS,FALSE,K,NA,NA,NA,NA,Johns,NA,1,1,Runner(s) On,66,3-2,even,break,3,1
+230,20,Drkula,R,Gumagay,2-1,SL,75.2,CS,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,67,0-0,even,break,4,1
+231,21,Drkula,R,Gumagay,2-1,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,67,0-1,ahead,fast,4,1
+232,22,Drkula,R,Gumagay,2-1,SL,74.7,F,FALSE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,67,1-1,even,break,4,1
+233,23,Drkula,R,Gumagay,2-1,CB,73.4,B,TRUE,NA,NA,NA,NA,will spike CB,Johns,NA,2,1,Runner(s) On,67,1-2,ahead,break,4,1
+234,24,Drkula,R,Gumagay,2-1,CB,73.2,B,TRUE,NA,NA,NA,NA,NA,Johns,NA,2,1,Runner(s) On,67,2-2,ahead,break,4,1
+235,25,Drkula,R,Gumagay,2-1,FF,83.1,IN PLAY,FALSE,OUT,POP,FALSE,OPPOSITE,NA,Johns,NA,2,1,Runner(s) On,67,3-2,even,fast,4,1
+236,1,Yotter,R,Peacock,0-0,FF,86.9,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,68,0-0,even,fast,1,1
+237,2,Yotter,R,Peacock,0-0,FF,88.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,68,0-1,ahead,fast,1,1
+238,3,Yotter,R,Peacock,0-0,SL,77.4,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,0,0,Nobody On,68,0-2,ahead,break,1,1
+239,4,Yotter,R,McCaskey,1-0,SL,82.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,69,0-0,even,break,2,1
+240,5,Yotter,R,McCaskey,1-0,FF,88.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,69,0-1,ahead,fast,2,1
+241,6,Yotter,R,McCaskey,1-0,SL,79.8,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,1,0,Nobody On,69,0-2,ahead,break,2,1
+242,7,Yotter,R,McMurray,2-0,FF,88.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,70,0-0,even,fast,3,1
+243,8,Yotter,R,McMurray,2-0,SL,78.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,70,0-1,ahead,break,3,1
+244,9,Yotter,R,McMurray,2-0,FF,87.2,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,70,1-1,even,fast,3,1
+245,10,Yotter,R,McMurray,2-0,SL,80.5,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,2,0,Nobody On,70,1-2,ahead,break,3,1
+246,11,Yotter,R,Lander,0-0,FF,86.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,71,0-0,even,fast,4,1
+247,12,Yotter,R,Lander,0-0,FF,87.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,71,0-1,ahead,fast,4,1
+248,13,Yotter,R,Lander,0-0,FF,85.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,71,1-1,even,fast,4,1
+249,14,Yotter,R,Lander,0-0,FF,87.5,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,71,2-1,behind,fast,4,1
+250,15,Yotter,R,Lander,0-0,SL,79.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,71,2-2,ahead,break,4,1
+251,16,Yotter,R,Lander,0-0,SL,79,SS,FALSE,K,NA,NA,NA,drop 3rd,Hamline,Y,0,0,Nobody On,71,3-2,even,break,4,1
+252,17,Yotter,R,Planko,0-1,SL,75,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,72,0-0,even,break,5,1
+253,18,Yotter,R,Planko,0-1,FF,83.7,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,72,1-0,behind,fast,5,1
+254,19,Yotter,R,Planko,0-1,SL,76.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,72,1-1,even,break,5,1
+255,20,Yotter,R,Planko,0-1,FF,85.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,72,2-1,behind,fast,5,1
+256,21,Yotter,R,Planko,0-1,FF,85.5,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,72,3-1,behind,fast,5,1
+257,22,Yotter,R,Planko,0-1,FF,86.3,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,6-4 fc,Hamline,NA,0,1,Runner(s) On,72,3-2,even,fast,5,1
+258,23,Yotter,R,Munoz,1-1,FF,87,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,73,0-0,even,fast,6,1
+259,24,Yotter,R,Munoz,1-1,SL,79,IN PLAY,FALSE,OUT,POP,FALSE,MIDDLE,NA,Hamline,NA,1,1,Runner(s) On,73,0-1,ahead,break,6,1
+260,25,Yotter,R,Davison,2-1,FF,86.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,74,0-0,even,fast,7,1
+261,26,Yotter,R,Davison,2-1,FF,86.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,74,1-0,behind,fast,7,1
+262,27,Yotter,R,Davison,2-1,FF,85.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,74,1-1,even,fast,7,1
+263,28,Yotter,R,Davison,2-1,FF,88.6,IN PLAY,FALSE,1B,LINE,TRUE,MIDDLE,NA,Hamline,NA,2,1,Runner(s) On,74,2-1,behind,fast,7,1
+264,29,Yotter,R,Jones,2-12,FF,86.5,IN PLAY,FALSE,2B,FLY,TRUE,PULLED,NA,Hamline,NA,2,12,Runner(s) On,75,0-0,even,fast,8,1
+265,30,Yotter,R,Gumagay,2-23,SL,80.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,76,0-0,even,break,9,1
+266,31,Yotter,R,Gumagay,2-23,SL,79.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,76,1-0,behind,break,9,1
+267,32,Yotter,R,Gumagay,2-23,SL,79.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,76,1-1,even,break,9,1
+268,33,Yotter,R,Gumagay,2-23,SL,80.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,76,1-2,ahead,break,9,1
+269,34,Yotter,R,Gumagay,2-23,FF,87.9,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,2,23,Runner(s) On,76,1-2,ahead,fast,9,1
+270,35,Yotter,R,Peacock,0-0,FF,87.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,77,0-0,even,fast,10,2
+271,36,Yotter,R,Peacock,0-0,FF,85.2,IN PLAY,FALSE,1B,BUNT,FALSE,OPPOSITE,NA,Hamline,NA,0,0,Nobody On,77,1-0,behind,fast,10,2
+272,37,Yotter,R,McCaskey,0-1,FF,85.4,IN PLAY,FALSE,1B,BUNT,FALSE,OPPOSITE,NA,Hamline,NA,0,1,Runner(s) On,78,0-0,even,fast,11,2
+273,38,Yotter,R,McMurray,0-12,FF,84.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,12,Runner(s) On,79,0-0,even,fast,12,2
+274,39,Yotter,R,McMurray,0-12,FF,85.4,IN PLAY,FALSE,1B,BUNT,FALSE,OPPOSITE,wtf,Hamline,NA,0,12,Runner(s) On,79,0-1,ahead,fast,12,2
+275,40,Yotter,R,Lander,0-123,FF,84.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,0-0,even,fast,13,2
+276,41,Yotter,R,Lander,0-123,SL,77.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,1-0,behind,break,13,2
+277,42,Yotter,R,Lander,0-123,SL,80.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,1-1,even,break,13,2
+278,43,Yotter,R,Lander,0-123,FF,86.2,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,2-1,behind,fast,13,2
+279,44,Yotter,R,Lander,0-123,SL,79.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,2-2,ahead,break,13,2
+280,45,Yotter,R,Lander,0-123,SL,78.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,123,Runner(s) On,80,3-2,even,break,13,2
+281,46,Yotter,R,Lander,0-123,FF,87.6,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Hamline,NA,0,123,Runner(s) On,80,3-2,even,fast,13,2
+282,47,Yotter,R,Planko,1-12,FF,87.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,81,0-0,even,fast,14,2
+283,48,Yotter,R,Planko,1-12,FF,86.7,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,81,1-0,behind,fast,14,2
+284,49,Yotter,R,Planko,1-12,SL,78.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,81,1-1,even,break,14,2
+285,50,Yotter,R,Planko,1-12,SL,79.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,81,1-2,ahead,break,14,2
+286,51,Yotter,R,Planko,1-12,FF,85.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,81,2-2,ahead,fast,14,2
+287,52,Yotter,R,Planko,1-12,SL,80.5,IN PLAY,FALSE,HR,FLY,TRUE,PULLED,NA,Hamline,NA,1,12,Runner(s) On,81,2-2,ahead,break,14,2
+288,53,Yotter,R,Munoz,1-0,FF,87.2,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Hamline,NA,1,0,Nobody On,82,0-0,even,fast,15,2
+289,54,Yotter,R,Davison,2-0,FF,87.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,0-0,even,fast,16,2
+290,55,Yotter,R,Davison,2-0,FF,86.3,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,1-0,behind,fast,16,2
+291,56,Yotter,R,Davison,2-0,FF,86.4,SS,FALSE,NA,NA,NA,NA,NA,Hamline,Y,2,0,Nobody On,83,1-1,even,fast,16,2
+292,57,Yotter,R,Davison,2-0,FF,86.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,1-2,ahead,fast,16,2
+293,58,Yotter,R,Davison,2-0,SL,78.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,1-2,ahead,break,16,2
+294,59,Yotter,R,Davison,2-0,FF,86.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,2-2,ahead,fast,16,2
+295,60,Yotter,R,Davison,2-0,FF,85,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,83,3-2,even,fast,16,2
+296,61,Yotter,R,Jones,2-1,FF,83.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,84,0-0,even,fast,17,2
+297,62,Yotter,R,Jones,2-1,FF,85.4,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,84,0-1,ahead,fast,17,2
+298,63,Yotter,R,Jones,2-1,SL,77.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,84,0-2,ahead,break,17,2
+299,64,Yotter,R,Jones,2-1,SL,77.9,CS,FALSE,K,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,84,1-2,ahead,break,17,2
+300,65,Yotter,R,Gumagay,0-0,FF,86.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,85,0-0,even,fast,18,2
+301,66,Yotter,R,Gumagay,0-0,SL,76.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,85,1-0,behind,break,18,2
+302,67,Yotter,R,Gumagay,0-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,85,2-0,behind,fast,18,2
+303,68,Yotter,R,Gumagay,0-0,FF,83.4,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,85,3-0,behind,fast,18,2
+304,69,Yotter,R,Peacock,0-1,SL,76.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,0-0,even,break,19,3+
+305,70,Yotter,R,Peacock,0-1,FF,83.9,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,1-0,behind,fast,19,3+
+306,71,Yotter,R,Peacock,0-1,FF,82.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,1-1,even,fast,19,3+
+307,72,Yotter,R,Peacock,0-1,FF,83.5,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,1-2,ahead,fast,19,3+
+308,73,Yotter,R,Peacock,0-1,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,2-2,ahead,fast,19,3+
+309,74,Yotter,R,Peacock,0-1,FF,83.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,3-2,even,fast,19,3+
+310,75,Yotter,R,Peacock,0-1,FF,85,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,0,1,Runner(s) On,86,3-2,even,fast,19,3+
+311,1,Mork,R,McCaskey,0-12,FF,70.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,12,Runner(s) On,87,0-0,even,fast,1,1
+312,2,Mork,R,McCaskey,0-12,FF,69.5,IN PLAY,FALSE,OUT,BUNT,FALSE,OPPOSITE,NA,Hamline,NA,0,12,Runner(s) On,87,0-1,ahead,fast,1,1
+313,3,Mork,R,McMurray,1-12,FF,72.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,88,0-0,even,fast,2,1
+314,4,Mork,R,McMurray,1-12,SL,66.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,88,0-1,ahead,break,2,1
+315,5,Mork,R,McMurray,1-12,CH,66,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,88,0-2,ahead,off,2,1
+316,6,Mork,R,McMurray,1-23,FF,69.3,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Hamline,NA,1,23,Runner(s) On,88,1-2,ahead,fast,2,1
+317,7,Mork,R,Lander,2-3,FF,73.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,3,Runner(s) On,89,0-0,even,fast,3,1
+318,8,Mork,R,Lander,2-3,FF,75.9,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,2,3,Runner(s) On,89,0-1,ahead,fast,3,1
+319,9,Mork,R,Planko,0-0,SL,69.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,90,0-0,even,break,4,1
+320,10,Mork,R,Planko,0-0,SL,68.6,SS,FALSE,NA,NA,NA,NA,NA,Hamline,Y,0,0,Nobody On,90,0-1,ahead,break,4,1
+321,11,Mork,R,Planko,0-0,FF,77.9,IN PLAY,FALSE,OUT,LINE,FALSE,MIDDLE,NA,Hamline,NA,0,0,Nobody On,90,0-2,ahead,fast,4,1
+322,12,Mork,R,Munoz,1-0,FF,73.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,91,0-0,even,fast,5,1
+323,13,Mork,R,Munoz,1-0,SL,67.9,SS,FALSE,NA,NA,NA,NA,NA,Hamline,Y,1,0,Nobody On,91,0-1,ahead,break,5,1
+324,14,Mork,R,Munoz,1-0,CH,66.9,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Hamline,NA,1,0,Nobody On,91,0-2,ahead,off,5,1
+325,15,Mork,R,Davison,2-0,SL,68.6,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,92,0-0,even,break,6,1
+326,16,Mork,R,Davison,2-0,FF,77.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,92,0-1,ahead,fast,6,1
+327,17,Mork,R,Davison,2-0,CH,69.1,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Hamline,NA,2,0,Nobody On,92,0-2,ahead,off,6,1
+328,18,Mork,R,Jones,0-0,SL,68.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,93,0-0,even,break,7,1
+329,19,Mork,R,Jones,0-0,SL,67.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,93,1-0,behind,break,7,1
+330,20,Mork,R,Jones,0-0,FF,72.8,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Hamline,NA,0,0,Nobody On,93,2-0,behind,fast,7,1
+331,21,Mork,R,Gumagay,1-0,SL,65.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,94,0-0,even,break,8,1
+332,22,Mork,R,Gumagay,1-0,FF,72.1,IN PLAY,FALSE,3B,FLY,TRUE,MIDDLE,NA,Hamline,NA,1,0,Nobody On,94,1-0,behind,fast,8,1
+333,23,Mork,R,Peacock,1-3,CH,65,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,3,Runner(s) On,95,0-0,even,off,9,1
+334,24,Mork,R,Peacock,1-3,FF,74.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,3,Runner(s) On,95,1-0,behind,fast,9,1
+335,25,Mork,R,Peacock,1-3,FF,76.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,3,Runner(s) On,95,1-1,even,fast,9,1
+336,26,Mork,R,Peacock,1-3,CH,66.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,3,Runner(s) On,95,2-1,behind,off,9,1
+337,27,Mork,R,Peacock,1-3,FF,74.1,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,1,3,Runner(s) On,95,3-1,behind,fast,9,1
+338,28,Mork,R,McCaskey,1-13,FF,72.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,13,Runner(s) On,96,0-0,even,fast,10,2
+339,29,Mork,R,McCaskey,1-13,SL,65.5,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,13,Runner(s) On,96,1-0,behind,break,10,2
+340,30,Mork,R,McCaskey,1-23,SL,68.4,F,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Hamline,NA,1,23,Runner(s) On,96,2-0,behind,break,10,2
+341,31,Mork,R,McMurray,2-23,SL,67.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,97,0-0,even,break,11,2
+342,32,Mork,R,McMurray,2-23,FF,74.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,23,Runner(s) On,97,1-0,behind,fast,11,2
+343,33,Mork,R,McMurray,2-23,FF,74.6,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,2,23,Runner(s) On,97,1-1,even,fast,11,2
+344,1,Hoff,R,Lander,0-0,FF,83.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,98,0-0,even,fast,1,1
+345,2,Hoff,R,Lander,0-0,FF,82.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,98,0-1,ahead,fast,1,1
+346,3,Hoff,R,Lander,0-0,FF,84.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,98,1-1,even,fast,1,1
+347,4,Hoff,R,Lander,0-0,SL,71,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,98,2-1,behind,break,1,1
+348,5,Hoff,R,Lander,0-0,FF,84.2,CS,FALSE,K,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,98,2-2,ahead,fast,1,1
+349,6,Hoff,R,Planko,1-0,SL,75.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,0-0,even,break,2,1
+350,7,Hoff,R,Planko,1-0,FF,85.2,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,1-0,behind,fast,2,1
+351,8,Hoff,R,Planko,1-0,CH,77.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,1-1,even,off,2,1
+352,9,Hoff,R,Planko,1-0,FF,86.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,1-2,ahead,fast,2,1
+353,10,Hoff,R,Planko,1-0,SL,77.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,1-2,ahead,break,2,1
+354,11,Hoff,R,Planko,1-0,SL,78.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,2-2,ahead,break,2,1
+355,12,Hoff,R,Planko,1-0,FF,86,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,2-2,ahead,fast,2,1
+356,13,Hoff,R,Planko,1-0,FF,85.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,2-2,ahead,fast,2,1
+357,14,Hoff,R,Planko,1-0,CH,79,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,2-2,ahead,off,2,1
+358,15,Hoff,R,Planko,1-0,FF,84.5,CS,FALSE,K,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,99,3-2,even,fast,2,1
+359,16,Hoff,R,Munoz,2-0,FF,85.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,100,0-0,even,fast,3,1
+360,17,Hoff,R,Munoz,2-0,FF,84.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,100,0-1,ahead,fast,3,1
+361,18,Hoff,R,Munoz,2-0,FF,84.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,100,1-1,even,fast,3,1
+362,19,Hoff,R,Munoz,2-0,FF,83.7,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,100,2-1,behind,fast,3,1
+363,20,Hoff,R,Munoz,2-0,FF,84.8,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Hamline,NA,2,0,Nobody On,100,2-2,ahead,fast,3,1
+364,21,Hoff,R,Lachapelle,2-1,FF,82.3,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,101,0-0,even,fast,4,1
+365,22,Hoff,R,Lachapelle,2-1,FF,82.3,IN PLAY,FALSE,1B,LINE,TRUE,PULLED,NA,Hamline,NA,2,1,Runner(s) On,101,0-1,ahead,fast,4,1
+366,23,Hoff,R,Jones,2-12,SL,75.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,0-0,even,break,5,1
+367,24,Hoff,R,Jones,2-12,FF,82.5,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,1-0,behind,fast,5,1
+368,25,Hoff,R,Jones,2-12,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,1-1,even,fast,5,1
+369,26,Hoff,R,Jones,2-12,FF,83.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,2-1,behind,fast,5,1
+370,27,Hoff,R,Jones,2-12,FF,82.2,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,3-1,behind,fast,5,1
+371,28,Hoff,R,Jones,2-12,FF,84.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,3-2,even,fast,5,1
+372,29,Hoff,R,Jones,2-12,FF,83.2,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,3-2,even,fast,5,1
+373,30,Hoff,R,Jones,2-12,FF,82.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,3-2,even,fast,5,1
+374,31,Hoff,R,Jones,2-12,SL,77.3,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,102,3-2,even,break,5,1
+375,1,Christensen,R,Peacock,0-0,SI,84.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,0-0,even,fast,1,1
+376,2,Christensen,R,Peacock,0-0,SI,83.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,1-0,behind,fast,1,1
+377,3,Christensen,R,Peacock,0-0,SI,83.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,2-0,behind,fast,1,1
+378,4,Christensen,R,Peacock,0-0,SI,82.6,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,3-0,behind,fast,1,1
+379,5,Christensen,R,Peacock,0-0,SI,83.6,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,3-1,behind,fast,1,1
+380,6,Christensen,R,Peacock,0-0,SI,86.7,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,103,3-2,even,fast,1,1
+381,7,Christensen,R,McCaskey,1-0,SI,86.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,104,0-0,even,fast,2,1
+382,8,Christensen,R,McCaskey,1-0,SI,85.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,104,1-0,behind,fast,2,1
+383,9,Christensen,R,McCaskey,1-0,SL,73.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,104,1-1,even,break,2,1
+384,10,Christensen,R,McCaskey,1-0,SI,86.6,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Hamline,NA,1,0,Nobody On,104,1-2,ahead,fast,2,1
+385,11,Christensen,R,McMurray,2-0,FC,82.3,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,105,0-0,even,fast,3,1
+386,12,Christensen,R,McMurray,2-0,SI,86,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,105,1-0,behind,fast,3,1
+387,13,Christensen,R,McMurray,2-0,SI,86,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,105,1-1,even,fast,3,1
+388,14,Christensen,R,McMurray,2-0,CH,77.4,IN PLAY,FALSE,1B,FLY,FALSE,OPPOSITE,NA,Hamline,NA,2,0,Nobody On,105,1-2,ahead,off,3,1
+389,15,Christensen,R,Lander,2-1,SI,84,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,106,0-0,even,fast,4,1
+390,16,Christensen,R,Lander,2-1,FC,78.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,106,0-1,ahead,fast,4,1
+391,17,Christensen,R,Lander,2-1,SL,72.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,106,0-2,ahead,break,4,1
+392,18,Christensen,R,Lander,2-1,SI,85,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,2,1,Runner(s) On,106,1-2,ahead,fast,4,1
+393,19,Christensen,R,Planko,0-0,SI,83.8,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,0,0,Nobody On,107,0-0,even,fast,5,1
+394,20,Christensen,R,"Alexander, N",1-0,SI,84.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,108,0-0,even,fast,6,1
+395,21,Christensen,R,"Alexander, N",1-0,SI,85.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,108,1-0,behind,fast,6,1
+396,22,Christensen,R,"Alexander, N",1-0,SI,82.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,108,2-0,behind,fast,6,1
+397,23,Christensen,R,"Alexander, N",1-0,SI,80.6,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,108,3-0,behind,fast,6,1
+398,24,Christensen,R,Oberdorfer,1-1,SI,82.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,109,0-0,even,fast,7,1
+399,25,Christensen,R,Oberdorfer,1-1,FC,78.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,109,1-0,behind,fast,7,1
+400,26,Christensen,R,Oberdorfer,1-1,SL,71.3,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,109,2-0,behind,break,7,1
+401,27,Christensen,R,Oberdorfer,1-1,SI,81.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,109,2-1,behind,fast,7,1
+402,28,Christensen,R,Oberdorfer,1-1,SL,70.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,109,3-1,behind,break,7,1
+403,29,Christensen,R,Oberdorfer,1-1,SL,73.1,IN PLAY,FALSE,1B,LINE,FALSE,PULLED,NA,Hamline,NA,1,1,Runner(s) On,109,3-2,even,break,7,1
+404,30,Christensen,R,Jones,1-12,SI,83.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,110,0-0,even,fast,8,1
+405,31,Christensen,R,Jones,1-12,FC,79.2,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,maybe cutter?,Hamline,NA,1,12,Runner(s) On,110,1-0,behind,fast,8,1
+406,32,Christensen,R,Gumagay,2-12,SL,74,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,111,0-0,even,break,9,1
+407,33,Christensen,R,Gumagay,2-12,SI,84.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,111,1-0,behind,fast,9,1
+408,34,Christensen,R,Gumagay,2-12,SI,85,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,111,1-1,even,fast,9,1
+409,35,Christensen,R,Gumagay,2-12,SI,85.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,111,1-2,ahead,fast,9,1
+410,36,Christensen,R,Gumagay,2-12,FC,81.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,111,1-2,ahead,fast,9,1
+411,37,Christensen,R,Gumagay,2-12,SL,72.3,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,2,12,Runner(s) On,111,2-2,ahead,break,9,1
+412,38,Christensen,R,Peacock,0-0,SI,83.3,IN PLAY,FALSE,OUT,BUNT,FALSE,OPPOSITE,NA,Hamline,NA,0,0,Nobody On,112,0-0,even,fast,10,2
+413,39,Christensen,R,McCaskey,1-0,SL,71.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,113,0-0,even,break,11,2
+414,40,Christensen,R,McCaskey,1-0,FC,77.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,113,1-0,behind,fast,11,2
+415,41,Christensen,R,McCaskey,1-0,SI,84.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,113,1-1,even,fast,11,2
+416,42,Christensen,R,McCaskey,1-0,FC,80.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,113,1-2,ahead,fast,11,2
+417,43,Christensen,R,McCaskey,1-0,SI,83.3,IN PLAY,FALSE,E,GROUND,TRUE,PULLED,NA,Hamline,NA,1,0,Nobody On,113,2-2,ahead,fast,11,2
+418,44,Christensen,R,McMurray,1-1,FC,80.3,IN PLAY,FALSE,1B,GROUND,FALSE,PULLED,NA,Hamline,NA,1,1,Runner(s) On,114,0-0,even,fast,12,2
+419,45,Christensen,R,Lander,1-12,FC,77.4,IN PLAY,FALSE,1B,LINE,TRUE,MIDDLE,NA,Hamline,NA,1,12,Runner(s) On,115,0-0,even,fast,13,2
+420,46,Christensen,R,Planko,1-12,SI,84.1,IN PLAY,FALSE,1B,LINE,FALSE,PULLED,NA,Hamline,NA,1,12,Runner(s) On,116,0-0,even,fast,14,2
+421,47,Christensen,R,"Alexander, N",1-12,SI,82.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,117,0-0,even,fast,15,2
+422,48,Christensen,R,"Alexander, N",1-12,SL,73.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,117,0-1,ahead,break,15,2
+423,49,Christensen,R,"Alexander, N",1-12,SI,84.3,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,117,0-2,ahead,fast,15,2
+424,50,Christensen,R,"Alexander, N",1-12,SL,70.9,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Hamline,NA,1,12,Runner(s) On,117,1-2,ahead,break,15,2
+425,51,Christensen,R,Oberdorfer,2-13,SL,73.5,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,13,Runner(s) On,118,0-0,even,break,16,2
+426,52,Christensen,R,Oberdorfer,2-13,SI,83.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,13,Runner(s) On,118,1-0,behind,fast,16,2
+427,53,Christensen,R,Oberdorfer,2-13,SI,83.3,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,13,Runner(s) On,118,1-1,even,fast,16,2
+428,54,Christensen,R,Oberdorfer,2-13,SI,84.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,13,Runner(s) On,118,1-2,ahead,fast,16,2
+429,55,Christensen,R,Oberdorfer,2-13,SL,74.2,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,2,13,Runner(s) On,118,1-2,ahead,break,16,2
+430,56,Christensen,R,Jones,0-0,SI,83.5,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,119,0-0,even,fast,17,2
+431,57,Christensen,R,Jones,0-0,SL,72.7,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,119,1-0,behind,break,17,2
+432,58,Christensen,R,Jones,0-0,SI,83.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,119,1-1,even,fast,17,2
+433,59,Christensen,R,Jones,0-0,SL,72.4,IN PLAY,FALSE,OUT,POP,FALSE,OPPOSITE,NA,Hamline,NA,0,0,Nobody On,119,2-1,behind,break,17,2
+434,60,Christensen,R,Gumagay,1-0,SI,83.4,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,120,0-0,even,fast,18,2
+435,61,Christensen,R,Gumagay,1-0,SI,84.3,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,120,0-1,ahead,fast,18,2
+436,62,Christensen,R,Gumagay,1-0,SI,82.7,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,120,1-1,even,fast,18,2
+437,63,Christensen,R,Gumagay,1-0,SI,85.6,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,120,1-2,ahead,fast,18,2
+438,64,Christensen,R,Peacock,2-0,SL,76.9,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,121,0-0,even,break,19,3+
+439,65,Christensen,R,Peacock,2-0,SI,84,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,121,0-1,ahead,fast,19,3+
+440,66,Christensen,R,Peacock,2-0,CH,72.6,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Hamline,NA,2,0,Nobody On,121,0-2,ahead,off,19,3+
+441,67,Christensen,R,McCaskey,0-0,SL,68.9,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,0-0,even,break,20,3+
+442,68,Christensen,R,McCaskey,0-0,FC,78.3,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,0-1,ahead,fast,20,3+
+443,69,Christensen,R,McCaskey,0-0,SI,83.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,0-2,ahead,fast,20,3+
+444,70,Christensen,R,McCaskey,0-0,SI,83.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,1-2,ahead,fast,20,3+
+445,71,Christensen,R,McCaskey,0-0,SL,70.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,2-2,ahead,break,20,3+
+446,72,Christensen,R,McCaskey,0-0,SL,72.3,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,122,2-2,ahead,break,20,3+
+447,73,Christensen,R,McMurray,1-0,SI,83.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,123,0-0,even,fast,21,3+
+448,74,Christensen,R,McMurray,1-0,CH,74.4,F,FALSE,NA,NA,NA,NA,i think?,Hamline,NA,1,0,Nobody On,123,0-1,ahead,off,21,3+
+449,75,Christensen,R,McMurray,1-0,CH,75.2,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,1,0,Nobody On,123,0-2,ahead,off,21,3+
+450,76,Christensen,R,Lander,2-0,SI,84.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,124,0-0,even,fast,22,3+
+451,77,Christensen,R,Lander,2-0,FC,79.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,124,0-1,ahead,fast,22,3+
+452,78,Christensen,R,Lander,2-0,SI,85.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,124,0-2,ahead,fast,22,3+
+453,79,Christensen,R,Lander,2-0,SL,71.6,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,124,0-2,ahead,break,22,3+
+454,80,Christensen,R,Planko,0-0,SI,83.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,125,0-0,even,fast,23,3+
+455,81,Christensen,R,Planko,0-0,FC,80.6,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Hamline,NA,0,0,Nobody On,125,1-0,behind,fast,23,3+
+456,82,Christensen,R,"Alexander, N",1-0,SL,69.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,126,0-0,even,break,24,3+
+457,83,Christensen,R,"Alexander, N",1-0,SI,84.5,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Hamline,NA,1,0,Nobody On,126,1-0,behind,fast,24,3+
+458,84,Christensen,R,Oberdorfer,2-0,SL,70.6,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,0-0,even,break,25,3+
+459,85,Christensen,R,Oberdorfer,2-0,CB,64,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,0-1,ahead,break,25,3+
+460,86,Christensen,R,Oberdorfer,2-0,SI,84.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,1-1,even,fast,25,3+
+461,87,Christensen,R,Oberdorfer,2-0,SL,71.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,1-2,ahead,break,25,3+
+462,88,Christensen,R,Oberdorfer,2-0,SL,70.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,2-2,ahead,break,25,3+
+463,89,Christensen,R,Oberdorfer,2-0,SI,83.8,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,127,3-2,even,fast,25,3+
+464,90,Christensen,R,Jones,2-1,SI,80.9,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,128,0-0,even,fast,26,3+
+465,91,Christensen,R,Jones,2-1,SI,83.2,IN PLAY,FALSE,1B,LINE,FALSE,MIDDLE,NA,Hamline,NA,2,1,Runner(s) On,128,0-1,ahead,fast,26,3+
+466,92,Christensen,R,Gumagay,2-12,SL,70.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,0-0,even,break,27,3+
+467,93,Christensen,R,Gumagay,2-12,SI,82.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,0-1,ahead,fast,27,3+
+468,94,Christensen,R,Gumagay,2-12,SI,80.7,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,1-1,even,fast,27,3+
+469,95,Christensen,R,Gumagay,2-12,FC,76.4,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,2-1,behind,fast,27,3+
+470,96,Christensen,R,Gumagay,2-12,SL,71.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,2-2,ahead,break,27,3+
+471,97,Christensen,R,Gumagay,2-12,SI,83.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,2-2,ahead,fast,27,3+
+472,98,Christensen,R,Gumagay,2-12,SL,73.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,2-2,ahead,break,27,3+
+473,99,Christensen,R,Gumagay,2-12,SI,82.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,129,3-2,even,fast,27,3+
+474,100,Christensen,R,Gumagay,2-12,SL,73,IN PLAY,FALSE,2B,FLY,FALSE,PULLED,NA,Hamline,NA,2,12,Runner(s) On,129,3-2,even,break,27,3+
+475,101,Christensen,R,Peacock,2-2,SI,84.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,2,Runner(s) On,130,0-0,even,fast,28,3+
+476,102,Christensen,R,Peacock,2-2,SI,82.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,2,Runner(s) On,130,1-0,behind,fast,28,3+
+477,103,Christensen,R,Peacock,2-2,FC,77.3,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,2,Runner(s) On,130,1-1,even,fast,28,3+
+478,104,Christensen,R,Peacock,2-2,CH,73.6,IN PLAY,FALSE,OUT,POP,FALSE,MIDDLE,NA,Hamline,NA,2,2,Runner(s) On,130,1-2,ahead,off,28,3+
+479,1,McCrady,R,McCaskey,0-0,FF,79.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,131,0-0,even,fast,1,1
+480,2,McCrady,R,McCaskey,0-0,FF,81.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,131,0-1,ahead,fast,1,1
+481,3,McCrady,R,McCaskey,0-0,SL,70.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,131,1-1,even,break,1,1
+482,4,McCrady,R,McCaskey,0-0,FF,80.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,131,2-1,behind,fast,1,1
+483,5,McCrady,R,McCaskey,0-0,SL,72.8,B,FALSE,NA,NA,NA,NA,maybe?,Hamline,NA,0,0,Nobody On,131,2-2,ahead,break,1,1
+484,6,McCrady,R,McCaskey,0-0,FF,81.4,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Hamline,NA,0,0,Nobody On,131,3-2,even,fast,1,1
+485,7,McCrady,R,McMurray,1-0,FF,83.3,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,132,0-0,even,fast,2,1
+486,8,McCrady,R,McMurray,1-0,CH,74.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,132,0-1,ahead,off,2,1
+487,9,McCrady,R,McMurray,1-0,CH,77.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,132,0-2,ahead,off,2,1
+488,10,McCrady,R,McMurray,1-0,SL,73.6,SS,FALSE,K,NA,NA,NA,NA,Hamline,Y,1,0,Nobody On,132,1-2,ahead,break,2,1
+489,11,McCrady,R,Lander,2-0,FF,82.4,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,133,0-0,even,fast,3,1
+490,12,McCrady,R,Lander,2-0,SL,74.2,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,133,0-1,ahead,break,3,1
+491,13,McCrady,R,Lander,2-0,CH,75.6,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,133,1-1,even,off,3,1
+492,14,McCrady,R,Lander,2-0,CH,76.1,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,133,1-2,ahead,off,3,1
+493,15,McCrady,R,Lander,2-0,FF,78,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,maybe a bad CH?,Hamline,NA,2,0,Nobody On,133,1-2,ahead,fast,3,1
+494,16,McCrady,R,Planko,2-1,SL,71,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,134,0-0,even,break,4,1
+495,17,McCrady,R,Planko,2-1,FF,82.1,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,134,1-0,behind,fast,4,1
+496,18,McCrady,R,Planko,2-1,SL,72.6,SS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,134,1-1,even,break,4,1
+497,19,McCrady,R,Planko,2-1,CH,75.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,1,Runner(s) On,134,1-2,ahead,off,4,1
+498,20,McCrady,R,Planko,2-2,SL,73.6,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Hamline,NA,2,2,Runner(s) On,134,2-2,ahead,break,4,1
+499,21,McCrady,R,"Alexander, N",0-0,FF,79.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,135,0-0,even,fast,5,1
+500,22,McCrady,R,"Alexander, N",0-0,FF,79.6,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,135,1-0,behind,fast,5,1
+501,23,McCrady,R,"Alexander, N",0-0,SL,72.1,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,135,1-1,even,break,5,1
+502,24,McCrady,R,"Alexander, N",0-0,FF,79.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,135,1-2,ahead,fast,5,1
+503,25,McCrady,R,"Alexander, N",0-0,SL,72.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,Y,0,0,Nobody On,135,2-2,ahead,break,5,1
+504,26,McCrady,R,"Alexander, N",0-0,SL,73.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,Y,0,0,Nobody On,135,2-2,ahead,break,5,1
+505,27,McCrady,R,"Alexander, N",0-0,FF,81.8,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,0,0,Nobody On,135,2-2,ahead,fast,5,1
+506,28,McCrady,R,Oberdorfer,1-0,SL,71.2,SS,FALSE,NA,NA,NA,NA,NA,Hamline,Y,1,0,Nobody On,136,0-0,even,break,6,1
+507,29,McCrady,R,Oberdorfer,1-0,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,136,0-1,ahead,fast,6,1
+508,30,McCrady,R,Oberdorfer,1-0,FF,81.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,136,1-1,even,fast,6,1
+509,31,McCrady,R,Oberdorfer,1-0,SL,73.7,CS,FALSE,K,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,136,1-2,ahead,break,6,1
+510,32,McCrady,R,Jones,2-0,FF,81.9,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,137,0-0,even,fast,7,1
+511,33,McCrady,R,Jones,2-0,SL,69.8,CS,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,137,1-0,behind,break,7,1
+512,34,McCrady,R,Jones,2-0,FF,81.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,137,1-1,even,fast,7,1
+513,35,McCrady,R,Jones,2-0,SL,73.5,SS,FALSE,K,NA,NA,NA,NA,Hamline,NA,2,0,Nobody On,137,1-2,ahead,break,7,1
+514,36,McCrady,R,Lachapelle,0-0,FF,80.1,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Hamline,NA,0,0,Nobody On,138,0-0,even,fast,8,1
+515,37,McCrady,R,Peacock,1-0,FF,80.3,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,139,0-0,even,fast,9,1
+516,38,McCrady,R,Peacock,1-0,FF,81.3,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,139,1-0,behind,fast,9,1
+517,39,McCrady,R,Peacock,1-0,FF,80.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,139,1-1,even,fast,9,1
+518,40,McCrady,R,Peacock,1-0,FF,79.6,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,139,2-1,behind,fast,9,1
+519,41,McCrady,R,Peacock,1-0,FF,80.5,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,1,0,Nobody On,139,3-1,behind,fast,9,1
+520,42,McCrady,R,McCaskey,1-1,FF,79.5,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,140,0-0,even,fast,10,2
+521,43,McCrady,R,McCaskey,1-1,FF,79.9,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,140,1-0,behind,fast,10,2
+522,44,McCrady,R,McCaskey,1-1,FF,79.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,140,1-1,even,fast,10,2
+523,45,McCrady,R,McCaskey,1-1,FF,80,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,140,2-1,behind,fast,10,2
+524,46,McCrady,R,McCaskey,1-1,FF,81.4,B,FALSE,BB,NA,NA,NA,NA,Hamline,NA,1,1,Runner(s) On,140,3-1,behind,fast,10,2
+525,47,McCrady,R,McMurray,1-12,FF,79.4,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,0-0,even,fast,11,2
+526,48,McCrady,R,McMurray,1-12,FF,80.8,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,0-1,ahead,fast,11,2
+527,49,McCrady,R,McMurray,1-12,CH,74.1,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,0-2,ahead,off,11,2
+528,50,McCrady,R,McMurray,1-12,SL,72.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,1-2,ahead,break,11,2
+529,51,McCrady,R,McMurray,1-12,FF,80.6,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,1-2,ahead,fast,11,2
+530,52,McCrady,R,McMurray,1-12,FF,80.7,F,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,1-2,ahead,fast,11,2
+531,53,McCrady,R,McMurray,1-12,SL,71.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,1,12,Runner(s) On,141,1-2,ahead,break,11,2
+532,54,McCrady,R,McMurray,1-12,CH,75.1,IN PLAY,FALSE,OUT,POP,FALSE,PULLED,NA,Hamline,NA,1,12,Runner(s) On,141,2-2,ahead,off,11,2
+533,55,McCrady,R,Lander,2-12,FF,79.8,B,FALSE,NA,NA,NA,NA,NA,Hamline,NA,2,12,Runner(s) On,142,0-0,even,fast,12,2
+534,56,McCrady,R,Lander,2-12,FF,79.9,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Hamline,NA,2,12,Runner(s) On,142,1-0,behind,fast,12,2
+535,1,Edwards,R,Peacock,0-0,SL,78,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,0-0,even,break,1,1
+536,2,Edwards,R,Peacock,0-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,1-0,behind,fast,1,1
+537,3,Edwards,R,Peacock,0-0,FF,82.5,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,2-0,behind,fast,1,1
+538,4,Edwards,R,Peacock,0-0,CH,79.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,2-1,behind,off,1,1
+539,5,Edwards,R,Peacock,0-0,FF,84.3,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,3-1,behind,fast,1,1
+540,6,Edwards,R,Peacock,0-0,FF,83.6,B,FALSE,BB,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,143,3-2,even,fast,1,1
+541,7,Edwards,R,McCaskey,0-1,FF,83.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,1,Runner(s) On,144,0-0,even,fast,2,1
+542,8,Edwards,R,McCaskey,0-1,SL,76.6,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,1,Runner(s) On,144,1-0,behind,break,2,1
+543,9,Edwards,R,McCaskey,0-2,SL,78.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,2,Runner(s) On,144,1-1,even,break,2,1
+544,10,Edwards,R,McCaskey,0-2,SL,79.6,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-2,NA,0,2,Runner(s) On,144,1-2,ahead,break,2,1
+545,11,Edwards,R,McMurray,1-2,CH,77.6,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,145,0-0,even,off,3,1
+546,12,Edwards,R,McMurray,1-2,FF,82.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,145,1-0,behind,fast,3,1
+547,13,Edwards,R,McMurray,1-2,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,145,2-0,behind,fast,3,1
+548,14,Edwards,R,McMurray,1-2,SL,77.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,145,3-0,behind,break,3,1
+549,15,Edwards,R,McMurray,1-2,SL,77.8,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,Y,1,2,Runner(s) On,145,3-1,behind,break,3,1
+550,16,Edwards,R,McMurray,1-2,SL,78.4,IN PLAY,FALSE,2B,LINE,TRUE,OPPOSITE,NA,Johns-2,NA,1,2,Runner(s) On,145,3-2,even,break,3,1
+551,17,Edwards,R,Lander,1-2,SL,77.6,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,0-0,even,break,4,1
+552,18,Edwards,R,Lander,1-2,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,1-0,behind,fast,4,1
+553,19,Edwards,R,Lander,1-2,FF,84.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,2-0,behind,fast,4,1
+554,20,Edwards,R,Lander,1-2,SL,78.1,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,2-1,behind,break,4,1
+555,21,Edwards,R,Lander,1-2,SL,79.3,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,2-2,ahead,break,4,1
+556,22,Edwards,R,Lander,1-2,SL,78.6,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,146,2-2,ahead,break,4,1
+557,23,Edwards,R,Lander,1-2,FF,83.8,SS,FALSE,K,NA,NA,NA,NA,Johns-2,Y,1,2,Runner(s) On,146,3-2,even,fast,4,1
+558,24,Edwards,R,Planko,2-2,FF,84.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,0-0,even,fast,5,1
+559,25,Edwards,R,Planko,2-2,FF,83.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,1-0,behind,fast,5,1
+560,26,Edwards,R,Planko,2-2,SL,78.1,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,1-1,even,break,5,1
+561,27,Edwards,R,Planko,2-2,SL,79.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,1-2,ahead,break,5,1
+562,28,Edwards,R,Planko,2-2,FF,84.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,2-2,ahead,fast,5,1
+563,29,Edwards,R,Planko,2-2,SL,80,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,3-2,even,break,5,1
+564,30,Edwards,R,Planko,2-2,FF,84.8,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,3-2,even,fast,5,1
+565,31,Edwards,R,Planko,2-2,SL,79.5,CS,FALSE,K,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,147,3-2,even,break,5,1
+566,32,Edwards,R,Munoz,0-0,FF,81.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,148,0-0,even,fast,6,1
+567,33,Edwards,R,Munoz,0-0,FF,81.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,148,1-0,behind,fast,6,1
+568,34,Edwards,R,Munoz,0-0,SL,76.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,148,2-0,behind,break,6,1
+569,35,Edwards,R,Munoz,0-0,SL,76.9,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,148,2-1,behind,break,6,1
+570,36,Edwards,R,Munoz,0-0,SL,78.1,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,148,2-2,ahead,break,6,1
+571,37,Edwards,R,Munoz,0-0,FF,83.9,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Johns-2,NA,0,0,Nobody On,148,2-2,ahead,fast,6,1
+572,38,Edwards,R,"Alexander, N",0-1,SL,76,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,1,Runner(s) On,149,0-0,even,break,7,1
+573,39,Edwards,R,"Alexander, N",0-1,SL,76.7,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,1,Runner(s) On,149,0-1,ahead,break,7,1
+574,40,Edwards,R,"Alexander, N",0-1,SL,77.9,IN PLAY,FALSE,E,GROUND,FALSE,PULLED,NA,Johns-2,NA,0,1,Runner(s) On,149,0-2,ahead,break,7,1
+575,41,Edwards,R,Jones,0-12,FF,84.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,12,Runner(s) On,150,0-0,even,fast,8,1
+576,42,Edwards,R,Jones,0-12,FF,84.9,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,12,Runner(s) On,150,1-0,behind,fast,8,1
+577,43,Edwards,R,Jones,0-12,SL,77.6,IN PLAY,FALSE,OUT,BUNT,FALSE,MIDDLE,NA,Johns-2,NA,0,12,Runner(s) On,150,1-1,even,break,8,1
+578,44,Edwards,R,Gumagay,1-23,FF,83.3,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,23,Runner(s) On,151,0-0,even,fast,9,1
+579,45,Edwards,R,Gumagay,1-23,FF,83.3,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,23,Runner(s) On,151,1-0,behind,fast,9,1
+580,46,Edwards,R,Gumagay,1-23,SL,76.6,IN PLAY,FALSE,1B,GROUND,TRUE,MIDDLE,NA,Johns-2,NA,1,23,Runner(s) On,151,2-0,behind,break,9,1
+581,47,Edwards,R,Peacock,1-1,FF,83.2,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,1,Runner(s) On,152,0-0,even,fast,10,2
+582,48,Edwards,R,Peacock,1-1,SL,76,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,1,Runner(s) On,152,1-0,behind,break,10,2
+583,49,Edwards,R,Peacock,1-1,SL,78.3,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,Y,1,1,Runner(s) On,152,1-1,even,break,10,2
+584,50,Edwards,R,Peacock,1-1,CH,77,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,1,Runner(s) On,152,1-2,ahead,off,10,2
+585,51,Edwards,R,Peacock,1-1,SL,77.5,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,1,Runner(s) On,152,2-2,ahead,break,10,2
+586,52,Edwards,R,Peacock,1-1,SL,76.8,IN PLAY,FALSE,1B,POP,FALSE,OPPOSITE,NA,Johns-2,NA,1,1,Runner(s) On,152,3-2,even,break,10,2
+587,53,Edwards,R,McCaskey,1-13,SL,76.6,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-2,NA,1,13,Runner(s) On,153,0-0,even,break,11,2
+588,54,Edwards,R,McMurray,2-2,FF,83.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,154,0-0,even,fast,12,2
+589,55,Edwards,R,McMurray,2-2,CH,78.6,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,154,0-1,ahead,off,12,2
+590,56,Edwards,R,McMurray,2-2,FF,82.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,154,1-1,even,fast,12,2
+591,57,Edwards,R,McMurray,2-2,CH,78.6,SS,FALSE,K,NA,NA,NA,NA,Johns-2,Y,2,2,Runner(s) On,154,1-2,ahead,off,12,2
+592,58,Edwards,R,Lander,0-0,SL,77.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,155,0-0,even,break,13,2
+593,59,Edwards,R,Lander,0-0,SL,78.9,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,155,0-1,ahead,break,13,2
+594,60,Edwards,R,Lander,0-0,FF,82.4,IN PLAY,FALSE,OUT,FLY,FALSE,PULLED,NA,Johns-2,NA,0,0,Nobody On,155,1-1,even,fast,13,2
+595,61,Edwards,R,Planko,1-0,FF,83.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,156,0-0,even,fast,14,2
+596,62,Edwards,R,Planko,1-0,SL,77.3,IN PLAY,FALSE,OUT,FLY,TRUE,PULLED,NA,Johns-2,NA,1,0,Nobody On,156,0-1,ahead,break,14,2
+597,63,Edwards,R,Munoz,2-0,SL,76.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,157,0-0,even,break,15,2
+598,64,Edwards,R,Munoz,2-0,CH,78.4,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns-2,NA,2,0,Nobody On,157,0-1,ahead,off,15,2
+599,65,Edwards,R,"Alexander, E",0-0,SL,78.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,158,0-0,even,break,16,2
+600,66,Edwards,R,"Alexander, E",0-0,SL,76,IN PLAY,FALSE,OUT,LINE,FALSE,MIDDLE,NA,Johns-2,NA,0,0,Nobody On,158,0-1,ahead,break,16,2
+601,67,Edwards,R,Jones,1-0,FF,82.3,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,159,0-0,even,fast,17,2
+602,68,Edwards,R,Jones,1-0,SL,77,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,159,0-1,ahead,break,17,2
+603,69,Edwards,R,Jones,1-0,FF,83.4,CS,FALSE,K,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,159,0-2,ahead,fast,17,2
+604,70,Edwards,R,Gumagay,2-0,FF,82.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,160,0-0,even,fast,18,2
+605,71,Edwards,R,Gumagay,2-0,CH,77,B,FALSE,HBP,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,160,0-1,ahead,off,18,2
+606,72,Edwards,R,Peacock,2-1,FF,81.7,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,161,0-0,even,fast,19,3+
+607,73,Edwards,R,Peacock,2-1,CH,77,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns-2,NA,2,1,Runner(s) On,161,0-1,ahead,off,19,3+
+608,74,Edwards,R,McCaskey,0-0,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,162,0-0,even,break,20,3+
+609,75,Edwards,R,McCaskey,0-0,FF,81.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,162,1-0,behind,fast,20,3+
+610,76,Edwards,R,McCaskey,0-0,SL,76.1,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,162,2-0,behind,break,20,3+
+611,77,Edwards,R,McCaskey,0-0,CH,76.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,162,2-1,behind,off,20,3+
+612,78,Edwards,R,McCaskey,0-0,SL,75.8,B,FALSE,BB,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,162,3-1,behind,break,20,3+
+613,79,Edwards,R,McMurray,0-1,FF,80.4,IN PLAY,FALSE,OUT,GROUND,TRUE,PULLED,NA,Johns-2,NA,0,1,Runner(s) On,163,0-0,even,fast,21,3+
+614,80,Edwards,R,Lander,1-1,SL,75,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-2,NA,1,1,Runner(s) On,164,0-0,even,break,22,3+
+615,81,Edwards,R,Planko,0-0,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,165,0-0,even,break,23,3+
+616,82,Edwards,R,Planko,0-0,FF,81.1,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Johns-2,NA,0,0,Nobody On,165,1-0,behind,fast,23,3+
+617,83,Edwards,R,Munoz,1-0,SL,76.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,166,0-0,even,break,24,3+
+618,84,Edwards,R,Munoz,1-0,SL,77,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-2,NA,1,0,Nobody On,166,0-1,ahead,break,24,3+
+619,85,Edwards,R,"Alexander, N",2-0,SL,76.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,167,0-0,even,break,25,3+
+620,86,Edwards,R,"Alexander, N",2-0,SL,77.4,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,167,0-1,ahead,break,25,3+
+621,87,Edwards,R,"Alexander, N",2-0,SL,77.8,IN PLAY,FALSE,1B,GROUND,TRUE,OPPOSITE,NA,Johns-2,NA,2,0,Nobody On,167,0-2,ahead,break,25,3+
+622,88,Edwards,R,Jones,2-1,FF,81.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,168,0-0,even,fast,26,3+
+623,89,Edwards,R,Jones,2-1,SL,75.6,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,Y,2,1,Runner(s) On,168,1-0,behind,break,26,3+
+624,90,Edwards,R,Jones,2-1,SL,75.9,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,168,1-1,even,break,26,3+
+625,91,Edwards,R,Jones,2-1,FF,81.9,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,168,2-1,behind,fast,26,3+
+626,92,Edwards,R,Jones,2-1,SL,76.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,168,3-1,behind,break,26,3+
+627,93,Edwards,R,Jones,2-2,SL,76.8,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,2,Runner(s) On,168,3-2,even,break,26,3+
+628,94,Edwards,R,Jones,2-2,CH,77.7,IN PLAY,FALSE,1B,GROUND,TRUE,PULLED,NA,Johns-2,NA,2,2,Runner(s) On,168,3-2,even,off,26,3+
+629,95,Edwards,R,Gumagay,0-0,FF,81.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,0-0,even,fast,27,3+
+630,96,Edwards,R,Gumagay,0-0,FF,80.6,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,0-1,ahead,fast,27,3+
+631,97,Edwards,R,Gumagay,0-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,0-2,ahead,fast,27,3+
+632,98,Edwards,R,Gumagay,0-0,SL,77.1,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,1-2,ahead,break,27,3+
+633,99,Edwards,R,Gumagay,0-0,FF,83.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,1-2,ahead,fast,27,3+
+634,100,Edwards,R,Gumagay,0-0,SL,76.9,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,2-2,ahead,break,27,3+
+635,101,Edwards,R,Gumagay,0-0,SL,76.3,CS,FALSE,K,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,169,3-2,even,break,27,3+
+636,102,Edwards,R,Peacock,1-0,FF,81.7,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,170,0-0,even,fast,28,3+
+637,103,Edwards,R,Peacock,1-0,SL,76.8,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,0,Nobody On,170,0-1,ahead,break,28,3+
+638,104,Edwards,R,Peacock,1-0,FF,82.8,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-2,NA,1,0,Nobody On,170,0-2,ahead,fast,28,3+
+639,105,Edwards,R,McCaskey,2-0,SL,77.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,171,0-0,even,break,29,3+
+640,106,Edwards,R,McCaskey,2-0,SL,77.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,171,1-0,behind,break,29,3+
+641,107,Edwards,R,McCaskey,2-0,FF,81.4,B,FALSE,HBP,NA,NA,NA,NA,Johns-2,NA,2,0,Nobody On,171,2-0,behind,fast,29,3+
+642,108,Edwards,R,McMurray,2-1,SL,74.6,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,172,0-0,even,break,30,3+
+643,109,Edwards,R,McMurray,2-1,FF,81.3,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,172,1-0,behind,fast,30,3+
+644,110,Edwards,R,McMurray,2-1,FF,80.7,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,172,2-0,behind,fast,30,3+
+645,111,Edwards,R,McMurray,2-1,SL,76.8,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,172,2-1,behind,break,30,3+
+646,112,Edwards,R,McMurray,2-1,SL,75.9,B,FALSE,BB,NA,NA,NA,NA,Johns-2,NA,2,1,Runner(s) On,172,3-1,behind,break,30,3+
+647,113,Edwards,R,Lander,2-12,SL,75.4,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,12,Runner(s) On,173,0-0,even,break,31,3+
+648,114,Edwards,R,Lander,2-12,FF,81.4,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Johns-2,NA,2,12,Runner(s) On,173,1-0,behind,fast,31,3+
+649,115,Edwards,R,Planko,2-13,SL,75.1,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,13,Runner(s) On,174,0-0,even,break,32,3+
+650,116,Edwards,R,Planko,2-13,SL,74.5,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,13,Runner(s) On,174,1-0,behind,break,32,3+
+651,117,Edwards,R,Planko,2-13,SL,75.7,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,13,Runner(s) On,174,2-0,behind,break,32,3+
+652,118,Edwards,R,Planko,2-13,SL,76.9,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,13,Runner(s) On,174,2-1,behind,break,32,3+
+653,119,Edwards,R,Planko,2-13,FF,82.4,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,13,Runner(s) On,174,2-2,ahead,fast,32,3+
+654,120,Edwards,R,Planko,2-13,SL,78,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-2,NA,2,13,Runner(s) On,174,2-2,ahead,break,32,3+
+655,1,Schleper,R,Munoz,0-0,FC,80.2,SS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,175,0-0,even,fast,1,1
+656,2,Schleper,R,Munoz,0-0,FF,83.2,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,0,Nobody On,175,0-1,ahead,fast,1,1
+657,3,Schleper,R,Munoz,0-0,SL,76.3,IN PLAY,FALSE,2B,FLY,FALSE,PULLED,NA,Johns-2,NA,0,0,Nobody On,175,0-2,ahead,break,1,1
+658,4,Schleper,R,Davison,0-2,FC,80.3,B,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,2,Runner(s) On,176,0-0,even,fast,2,1
+659,5,Schleper,R,Davison,0-2,FF,84.4,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,2,Runner(s) On,176,1-0,behind,fast,2,1
+660,6,Schleper,R,Davison,0-2,FF,84.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,0,2,Runner(s) On,176,1-1,even,fast,2,1
+661,7,Schleper,R,Davison,0-2,FC,83.1,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns-2,NA,0,2,Runner(s) On,176,1-2,ahead,fast,2,1
+662,8,Schleper,R,Jones,1-2,FC,81.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,1,2,Runner(s) On,177,0-0,even,fast,3,1
+663,9,Schleper,R,Jones,1-2,FC,81.7,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-2,NA,1,2,Runner(s) On,177,0-1,ahead,fast,3,1
+664,10,Schleper,R,Gumagay,2-3,FC,82.4,F,FALSE,NA,NA,NA,NA,NA,Johns-2,NA,2,3,Runner(s) On,178,0-0,even,fast,4,1
+665,11,Schleper,R,Gumagay,2-3,FF,85.6,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-2,NA,2,3,Runner(s) On,178,0-1,ahead,fast,4,1
+666,1,Carlson,R,Peacock,0-0,FF,82.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,179,0-0,even,fast,1,1
+667,2,Carlson,R,Peacock,0-0,FF,83.1,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,179,1-0,behind,fast,1,1
+668,3,Carlson,R,Peacock,0-0,CB,70.6,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Marys-2,NA,0,0,Nobody On,179,1-1,even,break,1,1
+669,4,Carlson,R,McCaskey,0-1,FF,80.9,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,1,Runner(s) On,180,0-0,even,fast,2,1
+670,5,Carlson,R,McCaskey,0-1,FF,81,IN PLAY,FALSE,1B,GROUND,TRUE,MIDDLE,NA,Marys-2,NA,0,1,Runner(s) On,180,1-0,behind,fast,2,1
+671,6,Carlson,R,McMurray,0-12,CB,71.9,IN PLAY,FALSE,1B,BUNT,FALSE,OPPOSITE,NA,Marys-2,NA,0,12,Runner(s) On,181,0-0,even,break,3,1
+672,7,Carlson,R,Lander,0-123,FF,82.2,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,123,Runner(s) On,182,0-0,even,fast,4,1
+673,8,Carlson,R,Lander,0-123,FF,83.1,IN PLAY,FALSE,2B,LINE,TRUE,OPPOSITE,NA,Marys-2,NA,0,123,Runner(s) On,182,0-1,ahead,fast,4,1
+674,9,Carlson,R,Planko,0-2,FF,82.1,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,2,Runner(s) On,183,0-0,even,fast,5,1
+675,10,Carlson,R,Planko,0-2,CH,75.3,SS,FALSE,NA,NA,NA,NA,what is this,Marys-2,Y,0,2,Runner(s) On,183,1-0,behind,off,5,1
+676,11,Carlson,R,Planko,0-2,CH,76.1,SS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,2,Runner(s) On,183,1-1,even,off,5,1
+677,12,Carlson,R,Planko,0-2,CH,76.8,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,2,Runner(s) On,183,1-2,ahead,off,5,1
+678,13,Carlson,R,Planko,0-2,FF,83.8,IN PLAY,FALSE,OUT,POP,FALSE,MIDDLE,NA,Marys-2,NA,0,2,Runner(s) On,183,2-2,ahead,fast,5,1
+679,14,Carlson,R,Davison,1-2,CB,73.4,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,2,Runner(s) On,184,0-0,even,break,6,1
+680,15,Carlson,R,Davison,1-2,CH,74.8,SS,FALSE,NA,NA,NA,NA,NA,Marys-2,Y,1,2,Runner(s) On,184,0-1,ahead,off,6,1
+681,16,Carlson,R,Davison,1-2,CH,77.1,CS,FALSE,K,NA,NA,NA,NA,Marys-2,NA,1,2,Runner(s) On,184,0-2,ahead,off,6,1
+682,17,Carlson,R,Munoz,2-2,SL,74.5,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,185,0-0,even,break,7,1
+683,18,Carlson,R,Munoz,2-2,SL,75.5,F,FALSE,NA,NA,NA,NA,NA,Marys-2,Y,2,2,Runner(s) On,185,1-0,behind,break,7,1
+684,19,Carlson,R,Munoz,2-2,FF,83.4,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,185,1-1,even,fast,7,1
+685,20,Carlson,R,Munoz,2-2,SL,73,IN PLAY,FALSE,1B,POP,FALSE,MIDDLE,holy babip merchant,Marys-2,NA,2,2,Runner(s) On,185,1-2,ahead,break,7,1
+686,21,Carlson,R,Jones,2-1,SL,76,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,186,0-0,even,break,8,1
+687,22,Carlson,R,Jones,2-1,SL,75.7,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,186,1-0,behind,break,8,1
+688,23,Carlson,R,Jones,2-2,FF,81.9,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,186,2-0,behind,fast,8,1
+689,24,Carlson,R,Jones,2-2,FF,82.3,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,186,2-1,behind,fast,8,1
+690,25,Carlson,R,Jones,2-2,SL,76.1,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,186,2-2,ahead,break,8,1
+691,26,Carlson,R,Jones,2-2,CH,76.3,SS,FALSE,K,NA,NA,NA,NA,Marys-2,Y,2,2,Runner(s) On,186,3-2,even,off,8,1
+692,1,Cjka,R,Gumagay,0-0,FF,83.6,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,187,0-0,even,fast,1,1
+693,2,Cjka,R,Gumagay,0-0,SL,72.8,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Marys-2,Y,0,0,Nobody On,187,0-1,ahead,break,1,1
+694,3,Cjka,R,Peacock,1-0,FF,85.5,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,0,Nobody On,188,0-0,even,fast,2,1
+695,4,Cjka,R,Peacock,1-0,FF,85.9,IN PLAY,FALSE,OUT,GROUND,TRUE,MIDDLE,NA,Marys-2,NA,1,0,Nobody On,188,1-0,behind,fast,2,1
+696,5,Cjka,R,McCaskey,2-0,SL,72.6,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,0,Nobody On,189,0-0,even,break,3,1
+697,6,Cjka,R,McCaskey,2-0,FC,78.1,F,FALSE,NA,NA,NA,NA,maybe CH,Marys-2,NA,2,0,Nobody On,189,1-0,behind,fast,3,1
+698,7,Cjka,R,McCaskey,2-0,FF,84.9,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,0,Nobody On,189,1-1,even,fast,3,1
+699,8,Cjka,R,McCaskey,2-0,FF,85.8,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,0,Nobody On,189,2-1,behind,fast,3,1
+700,9,Cjka,R,McCaskey,2-0,SL,72.6,B,FALSE,HBP,NA,NA,NA,NA,Marys-2,NA,2,0,Nobody On,189,2-2,ahead,break,3,1
+701,10,Cjka,R,McMurray,2-1,FF,85.3,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Marys-2,NA,2,1,Runner(s) On,190,0-0,even,fast,4,1
+702,11,Cjka,R,Lander,0-0,SL,69.3,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,191,0-0,even,break,5,1
+703,12,Cjka,R,Lander,0-0,SL,76.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,191,0-1,ahead,break,5,1
+704,13,Cjka,R,Lander,0-0,FF,83.3,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,191,1-1,even,fast,5,1
+705,14,Cjka,R,Lander,0-0,SL,71.6,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,yikes....,Marys-2,NA,0,0,Nobody On,191,1-2,ahead,break,5,1
+706,15,Cjka,R,Planko,0-2,FF,81.9,IN PLAY,FALSE,OUT,GROUND,TRUE,MIDDLE,NA,Marys-2,NA,0,2,Runner(s) On,192,0-0,even,fast,6,1
+707,16,Cjka,R,Davison,1-3,CH,76.4,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,3,Runner(s) On,193,0-0,even,off,7,1
+708,17,Cjka,R,Davison,1-3,FF,82.7,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,3,Runner(s) On,193,1-0,behind,fast,7,1
+709,18,Cjka,R,Davison,1-3,CH,75.2,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,3,Runner(s) On,193,1-1,even,off,7,1
+710,19,Cjka,R,Davison,1-3,FF,83.8,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,3,Runner(s) On,193,1-2,ahead,fast,7,1
+711,20,Cjka,R,Davison,1-3,SL,71.8,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,3,Runner(s) On,193,1-2,ahead,break,7,1
+712,21,Cjka,R,Davison,1-3,FF,85,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Marys-2,NA,1,3,Runner(s) On,193,1-2,ahead,fast,7,1
+713,22,Cjka,R,Munoz,2-0,FF,85.3,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Marys-2,NA,2,0,Nobody On,194,0-0,even,fast,8,1
+714,23,Cjka,R,Jones,0-0,FF,83.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,195,0-0,even,fast,9,1
+715,24,Cjka,R,Jones,0-0,FF,84.1,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,195,1-0,behind,fast,9,1
+716,25,Cjka,R,Jones,0-0,FF,83.3,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Marys-2,NA,0,0,Nobody On,195,1-1,even,fast,9,1
+717,26,Cjka,R,Gumagay,0-1,FF,82.2,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,1,Runner(s) On,196,0-0,even,fast,10,2
+718,27,Cjka,R,Gumagay,0-1,FF,82.3,B,FALSE,NA,NA,NA,NA,what is happening,Marys-2,NA,0,1,Runner(s) On,196,0-1,ahead,fast,10,2
+719,28,Cjka,R,Gumagay,0-2,FF,82.2,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,2,Runner(s) On,196,1-1,even,fast,10,2
+720,29,Cjka,R,Gumagay,0-2,SL,71.8,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Marys-2,NA,0,2,Runner(s) On,196,1-2,ahead,break,10,2
+721,30,Cjka,R,Peacock,1-3,CH,77,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Marys-2,NA,1,3,Runner(s) On,197,0-0,even,off,11,2
+722,31,Cjka,R,McCaskey,2-3,FF,84,B,FALSE,HBP,NA,NA,NA,i dont get it,Marys-2,NA,2,3,Runner(s) On,198,0-0,even,fast,12,2
+723,32,Cjka,R,McMurray,2-13,CH,75.2,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,199,0-0,even,off,13,2
+724,33,Cjka,R,McMurray,2-23,CH,75.4,B,FALSE,NA,NA,NA,NA,bag,Marys-2,NA,2,23,Runner(s) On,199,0-1,ahead,off,13,2
+725,34,Cjka,R,McMurray,2-23,CH,73.6,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Marys-2,NA,2,23,Runner(s) On,199,1-1,even,off,13,2
+726,35,Cjka,R,Lander,0-0,FF,82.8,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,200,0-0,even,fast,14,2
+727,36,Cjka,R,Lander,0-0,CH,74.6,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,200,1-0,behind,off,14,2
+728,37,Cjka,R,Lander,0-0,FF,83.8,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,200,1-1,even,fast,14,2
+729,38,Cjka,R,Lander,0-0,FF,83.6,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,200,1-2,ahead,fast,14,2
+730,39,Cjka,R,Lander,0-0,CH,75.1,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,200,1-2,ahead,off,14,2
+731,40,Cjka,R,Lander,0-0,FF,85.2,CS,FALSE,K,NA,NA,NA,not there,Marys-2,NA,0,0,Nobody On,200,1-2,ahead,fast,14,2
+732,41,Cjka,R,Planko,1-0,FF,85,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Marys-2,NA,1,0,Nobody On,201,0-0,even,fast,15,2
+733,42,Cjka,R,Davison,1-1,CH,74.2,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,202,0-0,even,off,16,2
+734,43,Cjka,R,Davison,1-1,FF,82.3,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Marys-2,NA,1,1,Runner(s) On,202,0-1,ahead,fast,16,2
+735,44,Cjka,R,Munoz,2-2,CH,74.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,203,0-0,even,off,17,2
+736,45,Cjka,R,Munoz,2-2,FF,82,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,203,1-0,behind,fast,17,2
+737,46,Cjka,R,Munoz,2-2,CH,72.9,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,203,2-0,behind,off,17,2
+738,47,Cjka,R,Munoz,2-2,SL,69.9,B,FALSE,HBP,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,203,2-1,behind,break,17,2
+739,48,Cjka,R,Jones,2-12,CH,72.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,0-0,even,off,18,2
+740,49,Cjka,R,Jones,2-12,SL,69.9,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,1-0,behind,break,18,2
+741,50,Cjka,R,Jones,2-12,FF,82.2,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,1-1,even,fast,18,2
+742,51,Cjka,R,Jones,2-12,FF,84.2,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,1-2,ahead,fast,18,2
+743,52,Cjka,R,Jones,2-12,FF,84.4,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,2-2,ahead,fast,18,2
+744,53,Cjka,R,Jones,2-12,SL,71.6,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,204,3-2,even,break,18,2
+745,54,Cjka,R,Jones,2-12,CH,73.7,IN PLAY,FALSE,E,GROUND,FALSE,PULLED,NA,Marys-2,NA,2,12,Runner(s) On,204,3-2,even,off,18,2
+746,55,Cjka,R,Gumagay,2-1,FF,84.6,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,205,0-0,even,fast,19,3+
+747,56,Cjka,R,Gumagay,2-1,FF,82.5,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,205,1-0,behind,fast,19,3+
+748,57,Cjka,R,Gumagay,2-1,CH,72.8,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,205,1-1,even,off,19,3+
+749,58,Cjka,R,Gumagay,2-1,FF,82.7,IN PLAY,FALSE,OUT,LINE,TRUE,MIDDLE,NA,Marys-2,NA,2,1,Runner(s) On,205,1-2,ahead,fast,19,3+
+750,59,Cjka,R,Peacock,0-0,FF,82.9,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,206,0-0,even,fast,20,3+
+751,60,Cjka,R,Peacock,0-0,FF,83.9,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,206,0-1,ahead,fast,20,3+
+752,61,Cjka,R,Peacock,0-0,FF,83.7,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,206,0-2,ahead,fast,20,3+
+753,62,Cjka,R,Peacock,0-0,FF,83.4,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,206,0-2,ahead,fast,20,3+
+754,63,Cjka,R,Peacock,0-0,CH,74.9,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,206,0-2,ahead,off,20,3+
+755,64,Cjka,R,Peacock,0-0,CH,74.3,IN PLAY,FALSE,1B,GROUND,TRUE,MIDDLE,NA,Marys-2,NA,0,0,Nobody On,206,1-2,ahead,off,20,3+
+756,65,Cjka,R,McCaskey,0-1,FF,82.9,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,1,Runner(s) On,207,0-0,even,fast,21,3+
+757,66,Cjka,R,McCaskey,0-1,CH,78.9,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,NA,Marys-2,NA,0,1,Runner(s) On,207,0-1,ahead,off,21,3+
+758,67,Cjka,R,McMurray,0-12,FF,81.4,IN PLAY,FALSE,OUT,BUNT,FALSE,OPPOSITE,NA,Marys-2,NA,0,12,Runner(s) On,208,0-0,even,fast,22,3+
+759,68,Cjka,R,Lander,1-12,CH,70.6,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,12,Runner(s) On,209,0-0,even,off,23,3+
+760,69,Cjka,R,Lander,1-12,FF,80.2,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Marys-2,NA,1,12,Runner(s) On,209,0-1,ahead,fast,23,3+
+761,70,Cjka,R,Planko,2-13,CH,71.8,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,210,0-0,even,off,24,3+
+762,71,Cjka,R,Planko,2-13,SL,73.3,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,210,1-0,behind,break,24,3+
+763,72,Cjka,R,Planko,2-13,FF,81.8,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Marys-2,NA,2,13,Runner(s) On,210,1-1,even,fast,24,3+
+764,73,Cjka,R,"Alexander, N",2-13,SL,71.6,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,211,0-0,even,break,25,3+
+765,74,Cjka,R,"Alexander, N",2-13,CH,74.2,SS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,211,1-0,behind,off,25,3+
+766,75,Cjka,R,"Alexander, N",2-13,CH,73.7,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,211,1-1,even,off,25,3+
+767,76,Cjka,R,"Alexander, N",2-13,FF,81.7,IN PLAY,FALSE,OUT,GROUND,TRUE,PULLED,NA,Marys-2,NA,2,13,Runner(s) On,211,2-1,behind,fast,25,3+
+768,1,Allen-Woodcock,R,Munoz,0-0,FF,79.7,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,212,0-0,even,fast,1,1
+769,2,Allen-Woodcock,R,Munoz,0-0,FF,79.1,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,212,1-0,behind,fast,1,1
+770,3,Allen-Woodcock,R,Munoz,0-0,FF,79.7,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,0,0,Nobody On,212,2-0,behind,fast,1,1
+771,4,Allen-Woodcock,R,Munoz,0-0,SL,77.9,IN PLAY,FALSE,OUT,LINE,FALSE,MIDDLE,NA,Marys-2,NA,0,0,Nobody On,212,2-1,behind,break,1,1
+772,5,Allen-Woodcock,R,Jones,1-0,FF,78.8,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,NA,Marys-2,NA,1,0,Nobody On,213,0-0,even,fast,2,1
+773,6,Allen-Woodcock,R,Gumagay,1-1,FF,78,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,0-0,even,fast,3,1
+774,7,Allen-Woodcock,R,Gumagay,1-1,CH,78.8,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,1-0,behind,off,3,1
+775,8,Allen-Woodcock,R,Gumagay,1-1,FF,79,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,2-0,behind,fast,3,1
+776,9,Allen-Woodcock,R,Gumagay,1-1,FF,79.6,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,3-0,behind,fast,3,1
+777,10,Allen-Woodcock,R,Gumagay,1-1,FF,79,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,3-1,behind,fast,3,1
+778,11,Allen-Woodcock,R,Gumagay,1-1,FF,79.9,B,FALSE,BB,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,214,3-2,even,fast,3,1
+779,12,Allen-Woodcock,R,Peacock,1-12,FF,79.9,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Marys-2,NA,1,12,Runner(s) On,215,0-0,even,fast,4,1
+780,13,Allen-Woodcock,R,McCaskey,2-13,FF,78.2,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,216,0-0,even,fast,5,1
+781,14,Allen-Woodcock,R,McCaskey,2-13,FF,78.6,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,13,Runner(s) On,216,1-0,behind,fast,5,1
+782,15,Allen-Woodcock,R,McCaskey,2-13,FF,NA,CS,FALSE,NA,NA,NA,NA,DI,Marys-2,NA,2,13,Runner(s) On,216,2-0,behind,fast,5,1
+783,16,Allen-Woodcock,R,McCaskey,2-23,FF,78.6,IN PLAY,FALSE,1B,GROUND,FALSE,PULLED,NA,Marys-2,NA,2,23,Runner(s) On,216,2-1,behind,fast,5,1
+784,17,Allen-Woodcock,R,McMurray,2-13,CH,78.7,B,FALSE,NA,NA,NA,NA,DI,Marys-2,NA,2,13,Runner(s) On,217,0-0,even,off,6,1
+785,18,Allen-Woodcock,R,McMurray,2-13,CH,79.1,IN PLAY,FALSE,2B,LINE,TRUE,MIDDLE,NA,Marys-2,NA,2,13,Runner(s) On,217,1-0,behind,off,6,1
+786,19,Allen-Woodcock,R,Lander,2-2,FF,77.5,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,2,Runner(s) On,218,0-0,even,fast,7,1
+787,20,Allen-Woodcock,R,Lander,2-2,FF,78.8,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Marys-2,NA,2,2,Runner(s) On,218,1-0,behind,fast,7,1
+788,21,Allen-Woodcock,R,Planko,0-0,FC,77.3,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Marys-2,NA,0,0,Nobody On,219,0-0,even,fast,8,1
+789,22,Allen-Woodcock,R,"Alexander, N",1-0,FC,77.3,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,0,Nobody On,220,0-0,even,fast,9,1
+790,23,Allen-Woodcock,R,"Alexander, N",1-0,FF,79.8,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,0,Nobody On,220,1-0,behind,fast,9,1
+791,24,Allen-Woodcock,R,"Alexander, N",1-0,FF,79.6,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,0,Nobody On,220,2-0,behind,fast,9,1
+792,25,Allen-Woodcock,R,"Alexander, N",1-0,FF,78.9,B,FALSE,BB,NA,NA,NA,NA,Marys-2,NA,1,0,Nobody On,220,3-0,behind,fast,9,1
+793,26,Allen-Woodcock,R,Munoz,1-1,FF,78.9,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,221,0-0,even,fast,10,2
+794,27,Allen-Woodcock,R,Munoz,1-1,FC,77.9,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,221,1-0,behind,fast,10,2
+795,28,Allen-Woodcock,R,Munoz,1-1,FC,77.3,CS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,221,1-1,even,fast,10,2
+796,29,Allen-Woodcock,R,Munoz,1-1,FF,79.6,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,1,1,Runner(s) On,221,1-2,ahead,fast,10,2
+797,30,Allen-Woodcock,R,Munoz,1-1,FC,77,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Marys-2,NA,1,1,Runner(s) On,221,1-2,ahead,fast,10,2
+798,31,Allen-Woodcock,R,Jones,2-1,FF,78.2,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,222,0-0,even,fast,11,2
+799,32,Allen-Woodcock,R,Jones,2-1,FF,80.4,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,222,1-0,behind,fast,11,2
+800,33,Allen-Woodcock,R,Jones,2-1,FC,77.5,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,222,1-1,even,fast,11,2
+801,34,Allen-Woodcock,R,Jones,2-1,FF,79,B,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,1,Runner(s) On,222,2-1,behind,fast,11,2
+802,35,Allen-Woodcock,R,Jones,2-1,FF,NA,B,FALSE,BB,NA,NA,NA,catch it,Marys-2,NA,2,1,Runner(s) On,222,3-1,behind,fast,11,2
+803,36,Allen-Woodcock,R,Gumagay,2-12,FF,79.8,F,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,223,0-0,even,fast,12,2
+804,37,Allen-Woodcock,R,Gumagay,2-12,FC,77.6,SS,FALSE,NA,NA,NA,NA,NA,Marys-2,NA,2,12,Runner(s) On,223,0-1,ahead,fast,12,2
+805,38,Allen-Woodcock,R,Gumagay,2-12,FC,77.2,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Marys-2,NA,2,12,Runner(s) On,223,0-2,ahead,fast,12,2
+806,1,Thiesen,R,Peacock,0-0,SI,85.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,0-0,even,fast,1,1
+807,2,Thiesen,R,Peacock,0-0,SI,86.9,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,Y,0,0,Nobody On,224,0-1,ahead,fast,1,1
+808,3,Thiesen,R,Peacock,0-0,SI,86.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,0-2,ahead,fast,1,1
+809,4,Thiesen,R,Peacock,0-0,CH,80.9,F,FALSE,NA,NA,NA,NA,legit CH,Johns-3,Y,0,0,Nobody On,224,1-2,ahead,off,1,1
+810,5,Thiesen,R,Peacock,0-0,SI,86.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,1-2,ahead,fast,1,1
+811,6,Thiesen,R,Peacock,0-0,SI,86.6,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,2-2,ahead,fast,1,1
+812,7,Thiesen,R,Peacock,0-0,SL,74.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,2-2,ahead,break,1,1
+813,8,Thiesen,R,Peacock,0-0,SI,86.8,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,224,3-2,even,fast,1,1
+814,9,Thiesen,R,McCaskey,0-1,SI,85.7,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,225,0-0,even,fast,2,1
+815,10,Thiesen,R,McCaskey,0-1,SL,74.7,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,225,0-1,ahead,break,2,1
+816,11,Thiesen,R,McCaskey,0-1,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,225,0-2,ahead,break,2,1
+817,12,Thiesen,R,McCaskey,0-1,SL,74.4,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,0,1,Runner(s) On,225,1-2,ahead,break,2,1
+818,13,Thiesen,R,McMurray,1-1,CH,79.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,226,0-0,even,off,3,1
+819,14,Thiesen,R,McMurray,1-1,SI,86.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,226,1-0,behind,fast,3,1
+820,15,Thiesen,R,McMurray,1-1,SI,86.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,226,1-1,even,fast,3,1
+821,16,Thiesen,R,McMurray,1-1,CH,78,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,226,2-1,behind,off,3,1
+822,17,Thiesen,R,McMurray,1-1,SI,84.2,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,226,3-1,behind,fast,3,1
+823,18,Thiesen,R,Lander,1-12,SL,73.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,227,0-0,even,break,4,1
+824,19,Thiesen,R,Lander,1-12,SI,85.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,227,1-0,behind,fast,4,1
+825,20,Thiesen,R,Lander,1-12,SI,84.9,B,FALSE,NA,NA,NA,NA,was he safe?,Johns-3,NA,1,12,Runner(s) On,227,2-0,behind,fast,4,1
+826,21,Thiesen,R,Lander,1-23,SI,86.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,23,Runner(s) On,227,3-0,behind,fast,4,1
+827,22,Thiesen,R,Lander,1-23,SI,87.1,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,1,23,Runner(s) On,227,3-1,behind,fast,4,1
+828,23,Thiesen,R,Planko,2-13,SI,87.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,13,Runner(s) On,228,0-0,even,fast,5,1
+829,24,Thiesen,R,Planko,2-13,SL,74.3,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,2,13,Runner(s) On,228,0-1,ahead,break,5,1
+830,25,Thiesen,R,"Alexander, N",0-0,SI,86.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,229,0-0,even,fast,6,1
+831,26,Thiesen,R,"Alexander, N",0-0,SI,85,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,229,0-1,ahead,fast,6,1
+832,27,Thiesen,R,"Alexander, N",0-0,SL,74.4,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,229,1-1,even,break,6,1
+833,28,Thiesen,R,"Alexander, N",0-0,SL,75.4,SS,FALSE,K,NA,NA,NA,NA,Johns-3,Y,0,0,Nobody On,229,1-2,ahead,break,6,1
+834,29,Thiesen,R,Munoz,1-0,SI,84.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,230,0-0,even,fast,7,1
+835,30,Thiesen,R,Munoz,1-0,SI,86,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,230,0-1,ahead,fast,7,1
+836,31,Thiesen,R,Jones,2-0,SI,86.3,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-3,NA,2,0,Nobody On,231,0-0,even,fast,8,1
+837,32,Thiesen,R,Gumagay,0-0,SI,84.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,0-0,even,fast,9,1
+838,33,Thiesen,R,Gumagay,0-0,SI,86.1,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,0-1,ahead,fast,9,1
+839,34,Thiesen,R,Gumagay,0-0,SI,86.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,0-2,ahead,fast,9,1
+840,35,Thiesen,R,Gumagay,0-0,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,1-2,ahead,break,9,1
+841,36,Thiesen,R,Gumagay,0-0,SI,85.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,2-2,ahead,fast,9,1
+842,37,Thiesen,R,Gumagay,0-0,SI,84.9,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,232,3-2,even,fast,9,1
+843,38,Thiesen,R,Peacock,0-1,SI,84.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,233,0-0,even,fast,10,2
+844,39,Thiesen,R,Peacock,0-1,SL,72.7,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,233,0-1,ahead,break,10,2
+845,40,Thiesen,R,Peacock,0-1,SI,84.3,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Johns-3,NA,0,1,Runner(s) On,233,1-1,even,fast,10,2
+846,41,Thiesen,R,McCaskey,0-12,SL,73.3,IN PLAY,FALSE,OUT,BUNT,FALSE,MIDDLE,NA,Johns-3,NA,0,12,Runner(s) On,234,0-0,even,break,11,2
+847,42,Thiesen,R,McMurray,1-23,SL,74.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,23,Runner(s) On,235,0-0,even,break,12,2
+848,43,Thiesen,R,McMurray,1-23,SI,84.4,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,23,Runner(s) On,235,1-0,behind,fast,12,2
+849,44,Thiesen,R,McMurray,1-23,SI,85.4,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,23,Runner(s) On,235,1-1,even,fast,12,2
+850,45,Thiesen,R,McMurray,1-23,SI,87.1,IN PLAY,FALSE,1B,GROUND,TRUE,OPPOSITE,NA,Johns-3,NA,1,23,Runner(s) On,235,1-2,ahead,fast,12,2
+851,46,Thiesen,R,Lander,1-13,SI,85,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,13,Runner(s) On,236,0-0,even,fast,13,2
+852,47,Thiesen,R,Lander,1-13,SL,75.4,B,FALSE,NA,NA,NA,NA,bag,Johns-3,NA,1,13,Runner(s) On,236,0-1,ahead,break,13,2
+853,48,Thiesen,R,Lander,1-23,SL,74.6,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,1,23,Runner(s) On,236,1-1,even,break,13,2
+854,49,Thiesen,R,Planko,2-3,SI,86.6,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,237,0-0,even,fast,14,2
+855,50,Thiesen,R,Planko,2-3,SI,85.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,237,1-0,behind,fast,14,2
+856,51,Thiesen,R,Planko,2-3,SI,84.7,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,237,2-0,behind,fast,14,2
+857,52,Thiesen,R,Planko,2-3,SL,72.8,B,FALSE,HBP,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,237,3-0,behind,break,14,2
+858,53,Thiesen,R,"Alexander, N",2-13,SI,84.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,13,Runner(s) On,238,0-0,even,fast,15,2
+859,54,Thiesen,R,"Alexander, N",2-13,SL,75,B,FALSE,NA,NA,NA,NA,WP,Johns-3,NA,2,13,Runner(s) On,238,0-1,ahead,break,15,2
+860,55,Thiesen,R,"Alexander, N",2-1,SL,73.5,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-3,NA,2,1,Runner(s) On,238,1-1,even,break,15,2
+861,1,Drkula,R,Munoz,0-0,FF,84.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,239,0-0,even,fast,1,1
+862,2,Drkula,R,Munoz,0-0,SL,77.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,239,0-1,ahead,break,1,1
+863,3,Drkula,R,Munoz,0-0,SL,74.3,CS,FALSE,NA,NA,NA,NA,maybe diff?,Johns-3,NA,0,0,Nobody On,239,1-1,even,break,1,1
+864,4,Drkula,R,Munoz,0-0,SL,74.3,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,239,1-2,ahead,break,1,1
+865,5,Drkula,R,Jones,1-0,FF,85.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,240,0-0,even,fast,2,1
+866,6,Drkula,R,Jones,1-0,FF,83.1,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,240,1-0,behind,fast,2,1
+867,7,Drkula,R,Gumagay,2-0,FF,84.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,241,0-0,even,fast,3,1
+868,8,Drkula,R,Gumagay,2-0,SL,76.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,241,0-1,ahead,break,3,1
+869,9,Drkula,R,Gumagay,2-0,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,241,1-1,even,fast,3,1
+870,10,Drkula,R,Gumagay,2-0,FF,85.4,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,2,0,Nobody On,241,2-1,behind,fast,3,1
+871,11,Drkula,R,Peacock,2-1,SL,74.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,242,0-0,even,break,4,1
+872,12,Drkula,R,Peacock,2-1,FF,80.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,242,0-1,ahead,fast,4,1
+873,13,Drkula,R,Peacock,2-1,SL,75.6,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,242,1-1,even,break,4,1
+874,14,Drkula,R,Peacock,2-1,SL,74.1,IN PLAY,FALSE,1B,LINE,FALSE,OPPOSITE,NA,Johns-3,NA,2,1,Runner(s) On,242,1-2,ahead,break,4,1
+875,15,Drkula,R,McCaskey,2-12,SL,72.7,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,12,Runner(s) On,243,0-0,even,break,5,1
+876,16,Drkula,R,McCaskey,2-12,FF,83,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,12,Runner(s) On,243,1-0,behind,fast,5,1
+877,17,Drkula,R,McCaskey,2-12,SL,73.3,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,2,12,Runner(s) On,243,1-1,even,break,5,1
+878,18,Drkula,R,McMurray,0-0,SL,74.5,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,244,0-0,even,break,6,1
+879,19,Drkula,R,McMurray,0-0,FF,84.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,244,1-0,behind,fast,6,1
+880,20,Drkula,R,McMurray,0-0,FF,83.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,244,2-0,behind,fast,6,1
+881,21,Drkula,R,McMurray,0-0,FF,82.6,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,244,3-0,behind,fast,6,1
+882,22,Drkula,R,Lander,0-1,SL,73.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,245,0-0,even,break,7,1
+883,23,Drkula,R,Lander,0-1,SL,74.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,245,0-1,ahead,break,7,1
+884,24,Drkula,R,Lander,0-1,FF,83.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,245,1-1,even,fast,7,1
+885,25,Drkula,R,Lander,0-1,SL,74.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,245,2-1,behind,break,7,1
+886,26,Drkula,R,Lander,0-1,SL,75.7,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Johns-3,NA,0,1,Runner(s) On,245,2-2,ahead,break,7,1
+887,27,Drkula,R,Planko,1-1,FF,82.6,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,246,0-0,even,fast,8,1
+888,28,Drkula,R,Planko,1-1,SL,74.1,IN PLAY,FALSE,OUT,GROUND,TRUE,OPPOSITE,NA,Johns-3,NA,1,1,Runner(s) On,246,0-1,ahead,break,8,1
+889,29,Drkula,R,"Alexander, N",0-0,SL,73.6,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,0-0,even,break,9,1
+890,30,Drkula,R,"Alexander, N",0-0,FF,83.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,1-0,behind,fast,9,1
+891,31,Drkula,R,"Alexander, N",0-0,SL,74.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,2-0,behind,break,9,1
+892,32,Drkula,R,"Alexander, N",0-0,FF,81.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,3-0,behind,fast,9,1
+893,33,Drkula,R,"Alexander, N",0-0,FF,81.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,3-1,behind,fast,9,1
+894,34,Drkula,R,"Alexander, N",0-0,FF,83.2,F,FALSE,NA,NA,NA,NA,NA,Johns-3,Y,0,0,Nobody On,247,3-2,even,fast,9,1
+895,35,Drkula,R,"Alexander, N",0-0,SL,75,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,247,3-2,even,break,9,1
+896,36,Drkula,R,"Alexander, N",0-0,SL,72.8,IN PLAY,FALSE,OUT,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,0,0,Nobody On,247,3-2,even,break,9,1
+897,37,Drkula,R,Munoz,1-0,FF,80.9,B,FALSE,HBP,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,248,0-0,even,fast,10,2
+898,38,Drkula,R,Jones,1-1,SL,70.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,0-0,even,break,11,2
+899,39,Drkula,R,Jones,1-1,SL,72.6,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,0-1,ahead,break,11,2
+900,40,Drkula,R,Jones,1-1,FF,81.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,1-1,even,fast,11,2
+901,41,Drkula,R,Jones,1-1,SL,73,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,2-1,behind,break,11,2
+902,42,Drkula,R,Jones,1-1,SL,72.6,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,2-2,ahead,break,11,2
+903,43,Drkula,R,Jones,1-1,SL,72.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,2-2,ahead,break,11,2
+904,44,Drkula,R,Jones,1-1,SL,72,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,249,3-2,even,break,11,2
+905,45,Drkula,R,Gumagay,1-12,SL,70.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,250,0-0,even,break,12,2
+906,46,Drkula,R,Gumagay,1-12,FF,80.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,250,1-0,behind,fast,12,2
+907,47,Drkula,R,Gumagay,1-12,SL,72.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,250,1-1,even,break,12,2
+908,48,Drkula,R,Gumagay,1-12,FF,81.4,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,250,2-1,behind,fast,12,2
+909,49,Drkula,R,Gumagay,1-12,SL,73.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,250,2-2,ahead,break,12,2
+910,50,Drkula,R,Gumagay,1-12,SL,70.3,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns-3,NA,1,12,Runner(s) On,250,3-2,even,break,12,2
+911,51,Drkula,R,Peacock,2-12,FF,77,B,FALSE,NA,NA,NA,NA,maybe FC to LHH?,Johns-3,NA,2,12,Runner(s) On,251,0-0,even,fast,13,2
+912,52,Drkula,R,Peacock,2-12,SL,73.2,IN PLAY,FALSE,OUT,LINE,TRUE,OPPOSITE,NA,Johns-3,NA,2,12,Runner(s) On,251,1-0,behind,break,13,2
+913,1,Dobesh,R,McCaskey,0-0,SL,67.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,252,0-0,even,break,1,1
+914,2,Dobesh,R,McCaskey,0-0,SL,67.8,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,252,0-1,ahead,break,1,1
+915,3,Dobesh,R,McCaskey,0-0,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,252,0-2,ahead,fast,1,1
+916,4,Dobesh,R,McCaskey,0-0,SL,70.6,IN PLAY,FALSE,1B,LINE,FALSE,PULLED,NA,Johns-3,NA,0,0,Nobody On,252,1-2,ahead,break,1,1
+917,5,Dobesh,R,McMurray,0-1,FF,82.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,253,0-0,even,fast,2,1
+918,6,Dobesh,R,McMurray,0-1,CH,78.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,253,1-0,behind,off,2,1
+919,7,Dobesh,R,McMurray,0-1,SL,69.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,253,1-1,even,break,2,1
+920,8,Dobesh,R,McMurray,0-1,FF,81.2,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,253,2-1,behind,fast,2,1
+921,9,Dobesh,R,McMurray,0-1,SL,68,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,253,2-2,ahead,break,2,1
+922,10,Dobesh,R,McMurray,0-1,SL,68.8,IN PLAY,FALSE,1B,FLY,FALSE,OPPOSITE,NA,Johns-3,NA,0,1,Runner(s) On,253,2-2,ahead,break,2,1
+923,11,Dobesh,R,Lander,0-12,SL,69.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,12,Runner(s) On,254,0-0,even,break,3,1
+924,12,Dobesh,R,Lander,0-12,SL,71.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,12,Runner(s) On,254,0-1,ahead,break,3,1
+925,13,Dobesh,R,Lander,0-12,SL,67.9,IN PLAY,FALSE,OUT,GROUND,TRUE,MIDDLE,NA,Johns-3,NA,0,12,Runner(s) On,254,1-1,even,break,3,1
+926,14,Dobesh,R,Planko,2-3,FF,84.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,255,0-0,even,fast,4,1
+927,15,Dobesh,R,Planko,2-3,SL,74,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,3,Runner(s) On,255,0-1,ahead,break,4,1
+928,16,Dobesh,R,Planko,2-3,FF,82.9,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns-3,NA,2,3,Runner(s) On,255,1-1,even,fast,4,1
+929,17,Dobesh,R,"Alexander, N",0-0,FF,78.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,256,0-0,even,fast,5,1
+930,18,Dobesh,R,"Alexander, N",0-0,SL,71.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,256,0-1,ahead,break,5,1
+931,19,Dobesh,R,"Alexander, N",0-0,CB,66.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,256,1-1,even,break,5,1
+932,20,Dobesh,R,"Alexander, N",0-0,FF,79.1,IN PLAY,FALSE,OUT,FLY,FALSE,OPPOSITE,NA,Johns-3,NA,0,0,Nobody On,256,2-1,behind,fast,5,1
+933,21,Dobesh,R,Munoz,1-0,CB,66.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,257,0-0,even,break,6,1
+934,22,Dobesh,R,Munoz,1-0,FF,79.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,257,1-0,behind,fast,6,1
+935,23,Dobesh,R,Munoz,1-0,FF,80.1,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,257,1-1,even,fast,6,1
+936,24,Dobesh,R,Munoz,1-0,SL,71.5,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,257,1-2,ahead,break,6,1
+937,25,Dobesh,R,Munoz,1-0,SL,69.9,IN PLAY,FALSE,1B,LINE,FALSE,MIDDLE,NA,Johns-3,NA,1,0,Nobody On,257,1-2,ahead,break,6,1
+938,26,Dobesh,R,Jones,1-1,FF,79.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,258,0-0,even,fast,7,1
+939,27,Dobesh,R,Jones,1-1,FF,78.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,258,1-0,behind,fast,7,1
+940,28,Dobesh,R,Jones,1-1,SL,69.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,258,1-1,even,break,7,1
+941,29,Dobesh,R,Jones,1-1,FF,82.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,258,2-1,behind,fast,7,1
+942,30,Dobesh,R,Jones,1-1,SL,71.4,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,1,1,Runner(s) On,258,2-2,ahead,break,7,1
+943,1,Jensen,L,Gumagay,0-0,FF,81.2,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,259,0-0,even,fast,1,1
+944,2,Jensen,L,Gumagay,0-0,FF,81.3,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,259,1-0,behind,fast,1,1
+945,3,Jensen,L,Gumagay,0-0,CH,75.4,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Johns-3,NA,0,0,Nobody On,259,1-1,even,off,1,1
+946,4,Jensen,L,Peacock,1-0,SL,76.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,260,0-0,even,break,2,1
+947,5,Jensen,L,Peacock,1-0,FF,81.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,260,1-0,behind,fast,2,1
+948,6,Jensen,L,Peacock,1-0,SL,73.7,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,260,1-1,even,break,2,1
+949,7,Jensen,L,Peacock,1-0,SL,71.5,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,260,1-2,ahead,break,2,1
+950,8,Jensen,L,Peacock,1-0,FF,81.3,IN PLAY,FALSE,1B,GROUND,TRUE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,260,2-2,ahead,fast,2,1
+951,9,Jensen,L,McCaskey,1-1,FF,81.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,261,0-0,even,fast,3,1
+952,10,Jensen,L,McCaskey,1-1,FF,81.1,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,261,1-0,behind,fast,3,1
+953,11,Jensen,L,McCaskey,1-1,CH,74.2,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,261,1-1,even,off,3,1
+954,12,Jensen,L,McCaskey,1-1,SL,70.3,CS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,261,1-2,ahead,break,3,1
+955,13,Jensen,L,McMurray,2-1,CH,74.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,262,0-0,even,off,4,1
+956,14,Jensen,L,McMurray,2-1,CH,74.3,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,262,0-1,ahead,off,4,1
+957,15,Jensen,L,McMurray,2-1,FF,80.5,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,2,1,Runner(s) On,262,1-1,even,fast,4,1
+958,1,Hoen,R,Peacock,0-0,FF,84.6,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,263,0-0,even,fast,1,1
+959,2,Hoen,R,Peacock,0-0,FF,82.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,263,1-0,behind,fast,1,1
+960,3,Hoen,R,Peacock,0-0,CH,76.3,IN PLAY,FALSE,1B,LINE,FALSE,MIDDLE,NA,Johns-3,NA,0,0,Nobody On,263,1-1,even,off,1,1
+961,4,Hoen,R,McCaskey,0-1,SL,76.2,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,264,0-0,even,break,2,1
+962,5,Hoen,R,McCaskey,0-1,SL,76.3,CS,FALSE,NA,NA,NA,NA,bag,Johns-3,NA,0,1,Runner(s) On,264,0-1,ahead,break,2,1
+963,6,Hoen,R,McCaskey,0-2,SL,75.8,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,2,Runner(s) On,264,0-2,ahead,break,2,1
+964,7,Hoen,R,McCaskey,0-2,SL,76.3,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,0,2,Runner(s) On,264,1-2,ahead,break,2,1
+965,8,Hoen,R,McMurray,1-2,FF,84.5,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,265,0-0,even,fast,3,1
+966,9,Hoen,R,McMurray,1-2,SL,75.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,265,0-1,ahead,break,3,1
+967,10,Hoen,R,McMurray,1-2,CH,75.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,265,1-1,even,off,3,1
+968,11,Hoen,R,McMurray,1-2,FF,83.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,265,2-1,behind,fast,3,1
+969,12,Hoen,R,McMurray,1-2,CH,77,IN PLAY,FALSE,3B,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,1,2,Runner(s) On,265,3-1,behind,off,3,1
+970,13,Hoen,R,Lander,1-3,FF,83.3,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,3,Runner(s) On,266,0-0,even,fast,4,1
+971,14,Hoen,R,Lander,1-3,SL,77.2,IN PLAY,FALSE,1B,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,1,3,Runner(s) On,266,0-1,ahead,break,4,1
+972,15,Hoen,R,Planko,1-1,SL,76,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,267,0-0,even,break,5,1
+973,16,Hoen,R,Planko,1-1,FF,81.4,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,267,1-0,behind,fast,5,1
+974,17,Hoen,R,Planko,1-1,FF,85.1,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,267,1-1,even,fast,5,1
+975,18,Hoen,R,Planko,1-1,SL,77.1,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,267,1-2,ahead,break,5,1
+976,19,Hoen,R,Davison,2-1,FF,83.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,268,0-0,even,fast,6,1
+977,20,Hoen,R,Davison,2-1,CH,74.6,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,268,0-1,ahead,off,6,1
+978,21,Hoen,R,Davison,2-1,CH,74.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,268,0-2,ahead,off,6,1
+979,22,Hoen,R,Davison,2-1,CH,77.4,B,FALSE,NA,NA,NA,NA,bag,Johns-3,NA,2,1,Runner(s) On,268,1-2,ahead,off,6,1
+980,23,Hoen,R,Davison,2-2,FF,84.9,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,2,2,Runner(s) On,268,2-2,ahead,fast,6,1
+981,24,Hoen,R,Munoz,0-0,FF,80.8,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,269,0-0,even,fast,7,1
+982,25,Hoen,R,Munoz,0-0,FF,81.7,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,0,0,Nobody On,269,0-1,ahead,fast,7,1
+983,26,Hoen,R,Jones,1-0,FF,81.9,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,270,0-0,even,fast,8,1
+984,27,Hoen,R,Jones,1-0,SL,76.7,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Johns-3,NA,1,0,Nobody On,270,0-1,ahead,break,8,1
+985,28,Hoen,R,Gumagay,2-0,SL,75.8,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,0-0,even,break,9,1
+986,29,Hoen,R,Gumagay,2-0,SL,75.1,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,0-1,ahead,break,9,1
+987,30,Hoen,R,Gumagay,2-0,SL,76.4,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,0-2,ahead,break,9,1
+988,31,Hoen,R,Gumagay,2-0,FF,86.1,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,1-2,ahead,fast,9,1
+989,32,Hoen,R,Gumagay,2-0,SL,74.9,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,2-2,ahead,break,9,1
+990,33,Hoen,R,Gumagay,2-0,SL,75.4,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,271,3-2,even,break,9,1
+991,34,Hoen,R,Peacock,2-1,FF,82.4,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,272,0-0,even,fast,10,2
+992,35,Hoen,R,Peacock,2-1,SL,75.1,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-3,NA,2,1,Runner(s) On,272,0-1,ahead,break,10,2
+993,36,Hoen,R,McCaskey,0-0,SL,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,273,0-0,even,break,11,2
+994,37,Hoen,R,McCaskey,0-0,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,273,0-1,ahead,break,11,2
+995,38,Hoen,R,McCaskey,0-0,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,273,1-1,even,fast,11,2
+996,39,Hoen,R,McCaskey,0-0,SL,NA,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Johns-3,NA,0,0,Nobody On,273,2-1,behind,break,11,2
+997,40,Hoen,R,McMurray,0-1,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,274,0-0,even,fast,12,2
+998,41,Hoen,R,McMurray,0-1,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,274,1-0,behind,break,12,2
+999,42,Hoen,R,McMurray,0-1,CH,NA,B,FALSE,NA,NA,NA,NA,bag,Johns-3,NA,0,1,Runner(s) On,274,1-1,even,off,12,2
+1000,43,Hoen,R,McMurray,0-2,FF,NA,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Johns-3,NA,0,2,Runner(s) On,274,2-1,behind,fast,12,2
+1001,44,Hoen,R,Lander,1-2,SL,NA,IN PLAY,FALSE,OUT,GROUND,FALSE,PULLED,NA,Johns-3,NA,1,2,Runner(s) On,275,0-0,even,break,13,2
+1002,45,Hoen,R,Planko,2-3,FF,NA,IN PLAY,FALSE,OUT,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,2,3,Runner(s) On,276,0-0,even,fast,14,2
+1003,1,Edwards,R,Davison,0-0,FF,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,277,0-0,even,fast,1,1
+1004,2,Edwards,R,Davison,0-0,CH,NA,IN PLAY,FALSE,OUT,FLY,FALSE,MIDDLE,NA,Johns-3,NA,0,0,Nobody On,277,0-1,ahead,off,1,1
+1005,3,Edwards,R,Munoz,1-0,SL,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,278,0-0,even,break,2,1
+1006,4,Edwards,R,Munoz,1-0,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,278,0-1,ahead,break,2,1
+1007,5,Edwards,R,Munoz,1-0,FF,NA,IN PLAY,FALSE,2B,FLY,TRUE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,278,1-1,even,fast,2,1
+1008,6,Edwards,R,Jones,1-2,FF,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,279,0-0,even,fast,3,1
+1009,7,Edwards,R,Jones,1-2,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,279,0-1,ahead,break,3,1
+1010,8,Edwards,R,Jones,1-2,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,279,1-1,even,break,3,1
+1011,9,Edwards,R,Jones,1-2,FF,NA,IN PLAY,FALSE,1B,FLY,FALSE,OPPOSITE,NA,Johns-3,NA,1,2,Runner(s) On,279,2-1,behind,fast,3,1
+1012,10,Edwards,R,Gumagay,1-13,CH,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,13,Runner(s) On,280,0-0,even,off,4,1
+1013,11,Edwards,R,Gumagay,1-13,SL,NA,IN PLAY,FALSE,OUT,LINE,TRUE,PULLED,NA,Johns-3,NA,1,13,Runner(s) On,280,0-1,ahead,break,4,1
+1014,12,Edwards,R,Peacock,2-1,FF,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,281,0-0,even,fast,5,1
+1015,13,Edwards,R,Peacock,2-1,CH,NA,CS,FALSE,PA END,NA,NA,NA,hosed,Johns-3,NA,2,1,Runner(s) On,281,0-1,ahead,off,5,1
+1016,14,Edwards,R,Peacock,0-0,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,0-0,even,break,6,1
+1017,15,Edwards,R,Peacock,0-0,FF,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,1-0,behind,fast,6,1
+1018,16,Edwards,R,Peacock,0-0,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,1-1,even,break,6,1
+1019,17,Edwards,R,Peacock,0-0,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,2-1,behind,fast,6,1
+1020,18,Edwards,R,Peacock,0-0,FF,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,3-1,behind,fast,6,1
+1021,19,Edwards,R,Peacock,0-0,FF,NA,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,282,3-2,even,fast,6,1
+1022,20,Edwards,R,McCaskey,0-1,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,283,0-0,even,break,7,1
+1023,21,Edwards,R,McCaskey,0-1,SL,NA,IN PLAY,FALSE,OUT,BUNT,FALSE,MIDDLE,NA,Johns-3,NA,0,1,Runner(s) On,283,0-1,ahead,break,7,1
+1024,22,Edwards,R,McMurray,1-2,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,284,0-0,even,break,8,1
+1025,23,Edwards,R,McMurray,1-2,FF,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,284,1-0,behind,fast,8,1
+1026,24,Edwards,R,McMurray,1-2,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,284,1-1,even,off,8,1
+1027,25,Edwards,R,McMurray,1-2,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,284,2-1,behind,break,8,1
+1028,26,Edwards,R,McMurray,1-2,SL,NA,B,FALSE,BB,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,284,3-1,behind,break,8,1
+1029,27,Edwards,R,Lander,1-12,CH,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,285,0-0,even,off,9,1
+1030,28,Edwards,R,Lander,1-12,FF,81,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,12,Runner(s) On,285,1-0,behind,fast,9,1
+1031,29,Edwards,R,Lander,1-12,SL,NA,B,FALSE,NA,NA,NA,NA,bag x2,Johns-3,NA,1,12,Runner(s) On,285,1-1,even,break,9,1
+1032,30,Edwards,R,Lander,1-23,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,23,Runner(s) On,285,2-1,behind,break,9,1
+1033,31,Edwards,R,Lander,1-23,SL,NA,IN PLAY,FALSE,2B,LINE,TRUE,PULLED,lander the man,Johns-3,NA,1,23,Runner(s) On,285,2-2,ahead,break,9,1
+1034,1,Schleper,R,Planko,1-2,FC,79,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,286,0-0,even,fast,1,1
+1035,2,Schleper,R,Planko,1-2,FF,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,2,Runner(s) On,286,0-1,ahead,fast,1,1
+1036,3,Schleper,R,Planko,1-2,FF,NA,IN PLAY,FALSE,1B,GROUND,TRUE,OPPOSITE,NA,Johns-3,NA,1,2,Runner(s) On,286,1-1,even,fast,1,1
+1037,4,Schleper,R,"Alexander, N",1-1,FC,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,287,0-0,even,fast,2,1
+1038,5,Schleper,R,"Alexander, N",1-1,FC,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,287,0-1,ahead,fast,2,1
+1039,6,Schleper,R,"Alexander, N",1-1,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,287,0-2,ahead,break,2,1
+1040,7,Schleper,R,"Alexander, N",1-1,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,1,Runner(s) On,287,1-2,ahead,break,2,1
+1041,8,Schleper,R,"Alexander, N",1-1,FC,NA,IN PLAY,FALSE,OUT,GROUND,FALSE,MIDDLE,dp,Johns-3,NA,1,1,Runner(s) On,287,1-2,ahead,fast,2,1
+1042,9,Schleper,R,Munoz,0-0,FC,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,0-0,even,fast,3,1
+1043,10,Schleper,R,Munoz,0-0,FC,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,0-1,ahead,fast,3,1
+1044,11,Schleper,R,Munoz,0-0,SL,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,0-2,ahead,break,3,1
+1045,12,Schleper,R,Munoz,0-0,FC,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,1-2,ahead,fast,3,1
+1046,13,Schleper,R,Munoz,0-0,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,2-2,ahead,fast,3,1
+1047,14,Schleper,R,Munoz,0-0,SL,NA,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,288,2-2,ahead,break,3,1
+1048,15,Schleper,R,Jones,1-0,SL,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,1,0,Nobody On,289,0-0,even,break,4,1
+1049,16,Schleper,R,Jones,1-0,SL,NA,IN PLAY,FALSE,OUT,LINE,TRUE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,289,0-1,ahead,break,4,1
+1050,17,Schleper,R,Gumagay,2-0,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,290,0-0,even,fast,5,1
+1051,18,Schleper,R,Gumagay,2-0,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,290,0-1,ahead,fast,5,1
+1052,19,Schleper,R,Gumagay,2-0,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,290,0-2,ahead,break,5,1
+1053,20,Schleper,R,Gumagay,2-0,FC,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,290,0-2,ahead,fast,5,1
+1054,21,Schleper,R,Gumagay,2-0,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,0,Nobody On,290,1-2,ahead,fast,5,1
+1055,22,Schleper,R,Gumagay,2-0,SL,NA,IN PLAY,FALSE,2B,FLY,TRUE,PULLED,NA,Johns-3,NA,2,0,Nobody On,290,1-2,ahead,break,5,1
+1056,23,Schleper,R,Peacock,2-2,FC,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,2,Runner(s) On,291,0-0,even,fast,6,1
+1057,24,Schleper,R,Peacock,2-2,FF,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,2,Runner(s) On,291,0-1,ahead,fast,6,1
+1058,25,Schleper,R,Peacock,2-2,FC,NA,IN PLAY,FALSE,1B,GROUND,FALSE,OPPOSITE,NA,Johns-3,NA,2,2,Runner(s) On,291,0-2,ahead,fast,6,1
+1059,26,Schleper,R,McCaskey,2-13,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,13,Runner(s) On,292,0-0,even,fast,7,1
+1060,27,Schleper,R,McCaskey,2-13,SL,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,13,Runner(s) On,292,0-1,ahead,break,7,1
+1061,28,Schleper,R,McCaskey,2-13,FC,NA,SS,FALSE,K,NA,NA,NA,NA,Johns-3,NA,2,13,Runner(s) On,292,0-2,ahead,fast,7,1
+1062,29,Schleper,R,McMurray,0-0,FC,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,293,0-0,even,fast,8,1
+1063,30,Schleper,R,McMurray,0-0,FC,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,293,1-0,behind,fast,8,1
+1064,31,Schleper,R,McMurray,0-0,FC,NA,IN PLAY,FALSE,1B,GROUND,FALSE,MIDDLE,NA,Johns-3,NA,0,0,Nobody On,293,1-1,even,fast,8,1
+1065,32,Schleper,R,Lander,0-1,FC,NA,B,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,294,0-0,even,fast,9,1
+1066,33,Schleper,R,Lander,0-1,FC,NA,F,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,1,Runner(s) On,294,1-0,behind,fast,9,1
+1067,34,Schleper,R,Lander,0-1,FC,NA,IN PLAY,FALSE,1B,BUNT,FALSE,OPPOSITE,NA,Johns-3,NA,0,1,Runner(s) On,294,1-1,even,fast,9,1
+1068,35,Schleper,R,Planko,0-12,FC,NA,IN PLAY,FALSE,E,BUNT,FALSE,PULLED,stadium pulse up,Johns-3,NA,0,12,Runner(s) On,295,0-0,even,fast,10,2
+1069,36,Schleper,R,"Alexander, N",0-0,SL,NA,SS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,0,0,Nobody On,296,0-0,even,break,11,2
+1070,37,Schleper,R,"Alexander, N",0-0,SL,NA,IN PLAY,FALSE,OUT,LINE,TRUE,PULLED,NA,Johns-3,NA,0,0,Nobody On,296,0-1,ahead,break,11,2
+1071,38,Schleper,R,Munoz,1-0,SL,NA,IN PLAY,FALSE,OUT,GROUND,TRUE,OPPOSITE,NA,Johns-3,NA,1,0,Nobody On,297,0-0,even,break,12,2
+1072,39,Schleper,R,Jones,2-0,FC,NA,IN PLAY,FALSE,1B,LINE,TRUE,OPPOSITE,NA,Johns-3,NA,2,0,Nobody On,298,0-0,even,fast,13,2
+1073,40,Schleper,R,Gumagay,2-1,FC,NA,CS,FALSE,NA,NA,NA,NA,NA,Johns-3,NA,2,1,Runner(s) On,299,0-0,even,fast,14,2
+1074,41,Schleper,R,Gumagay,2-1,SL,NA,IN PLAY,FALSE,OUT,FLY,TRUE,MIDDLE,NA,Johns-3,NA,2,1,Runner(s) On,299,0-1,ahead,break,14,2

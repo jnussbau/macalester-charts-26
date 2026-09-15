@@ -5,7 +5,7 @@ account: jnussbau
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 16676979
-bundleId: 12531528
+bundleId: 12535484
 url: https://jnussbau.shinyapps.io/macalester-charts-26/
 version: 1
 asMultiple: FALSE

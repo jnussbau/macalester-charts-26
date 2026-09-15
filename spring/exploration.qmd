@@ -118,13 +118,13 @@ pitch_summary <- function(df) {
     p = n(),
     dwOBA = round(mean(dwOBA), 3),
     swstr = sum(WHIFF, na.rm = T) / p,
-    whiff = mean(WHIFF, na.rm = T),
+    whiff = sum(WHIFF, na.rm = T) / sum(SWING),
     strike = 1 - mean(BALL),
     csw = sum(CALLEDSTRIKE | WHIFF, na.rm = T) / p,
     swing = mean(SWING),
     waste = mean(WASTE)
   ) |> 
-    mutate(across(c(where(is.double), -dwOBA), ~round(100 * .x, 1)))
+    mutate(across(c(swstr, whiff, strike, csw, swing, waste), ~round(100 * .x, 1)))
 }
 
 # combined_pitches <- pitches |>
@@ -176,10 +176,24 @@ results |>
   group_by(first_result) |>
   summarise(n = n(), runs = mean(runs))
 
-results |>
+run_exp_df <- results |>
   mutate(inning_id = inning_id) |> 
-  filter(inning_id == 394) |> 
-  select(pa_ID, pitcher, opponent, pa_result, outs, runners, RE24, runs)
+  group_by(inning_id) |> 
+  mutate(runs_left = sum(runs) - cumsum(runs)) |> 
+  mutate(base_out = str_c(outs, runners, sep = "-")) |> 
+  group_by(base_out) |> 
+  summarise(adj_run_exp = mean(runs_left)) 
+
+results |>
+  mutate(base_out = str_c(outs, runners, sep = "-")) |> 
+  mutate(next_base_out = if_else(!is.na(lead(base_out)), lead(base_out), "0-0")) |> 
+    left_join(run_exp_df, by = join_by(base_out)) |> 
+    left_join(run_exp_df |> rename(next_run_exp = adj_run_exp), by = join_by(next_base_out == base_out)) |>
+    mutate(adj_RE24 = if_else(next_base_out == "0-0" & pa_result != "HR", 
+                             runs - adj_run_exp, 
+                             next_run_exp - adj_run_exp + runs)) |> 
+  group_by(pitcher) |> 
+  summarise(round(sum(RE24), 1), round(sum(adj_RE24), 1))
 ```
 
 
@@ -626,18 +640,7 @@ results |>
 ```
 
 ```{r, SIERA}
-results |> 
-  group_by(pitcher) |> 
-  summarise(k_rate = mean(K),
-            bb_rate = mean(BB),
-            good_rate = (sum(GROUNDBALL) - sum(FLYBALL) - sum(contact_type == "POP", na.rm = T)) / n()) |> 
-  mutate(SIERA = 6.145 - 16.986 * k_rate + 11.434 * bb_rate - 1.858 * good_rate + 7.653 * k_rate^2 +
-            10.130 * k_rate * good_rate - 5.195 * bb_rate * good_rate) |> 
-  mutate(SIERA = if_else(good_rate > 0, SIERA - 6.664 * good_rate^2, SIERA + 6.664 * good_rate^2)) |> 
-  mutate(across(where(is.numeric), ~round(.x, 2))) |> 
-  left_join(stats |> filter(year == 2026) |> select(pitcher, era, ip), by = join_by(pitcher)) |> 
-  filter(ip > 10) |> 
-  arrange(SIERA) |> 
+]\y7689u0- |> 
   ggplot(aes(x = k_rate - bb_rate, y = SIERA)) +
   geom_point()
 ```
@@ -745,20 +748,7 @@ results |>
   
 ```
 
-```{r}
-charts |> 
-  group_by(pa_ID) |> 
-  mutate(balls = if_else(!is.na(pa_result), 0, cumsum(pitch_result == "B")),
-         strikes = if_else(!is.na(pa_result), 0, cumsum(pitch_result != "B"))) |> 
-  mutate(strikes = if_else(strikes > 2, 2, strikes)) |> 
-  ungroup() |> 
-  mutate(count2 = if_else(pitch_ID == 1, "0-0", str_c(lag(balls), lag(strikes), sep = "-"))) |> 
-  select(pitch_ID, pitch_result, count, count2, balls, strikes) |> 
-  filter(count != count2)
 
-charts |> 
-  mutate(pa_ID2 = cumsum(!is.na(lag(pa_result))) + 1) |> 
-  filter(pa_ID != pa_ID2)
-  elect(pa_ID, pa_ID2)
-```
+
+
 

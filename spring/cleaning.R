@@ -1,10 +1,5 @@
----
-title: "Cleaning"
-format: html
----
 
-```{r}
-#| message: false
+setwd("C:/Users/nussb/Documents/personal/mac-baseball/charting-26/spring")
 
 library(tidyverse)
 
@@ -17,7 +12,7 @@ read_charts <- function(opp, prefix = NULL) {
 
 combine_charts <- function(oppList, prefix, hitter = FALSE) {
   charts <- list_rbind(map(oppList, ~read_charts(.x, prefix)))
-
+  
   charts <- charts |> 
     rename(pitch_num = "#") |> 
     rename_with(.fn = str_to_lower) |> 
@@ -25,15 +20,15 @@ combine_charts <- function(oppList, prefix, hitter = FALSE) {
     mutate(pitch_ID = 1:nrow(charts)) |> 
     relocate(pitch_ID) |> 
     mutate(`hard_contact` = case_when(
-          `hard_contact` == "Y" ~ TRUE,
-          `hard_contact` == "N" ~ FALSE,
-          .default = NA),
-          `waste` = case_when(
-          `waste` == "Y" ~ TRUE,
-          `waste` == "N" ~ FALSE,
-          .default = FALSE)
-          )
-    if (hitter) {
+      `hard_contact` == "Y" ~ TRUE,
+      `hard_contact` == "N" ~ FALSE,
+      .default = NA),
+      `waste` = case_when(
+        `waste` == "Y" ~ TRUE,
+        `waste` == "N" ~ FALSE,
+        .default = FALSE)
+    )
+  if (hitter) {
     charts <- charts |> rename("handedness" = `pitcher_l/r`)
   } else {
     charts <- charts |> rename("handedness" = `batter_l/r`)
@@ -47,47 +42,47 @@ add_factors <- function(charts) {
   charts |>  
     mutate(
       outs = str_sub(base_out, 1, 1),
-      runners = str_sub(base_out, 3, -1))  |> 
-    mutate(runners_on = if_else(runners == 0, "Nobody On", "Runner(s) On")) |> 
+      runners = str_sub(base_out, 3, -1))  |>
+    mutate(runners_on = if_else(runners == 0, "Nobody On", "Runner(s) On")) |>
     mutate(pitch_type = case_when(
       pitcher == "Mizuno" & pitch_type == "FC" ~ "SL",
       pitcher == "Collins" & pitch_type == "CB" ~ "SL",
       pitcher == "Man" & pitch_type == "CB" ~ "SL",
       pitcher == "Chou-Green" & pitch_type == "SI" ~ "FF",
       .default = pitch_type
-    )) |> 
-    mutate(pa_ID = cumsum(!is.na(lag(pa_result))) + 1) |> 
-    group_by(pa_ID) |> 
+    )) |>
+    mutate(pa_ID = cumsum(!is.na(lag(pa_result))) + 1) |>
+    group_by(pa_ID) |>
     mutate(balls = if_else(!is.na(pa_result), 0, cumsum(pitch_result == "B")),
-           strikes = if_else(!is.na(pa_result), 0, cumsum(pitch_result != "B"))) |> 
-    mutate(strikes = if_else(strikes > 2, 2, strikes)) |> 
-    ungroup() |> 
-    mutate(count = if_else(pitch_ID == 1, "0-0", str_c(lag(balls), lag(strikes), sep = "-"))) |> 
-    select(-balls, -strikes) |> 
+           strikes = if_else(!is.na(pa_result), 0, cumsum(pitch_result != "B"))) |>
+    mutate(strikes = if_else(strikes > 2, 2, strikes)) |>
+    ungroup() |>
+    mutate(count = if_else(pitch_ID == 1, "0-0", str_c(lag(balls), lag(strikes), sep = "-"))) |>
+    select(-balls, -strikes) |>
     mutate(count_cat = as.factor(case_when(
       count %in% c("0-0", "1-1", "3-2") ~ "even",
       count %in% c("0-1", "0-2", "1-2", "2-2") ~ "ahead",
       count %in% c("1-0", "2-0", "3-0", "2-1", "3-1") ~ "behind"
-    ))) |> 
-    mutate(count_cat = fct_relevel(count_cat, c("ahead", "even", "behind"))) |> 
+    ))) |>
+    mutate(count_cat = fct_relevel(count_cat, c("ahead", "even", "behind"))) |>
     mutate(pitch_type_cat = as.factor(case_when(
       pitch_type %in% c("FF", "SI", "FC") ~ "fast",
       pitch_type %in% c("CH", "SP") ~ "off",
       pitch_type %in% c("SL", "CB") ~ "break"
-    ))) |> 
-    group_by(pitcher, opponent) |> 
-    mutate(pa_app = pa_ID - min(pa_ID) + 1) |> 
+    ))) |>
+    group_by(pitcher, opponent) |>
+    mutate(pa_app = pa_ID - min(pa_ID) + 1) |>
     mutate(time_through = as.numeric(
-      cut(pa_app, breaks = c(0, 9, 18, 27, 36), labels = c(1, 2, 3, 4)))) |> 
+      cut(pa_app, breaks = c(0, 9, 18, 27, 36), labels = c(1, 2, 3, 4)))) |>
     mutate(time_through = case_when(
       is.na(time_through) ~ "1",
       time_through == 1 ~ "1",
       time_through == 2 ~ "2",
       pitcher == "Loizeaux" & time_through > 3 ~ "1",
       time_through >= 3 ~ "3+"
-    )) |> 
+    )) |>
     ungroup()
-
+  
 }
 
 run_exp_df <- data.frame(base_out = c("0-0", "1-0", "2-0",
@@ -98,14 +93,14 @@ run_exp_df <- data.frame(base_out = c("0-0", "1-0", "2-0",
                                       "0-13", "1-13", "2-13",
                                       "0-23", "1-23", "2-23",
                                       "0-123", "1-123", "2-123"),
-                         run_exp = c(0.850, 0.439, 0.159,
-                                     1.388, 0.798, 0.326, 
-                                     1.743, 1.014, 0.451,
-                                     2.053, 1.333, 0.538,
-                                     2.169, 1.319, 0.594,
-                                     2.430, 1.589, 0.702,
-                                     2.720, 1.803, 0.772,
-                                     3.145, 2.109, 1.002))
+                         run_exp = c(0.76, 0.39, 0.14,
+                                     1.21, 0.72, 0.31, 
+                                     1.54, 0.88, 0.42,
+                                     1.60, 1.17, 0.43,
+                                     1.99, 1.23, 0.61,
+                                     2.40, 1.41, 0.67,
+                                     2.62, 1.70, 0.67,
+                                     2.98, 1.96, 0.99))
 
 results_log <- function(charts, pitching = F) {
   ahead_count <-  charts |> 
@@ -143,13 +138,13 @@ results_log <- function(charts, pitching = F) {
              pa_result == "HR" ~ 4,
              .default = 0),
            K = pa_result == "K") |> 
-     mutate(num_runners = if_else(runners == 0, 0, str_length(runners)),
+    mutate(num_runners = if_else(runners == 0, 0, str_length(runners)),
            runner_diff = lead(num_runners) - num_runners,
            out_diff = lead(as.numeric(outs)) - as.numeric(outs)
-           ) |> 
-     mutate(runs = if_else(out_diff >= 0, 1 - runner_diff - out_diff, 0)) |> 
-     mutate(runs = if_else(out_diff < 0 & !pa_result %in% c("K", "OUT"), runs + 1, runs),
-            runs = if_else(is.na(runs), 1, runs))
+    ) |> 
+    mutate(runs = if_else(out_diff >= 0, 1 - runner_diff - out_diff, 0)) |> 
+    mutate(runs = if_else(out_diff < 0 & !pa_result %in% c("K", "OUT"), runs + 1, runs),
+           runs = if_else(is.na(runs), 1, runs))
   
   if(pitching) {
     charts <- charts |> 
@@ -172,7 +167,7 @@ results_log <- function(charts, pitching = F) {
         .default = runs
       ))
   } else {
-     charts <- charts |> 
+    charts <- charts |> 
       # correcting runs
       mutate(runs = case_when(
         pa_ID == 168 ~ 0,
@@ -185,8 +180,8 @@ results_log <- function(charts, pitching = F) {
     left_join(run_exp_df, by = join_by(base_out)) |> 
     left_join(run_exp_df |> rename(next_run_exp = run_exp), by = join_by(next_base_out == base_out)) |>
     mutate(`RE24` = if_else(next_base_out == "0-0" & pa_result != "HR", 
-                             runs - run_exp, 
-                             next_run_exp - run_exp + runs)) |> 
+                            runs - run_exp, 
+                            next_run_exp - run_exp + runs)) |> 
     mutate(wOBA = case_when(
       DOUBLE ~ 1.299,
       TRIPLE ~ 1.530,
@@ -213,33 +208,58 @@ pitches_log <- function(charts) {
            FOUL = pitch_result == "F",
            SWING = (pitch_result != "B" & pitch_result != "CS"),
            WASTE = waste
-           ) |> 
+    ) |> 
     mutate(FPSwing = if_else(SWING & count == "0-0", T, 
                              if_else(count == "0-0", F, NA))) |> 
     select(pitch_ID, pa_ID, pitch_num, pitcher, hitter, opponent, handedness, pa_app, time_through,
            runners, outs, runners_on, pitch_type, pitch_type_cat, count, count_cat, velo, CALLEDSTRIKE, WHIFF, 
            BALL, FOUL, SWING, WASTE, FPSwing)
 }
-```
-
-
-```{r}
-#| message: FALSE
 
 pitching_opp <- c("loras", "mary-hardin-baylor", "morris", "dominican", "ripon", "vassar", "river-falls",
-                 "stout", "knox", "amherst", "elmhurst", "bates", "northwestern", "olaf", "scholastica",
-                 "gustavus", "bethel", "concordia", "northwestern-2", "marys", "carleton", "johns",
-                 "morris-2", "morris-jv", "bethany-lutheran", "augsburg", "hamline", "johns-2",
-                 "marys-2", "johns-3", "whitewater", "luther", "whitewater-2")
+                  "stout", "knox", "amherst", "elmhurst", "bates", "northwestern", "olaf", "scholastica",
+                  "gustavus", "bethel", "concordia", "northwestern-2", "marys", "carleton", "johns",
+                  "morris-2", "morris-jv", "bethany-lutheran", "augsburg", "hamline", "johns-2",
+                  "marys-2", "johns-3", "whitewater", "luther", "whitewater-2")
 
 
 pitching <- combine_charts(pitching_opp, "pitching/") |>
   add_factors() 
 
 pitching_results <- pitching |> 
-  results_log(TRUE) 
+  results_log(TRUE) |> 
+  mutate(start = 
+           pitcher == "King"|
+           pitcher == "Nussbaum" & opponent %in% c("Bethel", "Concordia", "Carleton", "Hamline", "Whitewater")|
+           pitcher == "Schmidt" & opponent %in% c("River-Falls", "Scholastica", "Gustavus", "Concordia", "Carleton", "Augsburg", "Marys-2", "Whitewater-2")|
+           pitcher == "Strezo" & opponent %in% c("Loras", "Mary-Hardin-Baylor", "Knox", "Northwestern", "Scholastica", "Hamline", "Johns-3")|
+           pitcher == "Kang" & opponent == "Bates"|
+           pitcher == "Ball" & opponent == "Loras"|
+           pitcher == "Addison" & opponent == "Stout"|
+           pitcher == "Rowley" & opponent == "Johns"|
+           pitcher == "Loizeaux" & opponent == "Johns-3"|
+           pitcher == "Ramirez" & opponent %in% c("Northwestern-2", "Morris-2")|
+           pitcher == "Man" & opponent == "Bethany Lutheran"|
+           pitcher == "Chou-Green" & opponent %in% c("Mary-Hardin-Baylor", "Ripon", "Elmhurst", "Morris", "Olaf", "Bethel", "Marys")|
+           pitcher == "Troya" & opponent == "Morris-Jv"
+  ) 
 
-pitching_pitches <- pitching |> pitches_log()
+pitching_pitches <- pitching |> pitches_log() |> 
+  mutate(start = 
+           pitcher == "King"|
+           pitcher == "Nussbaum" & opponent %in% c("Bethel", "Concordia", "Carleton", "Hamline", "Whitewater")|
+           pitcher == "Schmidt" & opponent %in% c("River-Falls", "Scholastica", "Gustavus", "Concordia", "Carleton", "Augsburg", "Marys-2", "Whitewater-2")|
+           pitcher == "Strezo" & opponent %in% c("Loras", "Mary-Hardin-Baylor", "Knox", "Northwestern", "Scholastica", "Hamline", "Johns-3")|
+           pitcher == "Kang" & opponent == "Bates"|
+           pitcher == "Ball" & opponent == "Loras"|
+           pitcher == "Addison" & opponent == "Stout"|
+           pitcher == "Rowley" & opponent == "Johns"|
+           pitcher == "Loizeaux" & opponent == "Johns-3"|
+           pitcher == "Ramirez" & opponent %in% c("Northwestern-2", "Morris-2")|
+           pitcher == "Man" & opponent == "Bethany Lutheran"|
+           pitcher == "Chou-Green" & opponent %in% c("Mary-Hardin-Baylor", "Ripon", "Elmhurst", "Morris", "Olaf", "Bethel", "Marys")|
+           pitcher == "Troya" & opponent == "Morris-Jv"
+  ) 
 
 hitting_opp <- c("johns", "hamline", "johns-2", "marys-2", "johns-3")
 
@@ -249,16 +269,14 @@ hitting <- combine_charts(hitting_opp, "hitting/", TRUE) |>
 hitting_results <- hitting |> results_log()
 
 hitting_pitches <- hitting |> pitches_log()
-```
 
-```{r adding xwoba}
 xwOBAs <- pitching_results |> 
   select(contact_direction, hard_hit, contact_type, wOBA) |> 
   rbind(hitting_results |> select(contact_direction, hard_hit, contact_type, wOBA)) |> 
   filter(!is.na(contact_type)) |> 
   mutate(contact_direction = if_else(contact_type == "BUNT", NA, contact_direction),
          hard_hit = if_else(contact_type == "BUNT", NA, hard_hit)) |> 
-    group_by(contact_type, contact_direction, hard_hit) |> 
+  group_by(contact_type, contact_direction, hard_hit) |> 
   summarise(sample = n(), xwOBA = round(mean(wOBA), 3)) |> 
   arrange(desc(xwOBA))
 
@@ -300,11 +318,7 @@ hitting_results <- hitting_results |>
               summarise(xwOBACON_no_dir = mean(wOBA)),
             by = join_by(contact_type, hard_hit)) |> 
   mutate(xwOBACON = if_else(!is.na(contact_type), xwOBA, NA))
-```
 
-
-
-```{r, tests}
 strikeouts <- function(df) {
   x <- df |> 
     filter(pa_result == "K", !str_detect(count, "-2"))
@@ -358,10 +372,10 @@ missing_result <- function(df) {
       select(pitch_ID, pa_ID, pitcher, opponent, hitter, count, pitch_result, pa_result)
   }
 }
-```
 
 
-```{r}
+
+
 strikeouts(pitching_results)
 walks(pitching_results)
 inplay(pitching)
@@ -372,8 +386,8 @@ walks(hitting_results)
 inplay(hitting)
 missing_result(hitting_results)
 
-```
-```{r}
+
+
 write_csv(xwOBAs, "data/clean/xwOBA.csv")
 
 write_csv(pitching_results, "macalester-charts-26/pitching/results.csv")
@@ -393,10 +407,10 @@ write_csv(hitting, "macalester-charts-26/hitting/charts.csv")
 write_csv(hitting_results, "data/clean/hitting/results.csv")
 write_csv(hitting_pitches, "data/clean/hitting/pitches.csv") 
 write_csv(hitting, "data/clean/hitting/charts.csv")
-```
 
-```{r}
+
+
 rm(list = ls())
-```
+
 
 

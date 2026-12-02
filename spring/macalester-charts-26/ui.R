@@ -52,8 +52,8 @@ xwOBA <- read_csv("xwOBA.csv") |>
 # Create vectors of pitchers, hitters, and the splits
 pitchers <- c(levels(pitches$pitcher))
 hitters <- c(levels(pitches_hitting$hitter))
-splits <- c("Platoon", "Count", "Pitch Type", "Opponent", "Time Through", "Runners On")
-splits_values <- c("handedness", "count", "pitch_type", "opponent", "time_through", "runners_on")
+splits <- c("Platoon", "Count", "Pitch Type", "Opponent", "Time Through", "Runners On", "Start")
+splits_values <- c("handedness", "count", "pitch_type", "opponent", "time_through", "runners_on", "start")
 
 # Define layout for the pitching page
 pitching <- fluidPage(

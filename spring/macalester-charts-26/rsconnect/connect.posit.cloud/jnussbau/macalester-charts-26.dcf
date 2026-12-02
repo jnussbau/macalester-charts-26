@@ -1,0 +1,12 @@
+name: macalester-charts-26
+title: macalester-charts-26
+username: jnussbau
+account: jnussbau
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a11d71-39ed-27e4-2d63-2a4859d0a338
+bundleId:
+url: https://connect.posit.cloud/jnussbau/content/01a11d71-39ed-27e4-2d63-2a4859d0a338
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
